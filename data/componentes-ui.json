@@ -1,0 +1,2541 @@
+{
+ "schema_version": 1,
+ "family": "componentes-ui",
+ "title": {
+  "es": "Componentes de UI: mejores prácticas",
+  "en": "UI Components: Best Practices"
+ },
+ "cards": [
+  {
+   "id": "co-accordion",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Accordion",
+    "en": "Accordion"
+   },
+   "summary": "Mostrar u ocultar secciones de contenido apiladas verticalmente para reducir scroll y enfocar la lectura (FAQs, bloques de configuración, detalle progresivo).",
+   "explanation": "Headers claros como botones que anuncian el tema de la sección.; Permitir una o varias secciones abiertas según el caso (definir la regla).; Icono de chevron que refleje estado (y no sea el único indicador).",
+   "when_to_apply": "Variantes: Single-expand / multi-expand; Con icono leading; Flush / bordered / separated; Controlled (estado en URL o padre)",
+   "how_to_apply": [
+    "Headers claros como botones que anuncian el tema de la sección.",
+    "Permitir una o varias secciones abiertas según el caso (definir la regla).",
+    "Icono de chevron que refleje estado (y no sea el único indicador).",
+    "No anidar acordeones en exceso."
+   ],
+   "common_violation": "Usar acordeón para navegación principal. / Solo el icono es clicable.",
+   "application_example": "Ejemplos: APG Accordion.; Material expansion panels.; FAQs y formularios largos por secciones.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Accordion?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar acordeón para navegación principal. / Solo el icono es clicable.». ¿Qué componente se está incumpliendo?",
+     "a": "co-accordion"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Accordion»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: headers claros como botones que anuncian el tema de la sección.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-action-menu",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Action menu / Dropdown menu",
+    "en": "Action menu / Dropdown menu"
+   },
+   "summary": "Agrupar acciones secundarias o contextuales bajo un trigger (“⋯”, “Acciones”, botón con chevron) para no saturar la barra o la fila.",
+   "explanation": "Trigger con nombre accesible (“Acciones de la fila”, “Más opciones”).; Acciones ordenadas por frecuencia; destructivas al final y diferenciadas.; Atajos de teclado visibles cuando existan.",
+   "when_to_apply": "Variantes: Menu button (un solo nivel); Nested submenus (con cuidado); Context menu (clic derecho); Split button (acción primaria + menú)",
+   "how_to_apply": [
+    "Trigger con nombre accesible (“Acciones de la fila”, “Más opciones”).",
+    "Acciones ordenadas por frecuencia; destructivas al final y diferenciadas.",
+    "Atajos de teclado visibles cuando existan.",
+    "Cerrar al elegir, con Esc o clic fuera.",
+    "En tablas: una columna de acciones consistente."
+   ],
+   "common_violation": "Icon-only “⋯” sin aria-label. / Mezclar navegación y acciones destructivas sin separación.",
+   "application_example": "Ejemplos: APG Menu Button / Menu.; Material menus.; “Row actions” en Carbon y Ant Design tables.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Action menu / Dropdown menu?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Icon-only “⋯” sin aria-label. / Mezclar navegación y acciones destructivas sin separación.». ¿Qué componente se está incumpliendo?",
+     "a": "co-action-menu"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Action menu / Dropdown menu»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: trigger con nombre accesible (“Acciones de la fila”, “Más opciones”).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-alert",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Alert / Banner / Inline notification",
+    "en": "Alert / Banner / Inline notification"
+   },
+   "summary": "Comunicar un mensaje importante en contexto de página (error de sistema, aviso de mantenimiento, éxito de proceso largo) sin bloquear toda la UI como un modal.",
+   "explanation": "Severidad clara: info, success, warning, error.; Título + mensaje corto; acción opcional (“Reintentar”, “Ver detalles”).; Dismissible cuando el mensaje no es crítico.",
+   "when_to_apply": "Variantes: Banner global (page-level); Inline alert (dentro de un formulario o sección); Con acción / sin acción; Persistente vs dismissible",
+   "how_to_apply": [
+    "Severidad clara: info, success, warning, error.",
+    "Título + mensaje corto; acción opcional (“Reintentar”, “Ver detalles”).",
+    "Dismissible cuando el mensaje no es crítico.",
+    "Posición predecible (arriba del contenido o bajo el header).",
+    "No abusar: un banner global a la vez suele bastar."
+   ],
+   "common_violation": "Usar toast para errores que deben permanecer visibles. / Solo color, sin icono ni texto de severidad.",
+   "application_example": "Ejemplos: Carbon notifications / inline notifications.; Material banners.; Atlassian section messages / flags.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Alert / Banner / Inline notification?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar toast para errores que deben permanecer visibles. / Solo color, sin icono ni texto de severidad.». ¿Qué componente se está incumpliendo?",
+     "a": "co-alert"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Alert / Banner / Inline notification»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: severidad clara: info, success, warning, error.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-avatar",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Avatar",
+    "en": "Avatar"
+   },
+   "summary": "Representar visualmente a un usuario, equipo o entidad (iniciales, foto, icono).",
+   "explanation": "Fallback a iniciales cuando no hay imagen.; Tamaños del sistema (xs–xl) consistentes.; Forma coherente (círculo o rounded square) en todo el producto.",
+   "when_to_apply": "Variantes: Image / initials / icon; Con status dot; Avatar group (stack); Con borde o badge",
+   "how_to_apply": [
+    "Fallback a iniciales cuando no hay imagen.",
+    "Tamaños del sistema (xs–xl) consistentes.",
+    "Forma coherente (círculo o rounded square) en todo el producto.",
+    "Alt text con el nombre de la persona/entidad."
+   ],
+   "common_violation": "Imagen rota sin fallback. / Avatares de tamaños arbitrarios.",
+   "application_example": "Ejemplos: Material / Polaris / Atlassian avatars.; Avatar groups en herramientas colaborativas.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Avatar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Imagen rota sin fallback. / Avatares de tamaños arbitrarios.». ¿Qué componente se está incumpliendo?",
+     "a": "co-avatar"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Avatar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: fallback a iniciales cuando no hay imagen.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-badge",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Badge",
+    "en": "Badge"
+   },
+   "summary": "Señal visual compacta de estado, conteo o categoría (notificaciones no leídas, “Nuevo”, estado de pedido).",
+   "explanation": "Texto muy corto o solo número.; Color + texto/icono (no solo color).; Posición predecible (esquina de icono, junto a label).",
+   "when_to_apply": "Variantes: Count badge; Status badge / pill / lozenge; Dot badge (presencia / no leído); Outline / solid",
+   "how_to_apply": [
+    "Texto muy corto o solo número.",
+    "Color + texto/icono (no solo color).",
+    "Posición predecible (esquina de icono, junto a label).",
+    "Ocultar o limitar “99+” cuando el número es enorme."
+   ],
+   "common_violation": "Badge como único indicador de error crítico. / Colores de estado sin leyenda ni texto.",
+   "application_example": "Ejemplos: Material badges.; Atlassian lozenge.; Badges de estado en tablas SaaS.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Badge?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Badge como único indicador de error crítico. / Colores de estado sin leyenda ni texto.». ¿Qué componente se está incumpliendo?",
+     "a": "co-badge"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Badge»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: texto muy corto o solo número.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-breadcrumbs",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Breadcrumbs",
+    "en": "Breadcrumbs"
+   },
+   "summary": "Mostrar la ruta jerárquica de la página actual y permitir subir niveles (orientación + atajos).",
+   "explanation": "Usar en jerarquías profundas (3+ niveles).; Página actual no es enlace (o está deshabilitada).; Separadores claros; truncar en el medio en rutas largas.",
+   "when_to_apply": "Variantes: Estándar horizontal; Con icono home; Collapsed (ellipsis en el medio); Con dropdown en un nivel",
+   "how_to_apply": [
+    "Usar en jerarquías profundas (3+ niveles).",
+    "Página actual no es enlace (o está deshabilitada).",
+    "Separadores claros; truncar en el medio en rutas largas.",
+    "Empezar desde un nivel con sentido (Home o sección raíz)."
+   ],
+   "common_violation": "Breadcrumbs que no coinciden con la IA real. / Todos los ítems clicables incluyendo el actual de forma confusa.",
+   "application_example": "Ejemplos: APG Breadcrumb.; Carbon / Ant Design breadcrumbs.; Consolas enterprise con IA profunda.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Breadcrumbs?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Breadcrumbs que no coinciden con la IA real. / Todos los ítems clicables incluyendo el actual de forma…». ¿Qué componente se está incumpliendo?",
+     "a": "co-breadcrumbs"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Breadcrumbs»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usar en jerarquías profundas (3+ niveles).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-button",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Button",
+    "en": "Button"
+   },
+   "summary": "Dispara una acción o evento (enviar, guardar, cancelar, navegar). Es el control primario de acción en la interfaz.",
+   "explanation": "Un solo botón primario por zona de decisión.; Label con verbo claro (“Guardar”, “Crear proyecto”), no genérico (“OK”, “Submit”).; Jerarquía visual: primary > secondary > tertiary/text/ghost.",
+   "when_to_apply": "Variantes: Filled / Tonal / Outlined / Text / Elevated; Icon button, FAB (floating action button); Destructive (peligro); Loading / split button / button group",
+   "how_to_apply": [
+    "Un solo botón primario por zona de decisión.",
+    "Label con verbo claro (“Guardar”, “Crear proyecto”), no genérico (“OK”, “Submit”).",
+    "Jerarquía visual: primary > secondary > tertiary/text/ghost.",
+    "Tamaño de target ≥ 44×44 px (móvil) / ≥ 24×24 px mínimo.",
+    "Estados visibles: default, hover, focus, active, disabled, loading."
+   ],
+   "common_violation": "Varios primarios compitiendo en la misma vista. / Icon-only sin nombre accesible.",
+   "application_example": "Ejemplos: Material 3: filled, tonal, outlined, text, FAB.; Apple HIG: botones de sistema en toolbars y alerts.; Ant Design / Carbon: primary único por zona + danger.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Button?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Varios primarios compitiendo en la misma vista. / Icon-only sin nombre accesible.». ¿Qué componente se está incumpliendo?",
+     "a": "co-button"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Button»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: un solo botón primario por zona de decisión.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-card",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Card",
+    "en": "Card"
+   },
+   "summary": "Agrupar contenido y acciones relacionadas en un contenedor visual escaneable (resúmenes, ítems de catálogo, widgets de dashboard).",
+   "explanation": "Una idea principal por card.; Jerarquía clara: título → contenido → acciones.; Toda la card clicable o acciones explícitas (evitar ambos confusos).",
+   "when_to_apply": "Variantes: Simple / media / horizontal; Interactive (clickable); Con acciones en footer; Skeleton card (loading)",
+   "how_to_apply": [
+    "Una idea principal por card.",
+    "Jerarquía clara: título → contenido → acciones.",
+    "Toda la card clicable o acciones explícitas (evitar ambos confusos).",
+    "Espaciado y elevación consistentes con el sistema."
+   ],
+   "common_violation": "Cards anidadas sin límite. / Demasiadas acciones en cada card.",
+   "application_example": "Ejemplos: Material cards.; Polaris Card / Media card / Callout card.; Dashboard widgets en Carbon y Ant Design.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Card?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cards anidadas sin límite. / Demasiadas acciones en cada card.». ¿Qué componente se está incumpliendo?",
+     "a": "co-card"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Card»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: una idea principal por card.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-checkbox",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Checkbox",
+    "en": "Checkbox"
+   },
+   "summary": "Selección independiente de una o varias opciones (multi-select). También “acepto términos” o estados binarios en listas.",
+   "explanation": "Label clicable asociado a cada checkbox.; Grupo con leyenda cuando hay varias opciones relacionadas.; Estado indeterminate para “algunos hijos seleccionados”.",
+   "when_to_apply": "Variantes: Simple (checked / unchecked); Indeterminate (mixed); Checkbox en tarjetas o filas de tabla (bulk…",
+   "how_to_apply": [
+    "Label clicable asociado a cada checkbox.",
+    "Grupo con leyenda cuando hay varias opciones relacionadas.",
+    "Estado indeterminate para “algunos hijos seleccionados”.",
+    "Lista vertical con buen espaciado táctil."
+   ],
+   "common_violation": "Usar checkbox para una sola opción on/off (mejor switch). / Usar checkbox cuando solo cabe una opción (usar radio).",
+   "application_example": "Ejemplos: Material selection controls.; Tablas con selección múltiple (Carbon, Ant Design).; APG Checkbox (two-state y mixed).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Checkbox?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar checkbox para una sola opción on/off (mejor switch).». ¿Qué componente se está incumpliendo?",
+     "a": "co-checkbox"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Checkbox»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: label clicable asociado a cada checkbox.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-chip",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Chip / Tag",
+    "en": "Chip / Tag"
+   },
+   "summary": "Representar un atributo compacto: categoría, filtro activo, persona, estado o entrada de un multi-select.",
+   "explanation": "Texto corto; truncar con tooltip si hace falta.; Variantes semánticas (filtro, input, status) visualmente distintas.; Removable cuando el usuario puede quitarlo (filtro, tag editable).",
+   "when_to_apply": "Variantes: Assist / suggestion chips; Filter chips (toggle); Input chips (tags en un campo); Status / read-only tags",
+   "how_to_apply": [
+    "Texto corto; truncar con tooltip si hace falta.",
+    "Variantes semánticas (filtro, input, status) visualmente distintas.",
+    "Removable cuando el usuario puede quitarlo (filtro, tag editable).",
+    "Agrupar chips con espaciado consistente."
+   ],
+   "common_violation": "Chips no clicables que parecen botones. / Solo color para el significado.",
+   "application_example": "Ejemplos: Material chips.; Atlassian tags / lozenges (status).; Filter chips en Polaris y Ant Design.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Chip / Tag?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Chips no clicables que parecen botones. / Solo color para el significado.». ¿Qué componente se está incumpliendo?",
+     "a": "co-chip"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Chip / Tag»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: texto corto; truncar con tooltip si hace falta.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-combobox",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Combobox / Autocomplete",
+    "en": "Combobox / Autocomplete"
+   },
+   "summary": "Campo que combina escritura + lista de opciones (buscar y seleccionar de un catálogo grande: clientes, productos, usuarios, etiquetas).",
+   "explanation": "Filtrar la lista mientras se escribe.; Destacar coincidencias; mostrar estado vacío (“Sin resultados”).; Permitir selección por teclado y ratón.",
+   "when_to_apply": "Variantes: Single select combobox; Multi-select (con chips); Async / remote search; Creatable (“Añadir nuevo…”)",
+   "how_to_apply": [
+    "Filtrar la lista mientras se escribe.",
+    "Destacar coincidencias; mostrar estado vacío (“Sin resultados”).",
+    "Permitir selección por teclado y ratón.",
+    "Definir si acepta valor libre o solo opciones de la lista.",
+    "Loading state si las opciones vienen de API."
+   ],
+   "common_violation": "Select nativo para listas enormes sin búsqueda. / Cerrar la lista al escribir (perder el filtrado).",
+   "application_example": "Ejemplos: APG Combobox examples.; Ant Design Select (showSearch) / AutoComplete.; Material autocomplete.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Combobox / Autocomplete?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Select nativo para listas enormes sin búsqueda. / Cerrar la lista al escribir (perder el filtrado).». ¿Qué componente se está incumpliendo?",
+     "a": "co-combobox"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Combobox / Autocomplete»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: filtrar la lista mientras se escribe.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-command-palette",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Command palette",
+    "en": "Command palette"
+   },
+   "summary": "Búsqueda global de navegación + acciones activada por atajo (Cmd/Ctrl+K o /), orientada a power users en productos B2B densos.",
+   "explanation": "Atajo visible y documentado.; Resultados agrupados (Ir a…, Acciones, Configuración).; Typeahead rápido; teclado completo (flechas, Enter, Esc).",
+   "when_to_apply": "Variantes: Navigation-only; Actions + navigation; App-wide vs scoped; Con preview del destino",
+   "how_to_apply": [
+    "Atajo visible y documentado.",
+    "Resultados agrupados (Ir a…, Acciones, Configuración).",
+    "Typeahead rápido; teclado completo (flechas, Enter, Esc).",
+    "Acciones contextuales según la vista actual cuando aporten.",
+    "Empty state con ejemplos de consultas."
+   ],
+   "common_violation": "Solo ratón; sin teclado completo. / Mezclar resultados sin categorías.",
+   "application_example": "Ejemplos: Spotlight / command menus en Linear, Notion, VS Code, Slack.; Patrones de “quick find” en SaaS modernos.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Command palette?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Solo ratón; sin teclado completo. / Mezclar resultados sin categorías.». ¿Qué componente se está incumpliendo?",
+     "a": "co-command-palette"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Command palette»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: atajo visible y documentado.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-confirm-dialog",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Confirm dialog",
+    "en": "Confirm dialog"
+   },
+   "summary": "Pedir confirmación explícita antes de una acción destructiva o irreversible (eliminar, archivar, transferir ownership, perder cambios).",
+   "explanation": "Título que nombra la acción (“¿Eliminar proyecto?”).; Consecuencia en una frase; el nombre del objeto afectado.; Botón destructivo claramente diferenciado; no como único primary genérico “OK”.",
+   "when_to_apply": "Variantes: Delete confirm; Unsaved changes; Bulk action confirm; Alert dialog (mensaje + única aceptación)",
+   "how_to_apply": [
+    "Título que nombra la acción (“¿Eliminar proyecto?”).",
+    "Consecuencia en una frase; el nombre del objeto afectado.",
+    "Botón destructivo claramente diferenciado; no como único primary genérico “OK”.",
+    "Cancelar siempre disponible y seguro (foco inicial a menudo en Cancelar).",
+    "Evitar confirmaciones para acciones triviales o fácilmente deshacerables."
+   ],
+   "common_violation": "Confirmación para todo (fatiga → el usuario acepta sin leer). / “¿Estás seguro?” sin decir de qué.",
+   "application_example": "Ejemplos: APG Alert Dialog.; Modal de confirmación en Carbon / Ant Design / Polaris.; Patrones de delete en tablas B2B.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Confirm dialog?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Confirmación para todo (fatiga → el usuario acepta sin leer). / “¿Estás seguro?” sin decir de qué.». ¿Qué componente se está incumpliendo?",
+     "a": "co-confirm-dialog"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Confirm dialog»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: título que nombra la acción (“¿Eliminar proyecto?”).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-date-picker",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Date picker",
+    "en": "Date picker"
+   },
+   "summary": "Seleccionar una fecha o un rango de fechas de forma guiada y con menos errores de formato.",
+   "explanation": "Permitir también entrada manual (teclado) cuando sea posible.; Formato de fecha localizado y explícito.; Resaltar hoy y la fecha seleccionada.",
+   "when_to_apply": "Variantes: Docked (inline bajo el campo); Modal / full-screen (móvil); Date range picker; Input-only con máscara",
+   "how_to_apply": [
+    "Permitir también entrada manual (teclado) cuando sea posible.",
+    "Formato de fecha localizado y explícito.",
+    "Resaltar hoy y la fecha seleccionada.",
+    "Deshabilitar fechas no válidas (pasado/futuro según reglas).",
+    "En rangos, dejar claro inicio y fin."
+   ],
+   "common_violation": "Solo calendario sin input manual. / Formato ambiguo (01/02/03).",
+   "application_example": "Ejemplos: Material 3 date pickers (docked, modal, input).; Ant Design DatePicker / RangePicker.; Polaris date fields.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Date picker?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Solo calendario sin input manual. / Formato ambiguo (01/02/03).». ¿Qué componente se está incumpliendo?",
+     "a": "co-date-picker"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Date picker»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: permitir también entrada manual (teclado) cuando sea posible.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-description-list",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Description list / Key-value",
+    "en": "Description list / Key-value"
+   },
+   "summary": "Mostrar pares etiqueta → valor en fichas de detalle (cliente, pedido, ticket, configuración).",
+   "explanation": "Labels consistentes y alineados.; Valores con formato adecuado (fechas, moneda, estados con badge).; Agrupar por secciones si hay muchos campos.",
+   "when_to_apply": "Variantes: Horizontal (label | value); Vertical stacked; Multi-column en desktop; Editable inline (con cuidado)",
+   "how_to_apply": [
+    "Labels consistentes y alineados.",
+    "Valores con formato adecuado (fechas, moneda, estados con badge).",
+    "Agrupar por secciones si hay muchos campos.",
+    "En móvil: stack vertical label encima de valor."
+   ],
+   "common_violation": "Tabla de una columna disfrazada sin semántica. / Labels truncados sin forma de ver el completo.",
+   "application_example": "Ejemplos: Polaris Description list.; Ant Design Descriptions.; Detail panels en Carbon y Atlassian.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Description list / Key-value?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Tabla de una columna disfrazada sin semántica. / Labels truncados sin forma de ver el completo.». ¿Qué componente se está incumpliendo?",
+     "a": "co-description-list"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Description list / Key-value»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: labels consistentes y alineados.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-divider",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Divider",
+    "en": "Divider"
+   },
+   "summary": "Separar visualmente secciones de contenido o grupos de acciones sin introducir un heading completo.",
+   "explanation": "Usar con moderación; el espacio en blanco a menudo basta.; Horizontal para secciones; vertical en toolbars o columnas.; Alineado al sistema de spacing (no “líneas a ojo”).",
+   "when_to_apply": "Variantes: Horizontal / vertical; Con label (“o”, “General”); Inset (no full-bleed); Subtle / strong",
+   "how_to_apply": [
+    "Usar con moderación; el espacio en blanco a menudo basta.",
+    "Horizontal para secciones; vertical en toolbars o columnas.",
+    "Alineado al sistema de spacing (no “líneas a ojo”).",
+    "En listas, preferir separadores del patrón de lista del sistema."
+   ],
+   "common_violation": "Dividers entre cada elemento sin necesidad. / Contraste demasiado alto que compite con el contenido.",
+   "application_example": "Ejemplos: Material dividers.; Ant Design Divider.; Separadores en menús y forms de Carbon/Polaris.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Divider?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Dividers entre cada elemento sin necesidad. / Contraste demasiado alto que compite con el contenido.». ¿Qué componente se está incumpliendo?",
+     "a": "co-divider"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Divider»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usar con moderación; el espacio en blanco a menudo basta.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-drawer",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Drawer (Sheet / Panel lateral)",
+    "en": "Drawer (Sheet / Panel lateral)"
+   },
+   "summary": "Mostrar contenido o controles adicionales sin abandonar el contexto de la página (filtros, detalle, navegación, formularios secundarios). Suele entrar desde un borde.",
+   "explanation": "Usar cuando el contenido es más largo o secundario respecto a un modal corto.; Dirección coherente (izquierda nav, derecha detalle/filtros, abajo en móvil).; Título y forma clara de cerrar.",
+   "when_to_apply": "Variantes: Side drawer (left/right); Bottom sheet; Temporary vs persistent (push vs overlay); Dismissible / modal sheet",
+   "how_to_apply": [
+    "Usar cuando el contenido es más largo o secundario respecto a un modal corto.",
+    "Dirección coherente (izquierda nav, derecha detalle/filtros, abajo en móvil).",
+    "Título y forma clara de cerrar.",
+    "En móvil, preferir bottom sheet cuando es acción contextual."
+   ],
+   "common_violation": "Drawer que compite con la navegación principal sin necesidad. / Sin backdrop o sin forma obvia de cerrar.",
+   "application_example": "Ejemplos: Material navigation drawer / bottom sheets.; Ant Design Drawer.; Polaris / mobile sheets en apps nativas.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Drawer (Sheet / Panel lateral)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Drawer que compite con la navegación principal sin necesidad. / Sin backdrop o sin forma obvia de cerrar.». ¿Qué componente se está incumpliendo?",
+     "a": "co-drawer"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Drawer (Sheet / Panel lateral)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usar cuando el contenido es más largo o secundario respecto a un modal corto.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-empty-state",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Empty state",
+    "en": "Empty state"
+   },
+   "summary": "Mostrar una pantalla o región cuando no hay datos (primera vez, filtros sin resultados, error recuperable) y orientar al siguiente paso.",
+   "explanation": "Mensaje claro: qué falta y por qué.; Ilustración o icono sobrio (opcional).; CTA principal (“Crear el primero”, “Limpiar filtros”, “Reintentar”).",
+   "when_to_apply": "Variantes: First-use (onboarding); No results (búsqueda/filtros); Error / offline; Permisos insuficientes",
+   "how_to_apply": [
+    "Mensaje claro: qué falta y por qué.",
+    "Ilustración o icono sobrio (opcional).",
+    "CTA principal (“Crear el primero”, “Limpiar filtros”, “Reintentar”).",
+    "Diferenciar: “aún no hay nada” vs “no hay resultados para esta búsqueda”.",
+    "Mantener la estructura de la página (header, nav) para no desorientar."
+   ],
+   "common_violation": "Página en blanco sin explicación. / Mismo empty para “cero datos” y “error de red”.",
+   "application_example": "Ejemplos: Carbon empty states pattern.; Polaris empty states.; Guías en design-patterns/empty-states.md.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Empty state?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Página en blanco sin explicación. / Mismo empty para “cero datos” y “error de red”.». ¿Qué componente se está incumpliendo?",
+     "a": "co-empty-state"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Empty state»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mensaje claro: qué falta y por qué.",
+   "related": [
+    "pa-photos-illustration-in-ui"
+   ],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-file-upload",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "File upload",
+    "en": "File upload"
+   },
+   "summary": "Permitir al usuario seleccionar y enviar archivos (documentos, CSV, imágenes, adjuntos).",
+   "explanation": "Drag-and-drop + botón “Elegir archivo”.; Tipos y tamaño máximos visibles antes de subir.; Progreso por archivo; posibilidad de cancelar.",
+   "when_to_apply": "Variantes: Single file; Multi-file; Image-only (con preview); Upload en línea (inmediato) vs diferido (con el…",
+   "how_to_apply": [
+    "Drag-and-drop + botón “Elegir archivo”.",
+    "Tipos y tamaño máximos visibles antes de subir.",
+    "Progreso por archivo; posibilidad de cancelar.",
+    "Lista de archivos seleccionados con quitar.",
+    "Mensajes de error claros (tipo, tamaño, red)."
+   ],
+   "common_violation": "Fallar solo al enviar el formulario sin validar antes. / Sin feedback de progreso en archivos grandes.",
+   "application_example": "Ejemplos: Ant Design Upload.; Carbon file uploader.; Polaris DropZone.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: File upload?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Fallar solo al enviar el formulario sin validar antes. / Sin feedback de progreso en archivos grandes.». ¿Qué componente se está incumpliendo?",
+     "a": "co-file-upload"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «File upload»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: drag-and-drop + botón “Elegir archivo”.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-filters",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Filtros",
+    "en": "Filters / Filter chips"
+   },
+   "summary": "Reducir un conjunto de datos (tabla, lista, catálogo) según criterios del usuario y hacer visibles los filtros activos.",
+   "explanation": "Filtros frecuentes visibles; el resto en “Más filtros” o drawer.; Chips/tags de filtros activos con posibilidad de quitar uno a uno y “Limpiar todo”.; Aplicar de forma predecible (al cambiar o con botón Aplicar en paneles complejos).",
+   "when_to_apply": "Variantes: Filter bar horizontal; Filter panel / drawer; Faceted search; Quick filters (chips toggle)",
+   "how_to_apply": [
+    "Filtros frecuentes visibles; el resto en “Más filtros” o drawer.",
+    "Chips/tags de filtros activos con posibilidad de quitar uno a uno y “Limpiar todo”.",
+    "Aplicar de forma predecible (al cambiar o con botón Aplicar en paneles complejos).",
+    "Contador de resultados actualizado.",
+    "Persistir filtros en URL cuando el listado es compartible."
+   ],
+   "common_violation": "Filtros aplicados sin feedback visual. / Panel de filtros que no indica cuántos están activos.",
+   "application_example": "Ejemplos: Carbon filtering pattern.; Polaris Index filters.; Ant Design Filter / Table filters.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Filtros?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Filtros aplicados sin feedback visual. / Panel de filtros que no indica cuántos están activos.». ¿Qué componente se está incumpliendo?",
+     "a": "co-filters"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Filtros»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: filtros frecuentes visibles; el resto en “Más filtros” o drawer.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-input",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Input (Text field)",
+    "en": "Input (Text field)"
+   },
+   "summary": "Captura texto corto de una sola línea (nombre, email, búsqueda, códigos).",
+   "explanation": "Label visible y persistente (no solo placeholder).; Placeholder como pista, no como único label.; Tipo correcto (email, tel, password, number…) para teclado móvil y validación.",
+   "when_to_apply": "Variantes: Outlined / filled / underlined; Con prefix/suffix (iconos, unidades, monedas); Password con show/hide; Search input",
+   "how_to_apply": [
+    "Label visible y persistente (no solo placeholder).",
+    "Placeholder como pista, no como único label.",
+    "Tipo correcto (email, tel, password, number…) para teclado móvil y validación.",
+    "Helper text para formato o requisitos.",
+    "Validación clara y mensajes de error junto al campo."
+   ],
+   "common_violation": "Placeholder como único label. / Sin indicación de obligatorio hasta el submit.",
+   "application_example": "Ejemplos: Material 3 text fields (filled/outlined).; Polaris / Carbon form fields con helper y error.; Apple: text fields nativos con clear button.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Input (Text field)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Placeholder como único label. / Sin indicación de obligatorio hasta el submit.». ¿Qué componente se está incumpliendo?",
+     "a": "co-input"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Input (Text field)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: label visible y persistente (no solo placeholder).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-link",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Link",
+    "en": "Link"
+   },
+   "summary": "Navegar a otra vista, recurso o URL. Semánticamente distinto de un botón (navegación vs acción).",
+   "explanation": "Texto descriptivo (“Ver factura #1234”), no “haz clic aquí”.; Estilo distinguible de texto plano (y de botones).; Indicar enlaces externos si aplica.",
+   "when_to_apply": "Variantes: Inline text link; Standalone link; External link; Link con icono",
+   "how_to_apply": [
+    "Texto descriptivo (“Ver factura #1234”), no “haz clic aquí”.",
+    "Estilo distinguible de texto plano (y de botones).",
+    "Indicar enlaces externos si aplica.",
+    "Estados: default, hover, focus, visited (cuando aporte)."
+   ],
+   "common_violation": "Usar <a> para acciones que no navegan (mejor <button>). / Usar <button> o div para navegación real.",
+   "application_example": "Ejemplos: Estilos de link en Material, Carbon, Polaris.; Buenas prácticas NN/g sobre link text.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Link?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar <a> para acciones que no navegan (mejor <button>). / Usar <button> o div para navegación real.». ¿Qué componente se está incumpliendo?",
+     "a": "co-link"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Link»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: texto descriptivo (“Ver factura #1234”), no “haz clic aquí”.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-list",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "List",
+    "en": "List"
+   },
+   "summary": "Mostrar un conjunto vertical de ítems relacionados cuando no se necesita comparar columnas como en una tabla (ajustes, resultados simples, menús, feeds).",
+   "explanation": "Cada ítem con jerarquía clara (título, secundario, meta).; Acciones por ítem predecibles (swipe, menú, botones).; Separación visual consistente; virtualizar listas largas.",
+   "when_to_apply": "Variantes: Simple text list; List with icon/avatar; Interactive / selectable; Nested / grouped sections",
+   "how_to_apply": [
+    "Cada ítem con jerarquía clara (título, secundario, meta).",
+    "Acciones por ítem predecibles (swipe, menú, botones).",
+    "Separación visual consistente; virtualizar listas largas.",
+    "Empty y loading states."
+   ],
+   "common_violation": "Tabla con una sola columna de datos “porque sí”. / Ítems sin target táctil suficiente.",
+   "application_example": "Ejemplos: Material lists.; Polaris Resource list.; Listas de settings en HIG y Fluent.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: List?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Tabla con una sola columna de datos “porque sí”. / Ítems sin target táctil suficiente.». ¿Qué componente se está incumpliendo?",
+     "a": "co-list"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «List»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: cada ítem con jerarquía clara (título, secundario, meta).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-modal",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Modal (Dialog)",
+    "en": "Modal (Dialog)"
+   },
+   "summary": "Interrumpir el flujo para una tarea o mensaje que requiere atención (confirmación, formulario corto, alerta crítica). Bloquea la interacción con el fondo.",
+   "explanation": "Usar solo cuando hace falta foco exclusivo.; Título claro + una tarea simple.; Acciones explícitas (Confirmar / Cancelar); cuidado con el orden (destructiva no como primary a la derecha en todos los locales).",
+   "when_to_apply": "Variantes: Modal de confirmación; Modal de formulario; Alert dialog (mensaje + respuesta obligatoria); Full-screen modal (móvil)",
+   "how_to_apply": [
+    "Usar solo cuando hace falta foco exclusivo.",
+    "Título claro + una tarea simple.",
+    "Acciones explícitas (Confirmar / Cancelar); cuidado con el orden (destructiva no como primary a la derecha en todos los locales).",
+    "Cerrar con Esc, botón X y clic en overlay (si no es crítico).",
+    "Devolver el foco al trigger al cerrar."
+   ],
+   "common_violation": "Modales para información no crítica (mejor inline o toast). / Apilar modales.",
+   "application_example": "Ejemplos: APG Modal Dialog / Alert Dialog.; Material dialogs.; Carbon / NN/g guidance on modal vs nonmodal.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Modal (Dialog)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Modales para información no crítica (mejor inline o toast). / Apilar modales.». ¿Qué componente se está incumpliendo?",
+     "a": "co-modal"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Modal (Dialog)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usar solo cuando hace falta foco exclusivo.",
+   "related": [
+    "pa-overlays-and-popups"
+   ],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-navbar",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Navbar (Top navigation / App bar)",
+    "en": "Navbar (Top navigation / App bar)"
+   },
+   "summary": "Navegación global horizontal y acceso a acciones de utilidad (perfil, search, notificaciones) en la parte superior.",
+   "explanation": "Ítems primarios limitados y claros.; Identidad de producto (logo) que lleva a home.; Acciones de utilidad alineadas (search, help, account).",
+   "when_to_apply": "Variantes: Simple top bar; Con tabs secundarios; Con search expandible; Transparent / elevated sobre hero",
+   "how_to_apply": [
+    "Ítems primarios limitados y claros.",
+    "Identidad de producto (logo) que lleva a home.",
+    "Acciones de utilidad alineadas (search, help, account).",
+    "Comportamiento sticky o hide-on-scroll según el contexto.",
+    "Responsive: colapsar a menú en viewports estrechos."
+   ],
+   "common_violation": "Demasiados ítems de primer nivel. / Mega-menús confusos o solo por hover sin alternativa.",
+   "application_example": "Ejemplos: Material top app bar.; Polaris Frame top bar.; HIG navigation bars.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Navbar (Top navigation / App bar)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Demasiados ítems de primer nivel. / Mega-menús confusos o solo por hover sin alternativa.». ¿Qué componente se está incumpliendo?",
+     "a": "co-navbar"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Navbar (Top navigation / App bar)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: ítems primarios limitados y claros.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-page-header",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Page header / Toolbar",
+    "en": "Page header / Toolbar"
+   },
+   "summary": "Cabecera de una vista B2B: título, contexto (breadcrumbs, subtítulo), metadatos y acciones primarias de la página.",
+   "explanation": "Título único y descriptivo.; Acciones primarias a la derecha (o según locale); secundarias en menú.; Breadcrumbs encima cuando la jerarquía es profunda.",
+   "when_to_apply": "Variantes: Header simple (título + CTA); Con tabs bajo el título; Con metadatos (estado, owner, fechas); Sticky header / toolbar",
+   "how_to_apply": [
+    "Título único y descriptivo.",
+    "Acciones primarias a la derecha (o según locale); secundarias en menú.",
+    "Breadcrumbs encima cuando la jerarquía es profunda.",
+    "Responsive: acciones colapsan a menú en móvil.",
+    "No mezclar navegación global con acciones de la vista."
+   ],
+   "common_violation": "Título genérico (“Detalle”, “Editar”). / Demasiados botones al mismo nivel.",
+   "application_example": "Ejemplos: Polaris Page + Header.; Carbon page headers / UI shell content.; Ant Design PageHeader / ProLayout.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Page header / Toolbar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Título genérico (“Detalle”, “Editar”). / Demasiados botones al mismo nivel.». ¿Qué componente se está incumpliendo?",
+     "a": "co-page-header"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Page header / Toolbar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: título único y descriptivo.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-pagination",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Paginación",
+    "en": "Pagination"
+   },
+   "summary": "Dividir listas o tablas largas en páginas navegables con control de posición y tamaño del conjunto.",
+   "explanation": "Mostrar página actual y total (o al menos rango “1–20 de 243”).; Previous/Next siempre; números con elipsis si hay muchas páginas.; Tamaño de página configurable cuando aporta.",
+   "when_to_apply": "Variantes: Numbered; Previous/Next only; “Load more”; Infinite scroll (cuando el caso lo justifica)",
+   "how_to_apply": [
+    "Mostrar página actual y total (o al menos rango “1–20 de 243”).",
+    "Previous/Next siempre; números con elipsis si hay muchas páginas.",
+    "Tamaño de página configurable cuando aporta.",
+    "Mantener filtros/búsqueda al cambiar de página."
+   ],
+   "common_violation": "Infinite scroll en tareas de trabajo donde se necesita control. / Solo números sin prev/next.",
+   "application_example": "Ejemplos: Material / Ant Design / Carbon pagination.; Guías en design-patterns/pagination.md.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Paginación?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Infinite scroll en tareas de trabajo donde se necesita control. / Solo números sin prev/next.». ¿Qué componente se está incumpliendo?",
+     "a": "co-pagination"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Paginación»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mostrar página actual y total (o al menos rango “1–20 de 243”).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-popover",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Popover",
+    "en": "Popover"
+   },
+   "summary": "Contenedor flotante anclado a un trigger con contenido más rico que un tooltip (menú pequeño, formulario corto, detalles, confirmación ligera).",
+   "explanation": "Trigger claro (botón, icono, celda).; Cerrar con Esc, clic fuera y a veces al elegir una acción.; Tamaño contenido; scroll interno si hace falta.",
+   "when_to_apply": "Variantes: Menú de acciones; Popover de filtros; Popover informativo con links; Confirmación ligera",
+   "how_to_apply": [
+    "Trigger claro (botón, icono, celda).",
+    "Cerrar con Esc, clic fuera y a veces al elegir una acción.",
+    "Tamaño contenido; scroll interno si hace falta.",
+    "No anidar popovers de forma confusa."
+   ],
+   "common_violation": "Usar popover para flujos largos (mejor modal/drawer). / Sin gestión de foco.",
+   "application_example": "Ejemplos: Ant Design Popover / Popconfirm.; Carbon popovers.; Menús anclados tipo “more actions”.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Popover?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar popover para flujos largos (mejor modal/drawer). / Sin gestión de foco.». ¿Qué componente se está incumpliendo?",
+     "a": "co-popover"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Popover»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: trigger claro (botón, icono, celda).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-progress",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Progress bar",
+    "en": "Progress bar"
+   },
+   "summary": "Mostrar el avance de una operación con duración conocida o estimable (subida, importación, wizard, instalación).",
+   "explanation": "Valor determinado (0–100%) cuando se conoce el avance.; Etiqueta de qué está pasando (“Importando 120 de 400 filas”).; Indeterminado solo cuando no hay forma de medir.",
+   "when_to_apply": "Variantes: Linear determinate; Linear indeterminate; Circular progress; Steps progress (ligado a stepper)",
+   "how_to_apply": [
+    "Valor determinado (0–100%) cuando se conoce el avance.",
+    "Etiqueta de qué está pasando (“Importando 120 de 400 filas”).",
+    "Indeterminado solo cuando no hay forma de medir.",
+    "Completar hasta 100% y luego pasar a success/error state."
+   ],
+   "common_violation": "Barra que se queda al 99% indefinidamente. / Sin texto: solo la barra.",
+   "application_example": "Ejemplos: Material progress indicators.; Ant Design Progress.; Carbon progress bar / indicator.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Progress bar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Barra que se queda al 99% indefinidamente. / Sin texto: solo la barra.». ¿Qué componente se está incumpliendo?",
+     "a": "co-progress"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Progress bar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: valor determinado (0–100%) cuando se conoce el avance.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-radio",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Radio button",
+    "en": "Radio button"
+   },
+   "summary": "Elegir exactamente una opción de un conjunto pequeño y visible.",
+   "explanation": "Grupo con nombre/leyenda claro.; Todas las opciones visibles (si son muchas, valorar select).; Una opción preseleccionada cuando hay default sensato.",
+   "when_to_apply": "Variantes: Vertical list (preferible); Horizontal (solo si son muy pocas y cortas); Radio cards (opción + descripción)",
+   "how_to_apply": [
+    "Grupo con nombre/leyenda claro.",
+    "Todas las opciones visibles (si son muchas, valorar select).",
+    "Una opción preseleccionada cuando hay default sensato.",
+    "Labels clicables."
+   ],
+   "common_violation": "Radios para multi-selección. / Grupo sin leyenda.",
+   "application_example": "Ejemplos: Material radio buttons.; Formularios de settings y checkout.; APG Radio Group.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Radio button?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Radios para multi-selección. / Grupo sin leyenda.». ¿Qué componente se está incumpliendo?",
+     "a": "co-radio"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Radio button»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: grupo con nombre/leyenda claro.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-search",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Búsqueda",
+    "en": "Search"
+   },
+   "summary": "Encontrar contenido o registros mediante consulta de texto, a menudo con sugerencias y filtros.",
+   "explanation": "Campo visible y suficientemente ancho.; Placeholder que indique qué se puede buscar.; Autocomplete / sugerencias cuando aporta.",
+   "when_to_apply": "Variantes: Global search (header); Local / scoped search; Command palette (búsqueda + acciones); Search con filtros faceted",
+   "how_to_apply": [
+    "Campo visible y suficientemente ancho.",
+    "Placeholder que indique qué se puede buscar.",
+    "Autocomplete / sugerencias cuando aporta.",
+    "Mostrar query en resultados; número de resultados.",
+    "Empty state de “sin resultados” con pistas."
+   ],
+   "common_violation": "Search oculto solo en icono sin label en desktop. / Sin feedback de loading.",
+   "application_example": "Ejemplos: Material search.; Command palettes (Linear, Notion, Spotlight-like).; Guías en design-patterns/search.md.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Búsqueda?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Search oculto solo en icono sin label en desktop. / Sin feedback de loading.». ¿Qué componente se está incumpliendo?",
+     "a": "co-search"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Búsqueda»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: campo visible y suficientemente ancho.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-segmented-control",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Segmented control",
+    "en": "Segmented control"
+   },
+   "summary": "Elegir una opción entre pocas (2–5) del mismo nivel, con efecto inmediato en la vista (lista/grid, día/semana/mes, modo).",
+   "explanation": "Opciones mutuamente excluyentes y cortas.; Opción seleccionada muy visible.; Usar cuando el cambio es instantáneo (no como tabs de contenido pesado).",
+   "when_to_apply": "Variantes: Icon-only / text / icon+text; Equal width / hug content; Vertical (raro)",
+   "how_to_apply": [
+    "Opciones mutuamente excluyentes y cortas.",
+    "Opción seleccionada muy visible.",
+    "Usar cuando el cambio es instantáneo (no como tabs de contenido pesado).",
+    "En móvil, targets táctiles suficientes."
+   ],
+   "common_violation": "Demasiados segmentos (mejor select o tabs). / Usarlo para acciones (mejor botones).",
+   "application_example": "Ejemplos: iOS UISegmentedControl / Apple HIG.; Ant Design Segmented.; Material segmented buttons.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Segmented control?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Demasiados segmentos (mejor select o tabs). / Usarlo para acciones (mejor botones).». ¿Qué componente se está incumpliendo?",
+     "a": "co-segmented-control"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Segmented control»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: opciones mutuamente excluyentes y cortas.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-select",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Select (Dropdown / Combobox)",
+    "en": "Select (Dropdown / Combobox)"
+   },
+   "summary": "Elegir una opción de una lista predefinida (o, en combobox, también escribir/filtrar).",
+   "explanation": "Preferir select nativo cuando la lista es corta y simple.; Label visible; opción por defecto clara (“Selecciona…”) si no hay valor.; Listas largas: búsqueda/filtro dentro del menú (combobox).",
+   "when_to_apply": "Variantes: Select nativo; Custom dropdown; Combobox (editable + lista); Multi-select (chips + lista)",
+   "how_to_apply": [
+    "Preferir select nativo cuando la lista es corta y simple.",
+    "Label visible; opción por defecto clara (“Selecciona…”) si no hay valor.",
+    "Listas largas: búsqueda/filtro dentro del menú (combobox).",
+    "Mostrar la opción seleccionada de forma inequívoca.",
+    "En móvil, aprovechar pickers nativos cuando mejore la UX."
+   ],
+   "common_violation": "Usar select para navegación (mejor links o tabs). / Listas enormes sin búsqueda.",
+   "application_example": "Ejemplos: Material select / menu.; Ant Design Select y Cascader.; APG Combobox patterns.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Select (Dropdown / Combobox)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar select para navegación (mejor links o tabs). / Listas enormes sin búsqueda.». ¿Qué componente se está incumpliendo?",
+     "a": "co-select"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Select (Dropdown / Combobox)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: preferir select nativo cuando la lista es corta y simple.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-sidebar",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Sidebar (Side navigation)",
+    "en": "Sidebar (Side navigation)"
+   },
+   "summary": "Navegación vertical persistente o colapsable para productos con muchas secciones (admin, SaaS, consolas).",
+   "explanation": "Agrupar por categorías lógicas.; Indicar sección activa con claridad.; Soportar colapso a iconos en pantallas medias.",
+   "when_to_apply": "Variantes: Persistent / dismissible / temporary; Collapsed (icon rail); Con nested items / flyouts; Dual sidebar (nav + contextual)",
+   "how_to_apply": [
+    "Agrupar por categorías lógicas.",
+    "Indicar sección activa con claridad.",
+    "Soportar colapso a iconos en pantallas medias.",
+    "No duplicar sin sentido la navbar.",
+    "Footer de sidebar para settings/help/profile si aplica."
+   ],
+   "common_violation": "Sidebar sobrecargada sin agrupación. / Niveles anidados infinitos sin breadcrumbs.",
+   "application_example": "Ejemplos: Carbon UI Shell side nav.; Atlassian / Ant Design layouts con sider.; Fluent navigation view.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Sidebar (Side navigation)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Sidebar sobrecargada sin agrupación. / Niveles anidados infinitos sin breadcrumbs.». ¿Qué componente se está incumpliendo?",
+     "a": "co-sidebar"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Sidebar (Side navigation)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: agrupar por categorías lógicas.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-skeleton",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Skeleton (Placeholder loading)",
+    "en": "Skeleton (Placeholder loading)"
+   },
+   "summary": "Indicar que el contenido está cargando mostrando la estructura aproximada de la UI, en lugar de un spinner genérico o una página en blanco.",
+   "explanation": "Imitar layout real (filas de tabla, cards, texto).; Animación sutil (shimmer) respetando prefers-reduced-motion.; Sustituir por contenido real sin saltos de layout grandes.",
+   "when_to_apply": "Variantes: Text lines; Avatar + text; Card skeleton; Table row skeleton",
+   "how_to_apply": [
+    "Imitar layout real (filas de tabla, cards, texto).",
+    "Animación sutil (shimmer) respetando prefers-reduced-motion.",
+    "Sustituir por contenido real sin saltos de layout grandes.",
+    "Usar en regiones concretas, no obligatoriamente en toda la app."
+   ],
+   "common_violation": "Skeleton eterno sin timeout ni error state. / Formas que no se parecen al contenido final.",
+   "application_example": "Ejemplos: Carbon placeholder loading.; Ant Design Skeleton.; Material loading patterns.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Skeleton (Placeholder loading)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Skeleton eterno sin timeout ni error state. / Formas que no se parecen al contenido final.». ¿Qué componente se está incumpliendo?",
+     "a": "co-skeleton"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Skeleton (Placeholder loading)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: imitar layout real (filas de tabla, cards, texto).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-snackbar",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Snackbar",
+    "en": "Snackbar"
+   },
+   "summary": "Mensaje temporal de confirmación o feedback de proceso, a menudo con una acción opcional (“Deshacer”). Típico de Material; muy cercano al toast.",
+   "explanation": "Una línea de texto + opcional una acción.; Duración suficiente para leer (o hasta dismiss).; No bloquear controles críticos de la pantalla.",
+   "when_to_apply": "Variantes: Solo texto; Con acción (Undo); Con icono de severidad; Multi-line (evitar si se puede)",
+   "how_to_apply": [
+    "Una línea de texto + opcional una acción.",
+    "Duración suficiente para leer (o hasta dismiss).",
+    "No bloquear controles críticos de la pantalla.",
+    "Una snackbar a la vez preferible."
+   ],
+   "common_violation": "Usarla como único canal de error de formulario. / Varias snackbars apiladas ilegibles.",
+   "application_example": "Ejemplos: Material Snackbar.; Patrones de “Undo” tras eliminar o archivar.; Feedback post-acción en mobile apps.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Snackbar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usarla como único canal de error de formulario. / Varias snackbars apiladas ilegibles.». ¿Qué componente se está incumpliendo?",
+     "a": "co-snackbar"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Snackbar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: una línea de texto + opcional una acción.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-spinner",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Spinner / Loading indicator",
+    "en": "Spinner / Loading indicator"
+   },
+   "summary": "Indicar que el sistema está ocupado en una operación corta o de duración incierta (guardar, cargar un panel, refrescar).",
+   "explanation": "Tamaño acorde al contexto (botón, región, página).; Acompañar de texto si la espera puede superar ~1–2 s (“Guardando…”).; Preferir skeleton en cargas de layout predecible.",
+   "when_to_apply": "Variantes: Inline / button loading; Overlay de región; Full-page; Con label",
+   "how_to_apply": [
+    "Tamaño acorde al contexto (botón, región, página).",
+    "Acompañar de texto si la espera puede superar ~1–2 s (“Guardando…”).",
+    "Preferir skeleton en cargas de layout predecible.",
+    "No bloquear toda la UI si solo una región carga."
+   ],
+   "common_violation": "Spinner de página completa por un fetch pequeño. / Sin mensaje en esperas largas.",
+   "application_example": "Ejemplos: Material circular progress.; Ant Design Spin.; Loading en botones (Carbon, Polaris).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Spinner / Loading indicator?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Spinner de página completa por un fetch pequeño. / Sin mensaje en esperas largas.». ¿Qué componente se está incumpliendo?",
+     "a": "co-spinner"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Spinner / Loading indicator»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: tamaño acorde al contexto (botón, región, página).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-stat-card",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Stat card / KPI",
+    "en": "Stat card / KPI"
+   },
+   "summary": "Resaltar una métrica clave (número, tendencia, comparación) en dashboards y cabeceras de reportes B2B.",
+   "explanation": "Un número protagonista + label claro.; Contexto: periodo, variación %, comparación.; Enlace al detalle o desglose cuando aporte.",
+   "when_to_apply": "Variantes: Simple metric; Con sparkline; Con delta / trend; Grupo de stats (row)",
+   "how_to_apply": [
+    "Un número protagonista + label claro.",
+    "Contexto: periodo, variación %, comparación.",
+    "Enlace al detalle o desglose cuando aporte.",
+    "Loading y empty (“—” o “Sin datos”) diseñados.",
+    "No saturar con 12 KPIs del mismo peso visual."
+   ],
+   "common_violation": "Números sin unidad ni periodo. / Solo color rojo/verde para la tendencia sin valor.",
+   "application_example": "Ejemplos: Dashboard cards en Carbon, Ant Design Pro, Polaris.; KPI strips en analytics B2B.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Stat card / KPI?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Números sin unidad ni periodo. / Solo color rojo/verde para la tendencia sin valor.». ¿Qué componente se está incumpliendo?",
+     "a": "co-stat-card"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Stat card / KPI»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: un número protagonista + label claro.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-status-indicator",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Status indicator",
+    "en": "Status indicator"
+   },
+   "summary": "Comunicar el estado de un objeto o proceso de forma escaneable en listas y detalle (activo, pendiente, error, en progreso).",
+   "explanation": "Color + etiqueta de texto (nunca solo color).; Forma/icono consistente por severidad o tipo.; Leyenda o labels comprensibles en el primer uso.",
+   "when_to_apply": "Variantes: Dot + label; Badge / pill de estado; Icon + text; En celda de tabla vs en header",
+   "how_to_apply": [
+    "Color + etiqueta de texto (nunca solo color).",
+    "Forma/icono consistente por severidad o tipo.",
+    "Leyenda o labels comprensibles en el primer uso.",
+    "Alinear con el lenguaje de negocio del producto."
+   ],
+   "common_violation": "Solo punto de color sin texto. / Demasiados estados casi idénticos.",
+   "application_example": "Ejemplos: Carbon status indicators pattern.; Atlassian lozenges de status.; Badges de estado en tablas Ant Design / Polaris.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Status indicator?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Solo punto de color sin texto. / Demasiados estados casi idénticos.». ¿Qué componente se está incumpliendo?",
+     "a": "co-status-indicator"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Status indicator»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: color + etiqueta de texto (nunca solo color).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-stepper",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Stepper / Wizard",
+    "en": "Stepper / Wizard"
+   },
+   "summary": "Guiar un flujo multi-paso (onboarding, checkout, configuración compleja) mostrando progreso y permitiendo avanzar/retroceder con contexto.",
+   "explanation": "Pasos con labels claros; indicar paso actual, completados y pendientes.; Validar el paso actual antes de avanzar.; Permitir volver atrás sin perder datos.",
+   "when_to_apply": "Variantes: Horizontal / vertical; Editable steps / linear only; Mobile compact; Con barra de progreso global",
+   "how_to_apply": [
+    "Pasos con labels claros; indicar paso actual, completados y pendientes.",
+    "Validar el paso actual antes de avanzar.",
+    "Permitir volver atrás sin perder datos.",
+    "Resumen final antes de confirmar cuando hay impacto.",
+    "En móvil: stepper compacto o “Paso X de N”."
+   ],
+   "common_violation": "Demasiados pasos (valorar simplificar o agrupar). / No poder editar pasos anteriores.",
+   "application_example": "Ejemplos: Material steppers.; Ant Design Steps.; Guías en design-patterns/wizard.md.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Stepper / Wizard?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Demasiados pasos (valorar simplificar o agrupar). / No poder editar pasos anteriores.». ¿Qué componente se está incumpliendo?",
+     "a": "co-stepper"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Stepper / Wizard»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: pasos con labels claros; indicar paso actual, completados y pendientes.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-switch",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Switch (Toggle)",
+    "en": "Switch (Toggle)"
+   },
+   "summary": "Activar/desactivar de inmediato una única opción (ajuste binario con efecto instantáneo).",
+   "explanation": "Usar cuando el cambio se aplica al momento (sin “Guardar”).; Label que describa el estado “on” (p. ej. “Notificaciones por email”).; Feedback inmediato del resultado.",
+   "when_to_apply": "Variantes: Con/sin iconos on-off; Compact / default; Con texto de soporte",
+   "how_to_apply": [
+    "Usar cuando el cambio se aplica al momento (sin “Guardar”).",
+    "Label que describa el estado “on” (p. ej. “Notificaciones por email”).",
+    "Feedback inmediato del resultado.",
+    "No usar para acciones destructivas sin confirmación."
+   ],
+   "common_violation": "Switch que en realidad requiere submit de formulario (mejor checkbox). / Label ambiguo (“Activo” sin contexto).",
+   "application_example": "Ejemplos: Material switch.; Settings iOS/Android.; NN/g: checkboxes vs switches guidance.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Switch (Toggle)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Switch que en realidad requiere submit de formulario (mejor checkbox).». ¿Qué componente se está incumpliendo?",
+     "a": "co-switch"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Switch (Toggle)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usar cuando el cambio se aplica al momento (sin “Guardar”).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-table",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Table (Data table)",
+    "en": "Table (Data table)"
+   },
+   "summary": "Mostrar datos tabulares para comparar, ordenar, filtrar y actuar sobre filas (admin, reportes, listados de negocio).",
+   "explanation": "Header sticky; primera columna sticky si hay scroll horizontal.; Alineación: texto a la izquierda, números a la derecha.; Sorting visible en columnas relevantes.",
+   "when_to_apply": "Variantes: Básica / sortable / selectable; Expandable rows; Compact / comfortable / spacious; Tree table / editable cells",
+   "how_to_apply": [
+    "Header sticky; primera columna sticky si hay scroll horizontal.",
+    "Alineación: texto a la izquierda, números a la derecha.",
+    "Sorting visible en columnas relevantes.",
+    "Bulk actions cuando hay selección.",
+    "Paginación o virtualización en datasets grandes."
+   ],
+   "common_violation": "Tabla para layout (no datos). / Scroll horizontal sin columnas fijas.",
+   "application_example": "Ejemplos: Carbon Data Table.; Material data tables.; Ant Design Table / ProTable.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Table (Data table)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Tabla para layout (no datos). / Scroll horizontal sin columnas fijas.». ¿Qué componente se está incumpliendo?",
+     "a": "co-table"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Table (Data table)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: header sticky; primera columna sticky si hay scroll horizontal.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-tabs",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Tabs",
+    "en": "Tabs"
+   },
+   "summary": "Organizar contenido relacionado en paneles al mismo nivel jerárquico; un panel visible a la vez.",
+   "explanation": "Labels cortos y claros; 2–7 tabs suele ser manejable.; Tab activa muy visible.; No usar tabs para pasos de un proceso (usar stepper/wizard).",
+   "when_to_apply": "Variantes: Horizontal / vertical; Con iconos; Scrollable; Controlled / URL-synced",
+   "how_to_apply": [
+    "Labels cortos y claros; 2–7 tabs suele ser manejable.",
+    "Tab activa muy visible.",
+    "No usar tabs para pasos de un proceso (usar stepper/wizard).",
+    "Mantener el contenido de tabs “hermanos”, no jerarquía profunda.",
+    "En overflow: scroll horizontal, dropdown “more”, o rediseño."
+   ],
+   "common_violation": "Demasiadas tabs. / Tabs como navegación global de la app (mejor nav principal).",
+   "application_example": "Ejemplos: Material tabs.; APG Tabs (manual y automatic activation).; Settings y detalle de entidad en SaaS.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tabs?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Demasiadas tabs. / Tabs como navegación global de la app (mejor nav principal).». ¿Qué componente se está incumpliendo?",
+     "a": "co-tabs"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tabs»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: labels cortos y claros; 2–7 tabs suele ser manejable.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-textarea",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Textarea",
+    "en": "Textarea"
+   },
+   "summary": "Captura texto multilínea (comentarios, descripciones, mensajes).",
+   "explanation": "Label visible.; Altura inicial razonable; permitir resize vertical o auto-grow.; Contador de caracteres si hay límite.",
+   "when_to_apply": "Variantes: Fija / auto-growing; Con toolbar ligera (markdown básico); Read-only / preview",
+   "how_to_apply": [
+    "Label visible.",
+    "Altura inicial razonable; permitir resize vertical o auto-grow.",
+    "Contador de caracteres si hay límite.",
+    "Helper text para formato o expectativas.",
+    "No forzar ancho mínimo absurdo en móvil."
+   ],
+   "common_violation": "Usar input de una línea para contenido largo. / Altura fija demasiado pequeña.",
+   "application_example": "Ejemplos: Material text field tipo textarea.; Polaris / Carbon multiline fields.; Formularios de soporte y comentarios en SaaS.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Textarea?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Usar input de una línea para contenido largo. / Altura fija demasiado pequeña.». ¿Qué componente se está incumpliendo?",
+     "a": "co-textarea"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Textarea»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: label visible.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-time-picker",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Time picker",
+    "en": "Time picker"
+   },
+   "summary": "Seleccionar una hora (y opcionalmente minutos/segundos) de forma guiada, sola o junto a un date picker.",
+   "explanation": "Respetar formato 12h/24h según locale del usuario.; Permitir entrada por teclado además del picker.; Incrementos sensatos (1 min, 5 min, 15 min) según el caso.",
+   "when_to_apply": "Variantes: Spin buttons / dial; Dropdown de horas y minutos; Input enmascarado; Date-time combinado",
+   "how_to_apply": [
+    "Respetar formato 12h/24h según locale del usuario.",
+    "Permitir entrada por teclado además del picker.",
+    "Incrementos sensatos (1 min, 5 min, 15 min) según el caso.",
+    "Combinar con fecha cuando el valor es un datetime."
+   ],
+   "common_violation": "Solo rueda visual sin input manual. / Formato ambiguo sin AM/PM o sin locale.",
+   "application_example": "Ejemplos: Material time pickers.; Ant Design TimePicker.; Selectores nativos de plataforma cuando aportan.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Time picker?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Solo rueda visual sin input manual. / Formato ambiguo sin AM/PM o sin locale.». ¿Qué componente se está incumpliendo?",
+     "a": "co-time-picker"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Time picker»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: respetar formato 12h/24h según locale del usuario.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-timeline",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Timeline",
+    "en": "Timeline"
+   },
+   "summary": "Mostrar una secuencia temporal de eventos (historial de pedido, actividad de ticket, auditoría, onboarding).",
+   "explanation": "Orden cronológico claro (más reciente arriba o abajo; ser consistente).; Marca de tiempo legible y relativa cuando ayuda (“hace 2 h”) + absoluta.; Icono o color por tipo de evento.",
+   "when_to_apply": "Variantes: Vertical activity feed; Horizontal (procesos cortos); Con contraste de “usuario vs sistema”; Expandable items",
+   "how_to_apply": [
+    "Orden cronológico claro (más reciente arriba o abajo; ser consistente).",
+    "Marca de tiempo legible y relativa cuando ayuda (“hace 2 h”) + absoluta.",
+    "Icono o color por tipo de evento.",
+    "Agrupar eventos del mismo día si hay muchos.",
+    "Enlazar al detalle del evento cuando exista."
+   ],
+   "common_violation": "Timeline sin horas/fechas precisas en contextos de auditoría. / Demasiado detalle en cada nodo (mejor resumen + expandir).",
+   "application_example": "Ejemplos: Ant Design Timeline.; Activity feeds en Jira, HubSpot, Linear.; Carbon activity / history patterns.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Timeline?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Timeline sin horas/fechas precisas en contextos de auditoría.». ¿Qué componente se está incumpliendo?",
+     "a": "co-timeline"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Timeline»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: orden cronológico claro (más reciente arriba o abajo; ser consistente).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-toast",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Toast",
+    "en": "Toast"
+   },
+   "summary": "Feedback breve y no bloqueante sobre el resultado de una acción (“Guardado”, “Enlace copiado”). Desaparece solo tras unos segundos.",
+   "explanation": "Mensajes cortos y específicos.; No usar para errores que el usuario debe corregir en un formulario (mejor inline).; Posición consistente (esquina o borde).",
+   "when_to_apply": "Variantes: Success / info / warning / error; Con acción corta (“Deshacer”); Persistente hasta dismiss (más cercano a snackbar)",
+   "how_to_apply": [
+    "Mensajes cortos y específicos.",
+    "No usar para errores que el usuario debe corregir en un formulario (mejor inline).",
+    "Posición consistente (esquina o borde).",
+    "Permitir cerrar manualmente.",
+    "Evitar apilar demasiados."
+   ],
+   "common_violation": "Toast para errores críticos de formulario. / Desaparición demasiado rápida.",
+   "application_example": "Ejemplos: Material Snackbar (concepto cercano).; Ant Design message / notification ligeras.; Feedback de “copiado” en apps modernas.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Toast?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Toast para errores críticos de formulario. / Desaparición demasiado rápida.». ¿Qué componente se está incumpliendo?",
+     "a": "co-toast"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Toast»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mensajes cortos y específicos.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-tooltip",
+   "confidence": "media",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Tooltip",
+    "en": "Tooltip"
+   },
+   "summary": "Información breve y contextual al pasar el cursor o al enfocar (nombre de icon-only, atajo, aclaración corta).",
+   "explanation": "Texto corto (idealmente una línea).; Solo para información suplementaria, no crítica.; Aparecer con delay ligero; desaparecer al salir o al pulsar Esc.",
+   "when_to_apply": "Variantes: Plain text tooltip; Con atajo de teclado; Rich tooltip (raro; preferir popover si hay más…",
+   "how_to_apply": [
+    "Texto corto (idealmente una línea).",
+    "Solo para información suplementaria, no crítica.",
+    "Aparecer con delay ligero; desaparecer al salir o al pulsar Esc.",
+    "Posición que no tape el trigger ni contenido esencial.",
+    "En táctil, valorar alternativas (no hay hover fiable)."
+   ],
+   "common_violation": "Información obligatoria solo en tooltip. / Tooltips largos o con acciones dentro.",
+   "application_example": "Ejemplos: Material tooltips.; Apple help tags / tooltips en macOS.; Icon buttons en toolbars con nombre en tooltip + aria-label.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tooltip?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Información obligatoria solo en tooltip. / Tooltips largos o con acciones dentro.». ¿Qué componente se está incumpliendo?",
+     "a": "co-tooltip"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tooltip»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: texto corto (idealmente una línea).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-transfer-list",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Transfer list",
+    "en": "Transfer list"
+   },
+   "summary": "Mover elementos entre dos listas (disponibles ↔ seleccionados), típico en asignación de permisos, columnas visibles, usuarios a un grupo.",
+   "explanation": "Títulos claros en ambas listas.; Búsqueda en listas largas.; Acciones: mover uno, mover todos; orden en la lista destino si importa.",
+   "when_to_apply": "Variantes: Classic dual listbox; Con árbol en el origen; “Add” desde tabla hacia chips/lista",
+   "how_to_apply": [
+    "Títulos claros en ambas listas.",
+    "Búsqueda en listas largas.",
+    "Acciones: mover uno, mover todos; orden en la lista destino si importa.",
+    "Contadores de ítems.",
+    "Validar mínimos/máximos de selección."
+   ],
+   "common_violation": "Listas enormes sin búsqueda. / No poder reordenar el destino cuando el orden cuenta.",
+   "application_example": "Ejemplos: Ant Design Transfer.; Patrones de “column picker” y asignación de roles en admin B2B.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Transfer list?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Listas enormes sin búsqueda. / No poder reordenar el destino cuando el orden cuenta.». ¿Qué componente se está incumpliendo?",
+     "a": "co-transfer-list"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Transfer list»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: títulos claros en ambas listas.",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "co-tree",
+   "confidence": "sin_dato",
+   "family": "componentes-ui",
+   "type": "component",
+   "name": {
+    "es": "Tree / Tree view",
+    "en": "Tree / Tree view"
+   },
+   "summary": "Mostrar jerarquías expandibles (carpetas, organigrama, categorías, navegación anidada de IA).",
+   "explanation": "Expand/collapse por nodo; estado visible (chevron).; Indentación clara por nivel.; Selección de nodo distinta de expandir.",
+   "when_to_apply": "Variantes: Single select / multi select; Con iconos de tipo; Lazy-loaded children; Tree + panel de detalle",
+   "how_to_apply": [
+    "Expand/collapse por nodo; estado visible (chevron).",
+    "Indentación clara por nivel.",
+    "Selección de nodo distinta de expandir.",
+    "Virtualizar árboles muy grandes.",
+    "Acciones contextuales por nodo (menú) sin saturar."
+   ],
+   "common_violation": "Árbol como única navegación en movil sin alternativa. / Click en label que a veces expande y a veces selecciona sin regla clara.",
+   "application_example": "Ejemplos: APG Tree View.; Ant Design Tree / DirectoryTree.; Carbon tree / file browser patterns.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tree / Tree view?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Árbol como única navegación en movil sin alternativa. / Click en label que a veces expande y a veces…». ¿Qué componente se está incumpliendo?",
+     "a": "co-tree"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tree / Tree view»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: expand/collapse por nodo; estado visible (chevron).",
+   "related": [],
+   "tags": [
+    "componentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  }
+ ]
+}

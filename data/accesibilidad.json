@@ -1,0 +1,554 @@
+{
+ "schema_version": 1,
+ "family": "accesibilidad",
+ "title": {
+  "es": "Accesibilidad",
+  "en": "Accessibility"
+ },
+ "cards": [
+  {
+   "id": "ax-aria",
+   "confidence": "sin_dato",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "ARIA — Guía práctica para designers y revisión",
+    "en": "Aria"
+   },
+   "summary": "WAI-ARIA Authoring Practices Guide (APG) — patrones validados de widgets.",
+   "explanation": "Widgets custom sin equivalente nativo (tabs, tree, combobox, carousel complejo).; Nombre accesible cuando no hay texto visible (icon-only button → aria-label).; Estados que el HTML no expresa (expandido/colapsado, seleccionado, inválido, busy).",
+   "when_to_apply": "Al diseñar o revisar: aria — guía práctica para designers y revisión",
+   "how_to_apply": [
+    "Widgets custom sin equivalente nativo (tabs, tree, combobox, carousel complejo).",
+    "Nombre accesible cuando no hay texto visible (icon-only button → aria-label).",
+    "Estados que el HTML no expresa (expandido/colapsado, seleccionado, inválido, busy).",
+    "Regiones live para mensajes dinámicos (toasts, errores, actualizaciones).",
+    "Landmarks cuando la estructura semántica no es suficiente."
+   ],
+   "common_violation": "div + onClick sin role ni teclado. / aria-label que contradice el texto visible.",
+   "application_example": "En tu pantalla, verifica: widgets custom sin equivalente nativo (tabs, tree, combobox, carousel complejo).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: ARIA — Guía práctica para designers y revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «div + onClick sin role ni teclado. / aria-label que contradice el texto visible.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-aria"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «ARIA — Guía práctica para designers y revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: widgets custom sin equivalente nativo (tabs, tree, combobox, carousel complejo).",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ax-color",
+   "confidence": "media",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Color — Guía práctica de revisión (más allá del contraste)",
+    "en": "Color"
+   },
+   "summary": "El contraste es necesario pero no suficiente. Esta guía cubre el uso del color como portador de significado.",
+   "explanation": "Errores no se indican solo en rojo (añadir icono, texto “Error”, borde + mensaje).; Éxito no se indica solo en verde.; Campos obligatorios no se marcan solo con color.",
+   "when_to_apply": "Al diseñar o revisar: color — guía práctica de revisión (más allá del contraste)",
+   "how_to_apply": [
+    "Errores no se indican solo en rojo (añadir icono, texto “Error”, borde + mensaje).",
+    "Éxito no se indica solo en verde.",
+    "Campos obligatorios no se marcan solo con color.",
+    "Links no se distinguen solo por color (subrayado u otro indicador).",
+    "Estados selected / active / current tienen indicador adicional (peso, icono, shape, texto)."
+   ],
+   "common_violation": "Semáforos solo rojo/ámbar/verde sin icono ni texto. / “Los campos en rojo son obligatorios”.",
+   "application_example": "En tu pantalla, verifica: errores no se indican solo en rojo (añadir icono, texto “Error”, borde + mensaje).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Color — Guía práctica de revisión (más allá del contraste)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Semáforos solo rojo/ámbar/verde sin icono ni texto. / “Los campos en rojo son obligatorios”.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-color"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Color — Guía práctica de revisión (más allá del contraste)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: errores no se indican solo en rojo (añadir icono, texto “Error”, borde + mensaje).",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+   },
+   "verified": false,
+   "verification": {
+    "status": "parcial",
+    "checked": "2026-12-21",
+    "against": "WCAG 2.2, SC 1.4.1 Use of Color (Nivel A)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+    "note": "El principio de no usar solo el color coincide con W3C. Las recomendaciones de diseño concretas son guía práctica de tu base."
+   }
+  },
+  {
+   "id": "ax-contrast",
+   "confidence": "alta",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Contraste — Guía práctica de revisión",
+    "en": "Contrast"
+   },
+   "summary": "Texto normal (< 18pt / < 14pt bold): 4.5:1",
+   "explanation": "Texto normal (< 18pt / < 14pt bold): 4.5:1; Texto grande (≥ 18pt o ≥ 14pt bold): 3:1; Componentes UI, iconos, gráficos significativos, indicadores de foco: 3:1",
+   "when_to_apply": "Al diseñar o revisar: contraste — guía práctica de revisión",
+   "how_to_apply": [
+    "Texto normal (< 18pt / < 14pt bold): 4.5:1",
+    "Texto grande (≥ 18pt o ≥ 14pt bold): 3:1",
+    "Componentes UI, iconos, gráficos significativos, indicadores de foco: 3:1",
+    "Texto AAA (opcional, más estricto): 7:1 (normal) / 4.5:1 (grande)"
+   ],
+   "common_violation": "Gris claro sobre blanco para texto secundario o placeholders. / Botones “ghost” o outlines con borde demasiado suave.",
+   "application_example": "En tu pantalla, verifica: texto normal (< 18pt / < 14pt bold): 4.5:1",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Contraste — Guía práctica de revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Gris claro sobre blanco para texto secundario o placeholders.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-contrast"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Contraste — Guía práctica de revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: texto normal (< 18pt / < 14pt bold): 4.5:1",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+   },
+   "verified": false,
+   "verification": {
+    "status": "verificada",
+    "checked": "2026-12-21",
+    "against": "WCAG 2.2, SC 1.4.3 Contrast (Minimum)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "note": "4.5:1 para texto normal y 3:1 para texto grande (18 pt o 14 pt en negrita) coinciden con W3C. Los 3:1 para componentes de UI coinciden con SC 1.4.11."
+   }
+  },
+  {
+   "id": "ax-focus",
+   "confidence": "alta",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Focus — Guía práctica de revisión",
+    "en": "Focus"
+   },
+   "summary": "El indicador de foco es el “cursor” de quien navega con teclado. Si no se ve, la interfaz es inusable para ellos.",
+   "explanation": "2.4.7 Focus Visible (AA): Debe haber un indicador visible cuando un elemento recibe foco de teclado.; 2.4.11 Focus Not Obscured (AA): El elemento con foco no puede quedar completamente oculto por contenido del autor (headers sticky, cookies, etc.).; 1.4.11 Non-text Contrast",
+   "when_to_apply": "Al diseñar o revisar: focus — guía práctica de revisión",
+   "how_to_apply": [
+    "2.4.7 Focus Visible (AA): Debe haber un indicador visible cuando un elemento recibe foco de teclado.",
+    "2.4.11 Focus Not Obscured (AA): El elemento con foco no puede quedar completamente oculto por contenido del autor (headers sticky, cookies, etc.).",
+    "1.4.11 Non-text Contrast: El indicador debe tener al menos 3:1 de contraste con los colores adyacentes.",
+    "2.4.13 Focus Appearance (AAA): Área mínima y contraste reforzados (buena práctica aunque sea AAA)."
+   ],
+   "common_violation": "outline: none global sin reemplazo. / Indicador de 1 px o color de marca de bajo contraste.",
+   "application_example": "En tu pantalla, verifica: 2.4.7 Focus Visible (AA): Debe haber un indicador visible cuando un elemento recibe foco de teclado.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Focus — Guía práctica de revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «outline: none global sin reemplazo. / Indicador de 1 px o color de marca de bajo contraste.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-focus"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Focus — Guía práctica de revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: 2.4.7 Focus Visible (AA): Debe haber un indicador visible cuando un elemento recibe foco de teclado.",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"
+   },
+   "verified": false,
+   "verification": {
+    "status": "verificada",
+    "checked": "2026-12-21",
+    "against": "WCAG 2.2, SC 2.4.7, 2.4.11, 1.4.11 y 2.4.13",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+    "note": "Niveles y requisitos confirmados: 2.4.7 y 2.4.11 son AA, 1.4.11 es AA con 3:1 y 2.4.13 es AAA."
+   }
+  },
+  {
+   "id": "ax-forms",
+   "confidence": "sin_dato",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Formularios",
+    "en": "Forms"
+   },
+   "summary": "Los formularios concentran gran parte de las barreras: labels, errores, teclado y anuncios a screen readers.",
+   "explanation": "Cada campo tiene label visible asociado (no solo placeholder).; Placeholder es ayuda, no sustituto del label.; Campos relacionados agrupados (fieldset + legend o equivalente visual + semántico).",
+   "when_to_apply": "Al diseñar o revisar: formularios",
+   "how_to_apply": [
+    "Cada campo tiene label visible asociado (no solo placeholder).",
+    "Placeholder es ayuda, no sustituto del label.",
+    "Campos relacionados agrupados (fieldset + legend o equivalente visual + semántico).",
+    "Instrucciones claras antes o junto al campo (formato de fecha, requisitos de contraseña…).",
+    "Campos obligatorios indicados de forma visual y programática (texto “obligatorio” o equivalente, no solo asterisco rojo)."
+   ],
+   "common_violation": "Placeholder como único label. / Asterisco rojo sin texto “obligatorio”.",
+   "application_example": "En tu pantalla, verifica: cada campo tiene label visible asociado (no solo placeholder).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Formularios?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Placeholder como único label. / Asterisco rojo sin texto “obligatorio”.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-forms"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Formularios»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: cada campo tiene label visible asociado (no solo placeholder).",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ax-inclusive-writing",
+   "confidence": "media",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Lenguaje inclusivo en textos de interfaz",
+    "en": "Lenguaje inclusivo en textos de interfaz"
+   },
+   "summary": "Accesibilidad es el destino (que nadie quede fuera por una discapacidad); diseño inclusivo apunta a ese destino y es más amplio: edad, género, cultura, idioma, situación (cap. 5, pp.",
+   "explanation": "wcag summary, screen readers, stress case, product voice principles Metts y Welfle, Writing Is Designing (2020), cap. 5 (pp. 74–85). Resumen propio en voz del estudio. Los ejemplos de productos del libro (apps de 2018–2019) se descartaron por obsoletos; los ejemplos aquí son propios.",
+   "when_to_apply": "Al diseñar o revisar: lenguaje inclusivo en textos de interfaz",
+   "how_to_apply": [
+    "Discapacidad situacional: una interfaz sin contacto sirve a quien tiene una mano ocupada con un bebé",
+    "Pregunta datos personales solo si hacen falta, y explica por qué. Pedir «sexo",
+    "Pronombres: pídelos aparte del género (si hace falta), no los llames «preferidos» y hazlos editables.",
+    "Evita lenguaje que asigna valor a rasgos: en lugar de «sufre de», «postrado en silla de ruedas» o «superó la adversidad», usa descripciones neutras…",
+    "Evita lenguaje prescriptivo sobre quién usa el producto: «ayuda a crear gráficos y fotos» incluye más que «es para diseñadores y fotógrafos»."
+   ],
+   "common_violation": "Se omite esta práctica: discapacidad situacional: una interfaz sin contacto sirve a quien tiene una mano ocupada con un bebé",
+   "application_example": "En tu pantalla, verifica: discapacidad situacional: una interfaz sin contacto sirve a quien tiene una mano ocupada con un bebé",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Lenguaje inclusivo en textos de interfaz?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: discapacidad situacional: una interfaz sin contacto sirve a quien tiene una mano…». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-inclusive-writing"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Lenguaje inclusivo en textos de interfaz»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: discapacidad situacional: una interfaz sin contacto sirve a quien tiene una mano ocupada con un bebé",
+   "related": [
+    "ax-wcag-summary",
+    "ax-screen-readers"
+   ],
+   "tags": [
+    "inclusive-design",
+    "writing",
+    "accessibility"
+   ],
+   "source": {
+    "author": "Metts y Welfle, Writing Is Designing (2020), cap. 5 (pp. 74–85). Resumen propio en voz del estudio.",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ax-keyboard",
+   "confidence": "media",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Teclado — Guía práctica de revisión",
+    "en": "Keyboard"
+   },
+   "summary": "Si una interfaz se puede usar completa solo con teclado, suele ser usable con la mayoría de dispositivos de entrada alternativos.",
+   "explanation": "Define estados :focus-visible en el design system (no solo hover).; Documenta el comportamiento de teclado de cada componente complejo.; Evita depender de hover para revelar acciones críticas.",
+   "when_to_apply": "Al diseñar o revisar: teclado — guía práctica de revisión",
+   "how_to_apply": [
+    "Define estados :focus-visible en el design system (no solo hover).",
+    "Documenta el comportamiento de teclado de cada componente complejo.",
+    "Evita depender de hover para revelar acciones críticas.",
+    "Asegura que el orden visual coincida con el orden de lectura esperado."
+   ],
+   "common_violation": "Se omite esta práctica: define estados :focus-visible en el design system (no solo hover).",
+   "application_example": "En tu pantalla, verifica: define estados :focus-visible en el design system (no solo hover).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Teclado — Guía práctica de revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: define estados :focus-visible en el design system (no solo hover).». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-keyboard"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Teclado — Guía práctica de revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: define estados :focus-visible en el design system (no solo hover).",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+   },
+   "verified": false,
+   "verification": {
+    "status": "parcial",
+    "checked": "2026-12-21",
+    "against": "WCAG 2.2, SC 2.1.1 Keyboard (Nivel A)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    "note": "Que toda la funcionalidad sea operable por teclado coincide con W3C. Las prácticas para design system son guía de tu base."
+   }
+  },
+  {
+   "id": "ax-pdf-screen-readers",
+   "confidence": "sin_dato",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "PDF y screen readers — Guía práctica de revisión",
+    "en": "Pdf Screen Readers"
+   },
+   "summary": "Un PDF “bonito” no es accesible por defecto. Los screen readers necesitan estructura etiquetada (tags), orden de lectura lógico y alternativas textuales.",
+   "explanation": "Crear desde origen accesible (Word, InDesign, HTML) con estilos semánticos.; Etiquetar en la exportación y reparar en Acrobat cuando haga falta.; Preferir HTML responsive cuando el contenido no requiere PDF.",
+   "when_to_apply": "Al diseñar o revisar: pdf y screen readers — guía práctica de revisión",
+   "how_to_apply": [
+    "Crear desde origen accesible (Word, InDesign, HTML) con estilos semánticos.",
+    "Etiquetar en la exportación y reparar en Acrobat cuando haga falta.",
+    "Preferir HTML responsive cuando el contenido no requiere PDF.",
+    "Documentos largos: portada + TOC + headings claros + bookmarks."
+   ],
+   "common_violation": "PDF escaneado sin OCR ni tags. / Exportar desde Word/PowerPoint sin revisar tags.",
+   "application_example": "En tu pantalla, verifica: crear desde origen accesible (Word, InDesign, HTML) con estilos semánticos.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: PDF y screen readers — Guía práctica de revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «PDF escaneado sin OCR ni tags. / Exportar desde Word/PowerPoint sin revisar tags.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-pdf-screen-readers"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «PDF y screen readers — Guía práctica de revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: crear desde origen accesible (Word, InDesign, HTML) con estilos semánticos.",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ax-screen-readers",
+   "confidence": "media",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "Screen readers — Guía práctica de revisión",
+    "en": "Screen Readers"
+   },
+   "summary": "Los screen readers (NVDA, JAWS, VoiceOver, TalkBack, Narrator) transforman la interfaz en voz o braille. La revisión no requiere ser experto",
+   "explanation": "Windows: NVDA (gratis) o Narrator.; Mac / iOS: VoiceOver (integrado).; Android: TalkBack.",
+   "when_to_apply": "Al diseñar o revisar: screen readers — guía práctica de revisión",
+   "how_to_apply": [
+    "Windows: NVDA (gratis) o Narrator.",
+    "Mac / iOS: VoiceOver (integrado).",
+    "Android: TalkBack.",
+    "No hace falta probar todos en cada release; elige uno de escritorio + uno móvil para flujos críticos."
+   ],
+   "common_violation": "Se omite esta práctica: windows: NVDA (gratis) o Narrator.",
+   "application_example": "En tu pantalla, verifica: windows: NVDA (gratis) o Narrator.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Screen readers — Guía práctica de revisión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: windows: NVDA (gratis) o Narrator.». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-screen-readers"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Screen readers — Guía práctica de revisión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: windows: NVDA (gratis) o Narrator.",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ax-wcag-summary",
+   "confidence": "media",
+   "family": "accesibilidad",
+   "type": "accessibility",
+   "name": {
+    "es": "WCAG — Resumen práctico para revisar diseños",
+    "en": "Wcag Summary"
+   },
+   "summary": "Guía operativa para designers. No es la especificación completa. Enfócate en Level AA (el objetivo más habitual en productos digitales).",
+   "explanation": "Perceivable: ¿Se puede percibir el contenido (ver, oír, leer)?; Operable: ¿Se puede usar solo con teclado / sin ratón?; Understandable: ¿Se entiende y es predecible?",
+   "when_to_apply": "Al diseñar o revisar: wcag — resumen práctico para revisar diseños",
+   "how_to_apply": [
+    "Perceivable: ¿Se puede percibir el contenido (ver, oír, leer)?",
+    "Operable: ¿Se puede usar solo con teclado / sin ratón?",
+    "Understandable: ¿Se entiende y es predecible?",
+    "Robust: ¿Funciona con tecnologías de asistencia actuales?"
+   ],
+   "common_violation": "Revisar solo el contraste y olvidar los otros tres principios: operable, comprensible y robusto.",
+   "application_example": "En tu pantalla, verifica: perceivable: ¿Se puede percibir el contenido (ver, oír, leer)?",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: WCAG — Resumen práctico para revisar diseños?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: perceivable: ¿Se puede percibir el contenido (ver, oír, leer)?». ¿Qué criterio de accesibilidad se está incumpliendo?",
+     "a": "ax-wcag-summary"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «WCAG — Resumen práctico para revisar diseños»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: perceivable: ¿Se puede percibir el contenido (ver, oír, leer)?",
+   "related": [],
+   "tags": [
+    "accesibilidad"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+   },
+   "verified": false,
+   "verification": {
+    "status": "parcial",
+    "checked": "2026-12-21",
+    "against": "WCAG 2.2, SC 2.4.11, 2.4.13 y 2.5.8",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+    "note": "Verificados: foco no oculto (AA), apariencia del foco (AAA) y tamaño mínimo de 24x24 px (AA). El resto del resumen no se contrastó criterio por criterio."
+   }
+  }
+ ]
+}

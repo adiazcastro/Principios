@@ -1,0 +1,1947 @@
+{
+ "schema_version": 1,
+ "family": "principios-ui",
+ "title": {
+  "es": "Principios de diseño y usabilidad",
+  "en": "Design and Usability Principles"
+ },
+ "cards": [
+  {
+   "id": "pr-accessible-web-typography-practices",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Tipografía web accesible: prácticas base",
+    "en": "Accessible Web Typography Practices"
+   },
+   "summary": "Una gran parte de la accesibilidad web es tipografía: la mayoría del contenido llega como texto.",
+   "explanation": "Fijar el font-size del html en % (100 % = tamaño por defecto del navegador, normalmente 16 px) y derivar todo lo demás con rem/em.; Fijarlo en px pisa la preferencia del usuario (por ejemplo, baja visión que subió el tamaño en el navegador). Es el error de consejo más repetido.; Ventaja",
+   "when_to_apply": "Al diseñar o revisar: tipografía web accesible: prácticas base",
+   "how_to_apply": [
+    "Fijar el font-size del html en % (100 % = tamaño por defecto del navegador, normalmente 16 px) y derivar todo lo demás con rem/em.",
+    "Fijarlo en px pisa la preferencia del usuario (por ejemplo, baja visión que subió el tamaño en el navegador). Es el error de consejo más repetido.",
+    "Ventaja: para pantallas grandes basta subir el base (p. ej. 112,5 % ≈ 18 px) y todo escala.",
+    "Cuidado con tipografía fluida basada en vw: las unidades de viewport no respetan siempre el zoom del navegador."
+   ],
+   "common_violation": "Se omite esta práctica: fijar el font-size del html en % (100 % = tamaño por defecto del navegador, normalmente 16 px) y derivar todo lo demás…",
+   "application_example": "En tu pantalla, verifica: fijar el font-size del html en % (100 % = tamaño por defecto del navegador, normalmente 16 px) y derivar todo lo demás con rem/em.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tipografía web accesible: prácticas base?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: fijar el font-size del html en % (100 % = tamaño por defecto del navegador…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-accessible-web-typography-practices"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tipografía web accesible: prácticas base»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: fijar el font-size del html en % (100 % = tamaño por defecto del navegador, normalmente 16 px) y derivar todo…",
+   "related": [
+    "ax-wcag-summary",
+    "ax-contrast",
+    "pr-legibility-and-intelligibility"
+   ],
+   "tags": [
+    "typography",
+    "accessibility",
+    "rem",
+    "legibility",
+    "contrast"
+   ],
+   "source": {
+    "author": "Better Web Type, «5 Keys to Accessible Web Typography» (2019); «Flexible typography for component systems».",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-affective-color-palettes",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Color afectivo en paletas de visualización",
+    "en": "Color afectivo en paletas"
+   },
+   "summary": "Estudio (Bartram, Patra & Stone, CHI 2017): tres estudios sobre cómo luminosidad, croma y matiz de paletas de 5 colores comunican afecto en visualizaciones categóricas. Preguntan",
+   "explanation": "Punto de partida para elegir paletas por intención (confianza vs energía) en dashboards o marca, sin sustituir pruebas con el público real (chart visual design rules, color).; Mantener contraste y accesibilidad: contrast, wcag summary.",
+   "when_to_apply": "Al diseñar o revisar: color afectivo en paletas de visualización",
+   "how_to_apply": [
+    "Punto de partida para elegir paletas por intención (confianza vs energía) en dashboards o marca, sin sustituir pruebas con el público real (chart…",
+    "Mantener contraste y accesibilidad: contrast, wcag summary."
+   ],
+   "common_violation": "Se omite esta práctica: punto de partida para elegir paletas por intención (confianza vs energía) en dashboards o marca, sin sustituir pruebas…",
+   "application_example": "En tu pantalla, verifica: punto de partida para elegir paletas por intención (confianza vs energía) en dashboards o marca, sin sustituir pruebas con el…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Color afectivo en paletas de visualización?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: punto de partida para elegir paletas por intención (confianza vs energía) en…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-affective-color-palettes"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Color afectivo en paletas de visualización»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: punto de partida para elegir paletas por intención (confianza vs energía) en dashboards o marca, sin…",
+   "related": [],
+   "tags": [
+    "color",
+    "affect",
+    "palette",
+    "emotion",
+    "chi"
+   ],
+   "source": {
+    "author": "Bartram, Patra & Stone, «Affective Color in Visualization», CHI 2017. Síntesis propia en voz del estudio",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-clarity",
+   "confidence": "sin_dato",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Claridad",
+    "en": "Clarity"
+   },
+   "summary": "Hacer evidente qué es cada cosa, qué sucede al interactuar y cuál es el siguiente paso.",
+   "explanation": "Usa labels precisos y consistentes.; Explica consecuencias cuando una acción no sea obvia.; Muestra estados y mensajes concretos.",
+   "when_to_apply": "Al diseñar o revisar: claridad",
+   "how_to_apply": [
+    "Usa labels precisos y consistentes.",
+    "Explica consecuencias cuando una acción no sea obvia.",
+    "Muestra estados y mensajes concretos.",
+    "Distingue visualmente contenido, controles y feedback.",
+    "Valida si el usuario puede interpretar la pantalla sin ayuda externa."
+   ],
+   "common_violation": "Botones vagos como “OK” o “Continuar”. / Iconos sin contexto.",
+   "application_example": "Ejemplos: Botón “Guardar borrador”.; Mensaje de error que explica el campo exacto y el motivo.; Estado vacío con indicación de qué hacer.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Claridad?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Botones vagos como “OK” o “Continuar”. / Iconos sin contexto.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-clarity"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Claridad»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Se entiende esto al primer vistazo?",
+   "related": [],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-cognitive-bias-families-and-design-levers",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Clasificación de sesgos por familia y palanca de diseño",
+    "en": "Cognitive Bias Families And Design Levers"
+   },
+   "summary": "La fuente no clasifica por familia; solo cita el Cognitive Bias Codex como base. Agrupo los sesgos que usa en cuatro familias según lo que hacen en la experiencia del usuario.",
+   "explanation": "Regla práctica mía: si el usuario vería el mecanismo y seguiría de acuerdo, es apoyo; si necesita no verlo, es explotación. cognitive biases by product sector, cognitive bias catalog, cognitive bias, cognitive heuristic",
+   "when_to_apply": "Al diseñar o revisar: clasificación de sesgos por familia y palanca de diseño",
+   "how_to_apply": [
+    "A. Atención y memoria (qué notan y recuerdan): availability and recency bias, negativity bias, illusory truth effect, mere exposure effect, serial…",
+    "B. Creencias y juicio (cómo interpretan): confirmation bias, authority bias, halo effect, overconfidence, optimism bias, illusion of control…",
+    "C. Valor y decisión económica (cómo deciden): loss aversion, endowment effect, ikea effect, sunk cost fallacy, mental accounting, present bias…",
+    "D. Inercia y entorno social (qué hacen por defecto o por otros): status quo bias, default effect, choice overload, omission bias, herding bandwagon…"
+   ],
+   "common_violation": "Se omite esta práctica: a. Atención y memoria (qué notan y recuerdan): availability and recency bias, negativity bias, illusory truth effect…",
+   "application_example": "En tu pantalla, verifica: a. Atención y memoria (qué notan y recuerdan): availability and recency bias, negativity bias, illusory truth effect, mere…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Clasificación de sesgos por familia y palanca de diseño?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: a. Atención y memoria (qué notan y recuerdan)». ¿Qué principio se está incumpliendo?",
+     "a": "pr-cognitive-bias-families-and-design-levers"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Clasificación de sesgos por familia y palanca de diseño»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: a. Atención y memoria (qué notan y recuerdan): availability and recency bias, negativity bias, illusory truth…",
+   "related": [],
+   "tags": [
+    "cognitive-bias",
+    "classification",
+    "nudge",
+    "ethics",
+    "dark-patterns"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Sesgos Cognitivos por Sector (documento de resumen generado para…",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-cognitive-load-system-1-system-2-and-choice",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Carga cognitiva, Sistema 1 y 2 y exceso de opciones",
+    "en": "Carga cognitiva, Sistema 1 y 2 y exceso de opciones"
+   },
+   "summary": "Siguiendo a Kahneman (Thinking, Fast and Slow): el Sistema 1 es rápido, automático y barato en energía, pero propenso a error y se satura; el Sistema 2 es deliberado, analítico y lento.",
+   "explanation": "No abrumar con información para persuadir: más datos saturan el Sistema 2.; No dificultar la vida a usuarios habituales: sitios que se usan mucho se vuelven intuitivos (Sistema 1); un rediseño brusco los saca de ahí. Cambiar de forma incremental.; Simplificar la decisión: pocas opciones distintas entre sí.",
+   "when_to_apply": "Al diseñar o revisar: carga cognitiva, sistema 1 y 2 y exceso de opciones",
+   "how_to_apply": [
+    "No abrumar con información para persuadir: más datos saturan el Sistema 2.",
+    "No dificultar la vida a usuarios habituales: sitios que se usan mucho se vuelven intuitivos (Sistema 1); un rediseño brusco los saca de ahí.",
+    "Simplificar la decisión: pocas opciones distintas entre sí. Muchas opciones aumentan el tiempo de decisión y el abandono; ver hicks law.",
+    "Minimizar el ruido, mostrar a los stakeholders la importancia de la simplicidad, adoptar un proceso de simplificación, usar el diseño para dirigir la…"
+   ],
+   "common_violation": "Se omite esta práctica: no abrumar con información para persuadir: más datos saturan el Sistema 2.",
+   "application_example": "En tu pantalla, verifica: no abrumar con información para persuadir: más datos saturan el Sistema 2.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Carga cognitiva, Sistema 1 y 2 y exceso de opciones?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: no abrumar con información para persuadir: más datos saturan el Sistema 2.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-cognitive-load-system-1-system-2-and-choice"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Carga cognitiva, Sistema 1 y 2 y exceso de opciones»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: no abrumar con información para persuadir: más datos saturan el Sistema 2.",
+   "related": [
+    "pa-navigation"
+   ],
+   "tags": [
+    "cognitive-load",
+    "system-1-system-2",
+    "hicks-law",
+    "simplification"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Paul Boag, Click! How to Encourage Clicks Without Shady Tricks…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-content-usability-legibility-readability-comprehension",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Usabilidad del contenido: legibilidad, lectura y comprensión",
+    "en": "Usabilidad del contenido"
+   },
+   "summary": "El texto también se somete al análisis costo-beneficio del usuario: costo = esfuerzo de leer; beneficio = lo que gana. Las barreras caen en tres niveles.",
+   "explanation": "Reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso NN/g, sin fecha en el extracto).; «Los usuarios leen 28 % de las palabras» es una cifra de estudios antiguos de NN/g; dato fechado, usar como orden de magnitud.; Los niveles de grado escolar son de EE. UU.",
+   "when_to_apply": "Al diseñar o revisar: usabilidad del contenido: legibilidad, lectura y comprensión",
+   "how_to_apply": [
+    "Reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso NN/g, sin fecha en el extracto).",
+    "«Los usuarios leen 28 % de las palabras» es una cifra de estudios antiguos de NN/g; dato fechado, usar como orden de magnitud.",
+    "Los niveles de grado escolar son de EE. UU. y en español hay que usar fórmulas adaptadas (p. ej."
+   ],
+   "common_violation": "Se omite esta práctica: reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso NN/g, sin fecha en el extracto).",
+   "application_example": "En tu pantalla, verifica: reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso NN/g, sin fecha en el extracto).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Usabilidad del contenido: legibilidad, lectura y comprensión?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-content-usability-legibility-readability-comprehension"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Usabilidad del contenido: legibilidad, lectura y comprensión»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: reescribir páginas B2B subió la retención de características de 33 % a 65 % (caso NN/g, sin fecha en el…",
+   "related": [
+    "pr-legibility-and-intelligibility",
+    "pr-accessible-web-typography-practices"
+   ],
+   "tags": [
+    "content",
+    "readability",
+    "comprehension",
+    "scanning",
+    "nngroup"
+   ],
+   "source": {
+    "author": "NN/g, apunte del curso de UX research training (resumen sobre content usability).",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-crap-contrast-repetition-alignment-proximity",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "CRAP: contraste, repetición, alineación y proximidad",
+    "en": "Crap Contrast Repetition Alignment Proximity"
+   },
+   "summary": "El diseño visual no es «decorar las paredes de la sala»: afecta la usabilidad. Las personas creen que lo atractivo es más fácil de usar (efecto de usabilidad estética), y además cuatro…",
+   "explanation": "Contraste: dirige la mirada a lo importante. Si «Añadir a la cesta» y «Cancelar» tienen el mismo formato, la persona debe leer ambos. Opciones simples: reducir la profundidad aparente del botón secundario, cambiar su fuente o convertirlo en enlace; también negrita, mayúsculas o color con mesura. Ojo",
+   "when_to_apply": "Al diseñar o revisar: crap: contraste, repetición, alineación y proximidad",
+   "how_to_apply": [
+    "Contraste: dirige la mirada a lo importante. Si «Añadir a la cesta» y «Cancelar» tienen el mismo formato, la persona debe leer ambos.",
+    "Repetición: en realidad es consistencia: lo similar se presenta igual. Interna (fuentes, iconos, encabezados, enlaces, listas, layout) y externa (con…",
+    "Alineación y proximidad: lo alineado y lo cercano se percibe como relacionado. Ver gestalt laws. No leí estos dos apartados del artículo"
+   ],
+   "common_violation": "Se omite esta práctica: contraste: dirige la mirada a lo importante. Si «Añadir a la cesta» y «Cancelar» tienen el mismo formato, la persona…",
+   "application_example": "En tu pantalla, verifica: contraste: dirige la mirada a lo importante. Si «Añadir a la cesta» y «Cancelar» tienen el mismo formato, la persona debe leer…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: CRAP: contraste, repetición, alineación y proximidad?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: contraste: dirige la mirada a lo importante.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-crap-contrast-repetition-alignment-proximity"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «CRAP: contraste, repetición, alineación y proximidad»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: contraste: dirige la mirada a lo importante. Si «Añadir a la cesta» y «Cancelar» tienen el mismo formato, la…",
+   "related": [
+    "pr-ui-visual-hierarchy-size-color-position-proximity",
+    "pa-button-types-cta-primary-secondary-tertiary"
+   ],
+   "tags": [
+    "visual-design",
+    "contrast",
+    "consistency",
+    "alignment",
+    "proximity"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: David Travis et al., Bright Ideas for User Experience Designers…",
+    "year": 2010,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-designing-for-cognitive-impairment-and-older-adults",
+   "confidence": "baja",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Diseño para deterioro cognitivo y personas mayores",
+    "en": "Designing For Cognitive Impairment And Older Adults"
+   },
+   "summary": "Citando a Hofmann et al. (1996) y revisiones posteriores: dificultad para entender las instrucciones de las tareas, lentitud (el tiempo para responder parece insuficiente), imprecisión y…",
+   "explanation": "Estrategias de sustitución: agendas electrónicas, recordatorios en el celular y alarmas, incluso con la grabación de voz de la persona con lo que debe recordar. Síntesis propia en voz del estudio. Fuente: De la psicología cognitiva a la neuropsicología (edición en español",
+   "when_to_apply": "Al diseñar o revisar: diseño para deterioro cognitivo y personas mayores",
+   "how_to_apply": [
+    "Individualizado, centrado en metas relevantes y con evaluación del cambio funcional.",
+    "Tareas organizadas jerárquicamente, con repetición suficiente y decisiones basadas en el rendimiento.",
+    "Flexible para adaptar objetivos a cada persona; considerar aspectos afectivos y la participación de familia y terapeutas.",
+    "Fundarse en un modelo teórico; la eficacia depende de ese fundamento."
+   ],
+   "common_violation": "Se omite esta práctica: individualizado, centrado en metas relevantes y con evaluación del cambio funcional.",
+   "application_example": "En tu pantalla, verifica: individualizado, centrado en metas relevantes y con evaluación del cambio funcional.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Diseño para deterioro cognitivo y personas mayores?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: individualizado, centrado en metas relevantes y con evaluación del cambio funcional.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-designing-for-cognitive-impairment-and-older-adults"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Diseño para deterioro cognitivo y personas mayores»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: individualizado, centrado en metas relevantes y con evaluación del cambio funcional.",
+   "related": [],
+   "tags": [
+    "accessibility",
+    "older-adults",
+    "cognitive-rehabilitation",
+    "assistive-technology",
+    "usability"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: De la psicología cognitiva a la neuropsicología (edición en…",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-effort-benefit-and-decision-load",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Relación esfuerzo-beneficio, estilos de interacción y carga…",
+    "en": "Effort Benefit And Decision Load"
+   },
+   "summary": "(Hassan Montero 2015, Conceptos: «Interacción», «Estilos de interacción», «Necesidades y estrategias de búsqueda», «Relación esfuerzo-beneficio»; Principios",
+   "explanation": "Línea de comandos: Muy eficiente para expertos (macros); Menús: Reconocer en vez de recordar; Formularios: Familiar para todos",
+   "when_to_apply": "Al diseñar o revisar: relación esfuerzo-beneficio, estilos de interacción y carga…",
+   "how_to_apply": [
+    "Línea de comandos: Muy eficiente para expertos (macros)",
+    "Menús: Reconocer en vez de recordar",
+    "Formularios: Familiar para todos",
+    "Lenguaje natural: Cercano",
+    "Manipulación directa: Intuitiva"
+   ],
+   "common_violation": "Se omite esta práctica: línea de comandos: Muy eficiente para expertos (macros)",
+   "application_example": "En tu pantalla, verifica: línea de comandos: Muy eficiente para expertos (macros)",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Relación esfuerzo-beneficio, estilos de interacción y carga…?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: línea de comandos: Muy eficiente para expertos (macros)». ¿Qué principio se está incumpliendo?",
+     "a": "pr-effort-benefit-and-decision-load"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Relación esfuerzo-beneficio, estilos de interacción y carga…»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: línea de comandos: Muy eficiente para expertos (macros)",
+   "related": [],
+   "tags": [
+    "effort-benefit",
+    "interaction-styles",
+    "decision-making",
+    "information-seeking"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Hassan Montero, Experiencia de usuario",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-emotion-meaning-and-motivation",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Emoción, significado y motivación en el aprendizaje",
+    "en": "Emotion Meaning And Motivation"
+   },
+   "summary": "(Coloma & Rivero, cap. 5 del libro.)",
+   "explanation": "La emoción dirige y focaliza la atención y crea significado; no se opone a la razón, la ayuda a fijar prioridades (Damasio, LeDoux, citados). Se recuerda aquello a lo que se le atribuye valor.; Tres redes en el aprendizaje",
+   "when_to_apply": "Al diseñar o revisar: emoción, significado y motivación en el aprendizaje",
+   "how_to_apply": [
+    "La emoción dirige y focaliza la atención y crea significado; no se opone a la razón, la ayuda a fijar prioridades (Damasio, LeDoux, citados).",
+    "Tres redes en el aprendizaje: reconocimiento (captar información), estratégica (usarla para una meta) y afectiva (interés, motivación, estrés).",
+    "La información nueva se asocia con experiencias previas; sin significado se olvida.",
+    "Estrés: cierto nivel de alerta es necesario; muy poco da apatía y mucho (cortisol) deteriora atención y memoria. Causas",
+    "Motivación intrínseca frente a extrínseca: los estímulos vistosos no sustituyen el interés real"
+   ],
+   "common_violation": "Se omite esta práctica: la emoción dirige y focaliza la atención y crea significado; no se opone a la razón, la ayuda a fijar prioridades…",
+   "application_example": "En tu pantalla, verifica: la emoción dirige y focaliza la atención y crea significado; no se opone a la razón, la ayuda a fijar prioridades (Damasio…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Emoción, significado y motivación en el aprendizaje?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: la emoción dirige y focaliza la atención y crea significado». ¿Qué principio se está incumpliendo?",
+     "a": "pr-emotion-meaning-and-motivation"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Emoción, significado y motivación en el aprendizaje»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: la emoción dirige y focaliza la atención y crea significado",
+   "related": [],
+   "tags": [
+    "emotion",
+    "meaning",
+    "motivation",
+    "stress",
+    "attention"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Pease, Figallo & Ysla (eds.), Cognición, neurociencia y…",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-forgiveness",
+   "confidence": "sin_dato",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Indulgencia ante el error",
+    "en": "Forgiveness"
+   },
+   "summary": "Permitir recuperación sencilla cuando el usuario se equivoca o cambia de idea.",
+   "explanation": "Ofrece undo, cancel y edición posterior.; Guarda borradores y autosave.; Permite recuperar datos o volver al estado previo.",
+   "when_to_apply": "Al diseñar o revisar: indulgencia ante el error",
+   "how_to_apply": [
+    "Ofrece undo, cancel y edición posterior.",
+    "Guarda borradores y autosave.",
+    "Permite recuperar datos o volver al estado previo.",
+    "Haz visibles las rutas de salida y corrección.",
+    "Reduce el costo de una acción equivocada."
+   ],
+   "common_violation": "Acciones irreversibles sin red de seguridad. / Pérdida de datos al salir o recargar.",
+   "application_example": "Ejemplos: Deshacer después de borrar un elemento.; Recuperar un borrador tras cerrar la app.; Papelera temporal antes de eliminar definitivamente.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Indulgencia ante el error?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Acciones irreversibles sin red de seguridad. / Pérdida de datos al salir o recargar.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-forgiveness"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Indulgencia ante el error»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Si el usuario se equivoca, ¿puede recuperarse con facilidad?",
+   "related": [],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-gestalt-laws",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Leyes de la Gestalt para agrupar en interfaces",
+    "en": "Leyes de la Gestalt"
+   },
+   "summary": "(Hassan Montero 2015, Principios: «Gestalt».)",
+   "explanation": "Organizamos lo que vemos de forma inmediata e inconsciente. Los principios guían cómo comunicar relaciones de agrupación.",
+   "when_to_apply": "Al diseñar o revisar: leyes de la gestalt para agrupar en interfaces",
+   "how_to_apply": [
+    "(Hassan Montero 2015, Principios: «Gestalt».)"
+   ],
+   "common_violation": "Se omite esta práctica: (Hassan Montero 2015, Principios: «Gestalt».)",
+   "application_example": "En tu pantalla, verifica: (Hassan Montero 2015, Principios: «Gestalt».)",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Leyes de la Gestalt para agrupar en interfaces?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: (Hassan Montero 2015, Principios: «Gestalt».)». ¿Qué principio se está incumpliendo?",
+     "a": "pr-gestalt-laws"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Leyes de la Gestalt para agrupar en interfaces»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: (Hassan Montero 2015, Principios: «Gestalt».)",
+   "related": [
+    "pa-chart-visual-design-rules"
+   ],
+   "tags": [
+    "gestalt",
+    "grouping",
+    "perception",
+    "visual-design"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Hassan Montero, Experiencia de usuario",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-grid-systems-columns-gutters-8pt",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Sistemas de grid: columnas, gutters y retícula de 8 pt",
+    "en": "Grid Systems Columns Gutters 8Pt"
+   },
+   "summary": "Da estructura y alineación, ayuda a crear jerarquía por proximidad, facilita la colaboración (el equipo sabe dónde sí y dónde no colocar) y quita conjeturas al hacer el diseño responsivo.",
+   "explanation": "Márgenes, paddings y a veces tamaños en múltiplos de 8 (8, 16, 24, 32…). Dos variantes: hard grid (todo el tamaño y el espaciado en incrementos de 8; difícil) y soft grid (solo el espaciado se mide en múltiplos de 8; más flexible). El autor prefiere soft. Ver eight point grid y spacing.",
+   "when_to_apply": "Al diseñar o revisar: sistemas de grid: columnas, gutters y retícula de 8 pt",
+   "how_to_apply": [
+    "Fluid: las columnas cambian de ancho con la pantalla; márgenes y gutters se mantienen. Es lo habitual para interfaces responsivas.",
+    "Fixed: columnas y gutters fijos; funciona para contenido que no debe estirarse, como formularios o artículos (un login en fluid sería ilegiblemente…"
+   ],
+   "common_violation": "Se omite esta práctica: fluid: las columnas cambian de ancho con la pantalla; márgenes y gutters se mantienen.",
+   "application_example": "En tu pantalla, verifica: fluid: las columnas cambian de ancho con la pantalla; márgenes y gutters se mantienen. Es lo habitual para interfaces responsivas.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Sistemas de grid: columnas, gutters y retícula de 8 pt?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: fluid: las columnas cambian de ancho con la pantalla; márgenes y gutters se mantienen.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-grid-systems-columns-gutters-8pt"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Sistemas de grid: columnas, gutters y retícula de 8 pt»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: fluid: las columnas cambian de ancho con la pantalla; márgenes y gutters se mantienen.",
+   "related": [
+    "pr-ui-visual-hierarchy-size-color-position-proximity",
+    "pr-vertical-rhythm-and-modular-scale"
+   ],
+   "tags": [
+    "grid",
+    "layout",
+    "responsive",
+    "8pt",
+    "spacing"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-hassle-budget-security-usability",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Presupuesto de molestia: seguridad y usabilidad",
+    "en": "Presupuesto de molestia: seguridad y usabilidad"
+   },
+   "summary": "La seguridad nunca es la meta principal de la persona usuaria; es un impuesto sobre su tarea. Cada persona tolera una cantidad limitada de esfuerzo de seguridad",
+   "explanation": "Antes de añadir fricción de seguridad, estimar beneficio percibido vs. esfuerzo, y buscar alternativas que reduzcan fricción (biometría, gestores de contraseñas, autenticación contextual).; Auditar workarounds reales en investigación: es la medida de que el presupuesto se excedió. Ver user research data gathering.",
+   "when_to_apply": "Al diseñar o revisar: presupuesto de molestia: seguridad y usabilidad",
+   "how_to_apply": [
+    "Antes de añadir fricción de seguridad, estimar beneficio percibido vs. esfuerzo, y buscar alternativas que reduzcan fricción (biometría, gestores de…",
+    "Auditar workarounds reales en investigación: es la medida de que el presupuesto se excedió. Ver user research data gathering.",
+    "Distinguir de dark patterns: aquí la fricción es legítima pero debe justificarse."
+   ],
+   "common_violation": "Se omite esta práctica: antes de añadir fricción de seguridad, estimar beneficio percibido vs.",
+   "application_example": "En tu pantalla, verifica: antes de añadir fricción de seguridad, estimar beneficio percibido vs.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Presupuesto de molestia: seguridad y usabilidad?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: antes de añadir fricción de seguridad, estimar beneficio percibido vs.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-hassle-budget-security-usability"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Presupuesto de molestia: seguridad y usabilidad»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: antes de añadir fricción de seguridad, estimar beneficio percibido vs.",
+   "related": [],
+   "tags": [
+    "security",
+    "usability",
+    "hassle-budget",
+    "authentication",
+    "workarounds"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: David Platt, The Joy of UX",
+    "year": 2016,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-icon-design-and-location-memory",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Iconos: relaciones de significado, estilo y memoria de…",
+    "en": "Icon Design And Location Memory"
+   },
+   "summary": "(Hassan Montero 2015, Principios: «Iconos».)",
+   "explanation": "Literal (se parece: mapa → mapa).; Metafórica (analogía: papelera → eliminar).; Metonímica (parte, causa o consecuencia: cámara → galería).",
+   "when_to_apply": "Al diseñar o revisar: iconos: relaciones de significado, estilo y memoria de…",
+   "how_to_apply": [
+    "Literal (se parece: mapa → mapa).",
+    "Metafórica (analogía: papelera → eliminar).",
+    "Metonímica (parte, causa o consecuencia: cámara → galería).",
+    "Arbitraria-convencional (convención social aprendida: casa → inicio). Es la más rápida de resolver; las convenciones pueden cambiar con el tiempo."
+   ],
+   "common_violation": "Se omite esta práctica: literal (se parece: mapa → mapa).",
+   "application_example": "En tu pantalla, verifica: literal (se parece: mapa → mapa).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Iconos: relaciones de significado, estilo y memoria de…?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: literal (se parece: mapa → mapa).». ¿Qué principio se está incumpliendo?",
+     "a": "pr-icon-design-and-location-memory"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Iconos: relaciones de significado, estilo y memoria de…»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: literal (se parece: mapa → mapa).",
+   "related": [],
+   "tags": [
+    "icons",
+    "semiotics",
+    "consistency",
+    "spatial-memory"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Hassan Montero, Experiencia de usuario",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-johnson-nine-ui-principles",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Los nueve principios básicos de UI de Jeff Johnson",
+    "en": "Johnson Nine Ui Principles"
+   },
+   "summary": "Usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el componente menos importante de los tres).",
+   "explanation": "Usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el componente menos importante de los tres).",
+   "when_to_apply": "Al diseñar o revisar: los nueve principios básicos de ui de jeff johnson",
+   "how_to_apply": [
+    "Usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el componente menos importante de los tres)."
+   ],
+   "common_violation": "Se omite esta práctica: usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el componente menos…",
+   "application_example": "En tu pantalla, verifica: usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el componente menos importante…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Los nueve principios básicos de UI de Jeff Johnson?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-johnson-nine-ui-principles"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Los nueve principios básicos de UI de Jeff Johnson»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: usable = hace lo que el usuario necesita + es rápido y seguro + es fácil de aprender (aprender es el…",
+   "related": [],
+   "tags": [
+    "principles",
+    "tasks",
+    "learning",
+    "responsiveness",
+    "johnson"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+    "year": 2008,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-kerning-and-tracking-on-the-web",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Kerning y tracking en la web",
+    "en": "Kerning y tracking en la web"
+   },
+   "summary": "Kerning manual solo en titulares y texto grande; en cuerpo de texto confiar en el que trae la fuente. Tracking ligeramente positivo en versalitas y mayúsculas pequeñas",
+   "explanation": "typography, typeface pairing rules, text sizing rem em px Síntesis propia en voz del estudio. Fuente: Richard Rutter, Web Typography: A Handbook for Designing Beautiful and Effective Responsive Type (Ampersand, 2017), secciones de text size, spaces, kerning/tracking y tables. Lectura parcial",
+   "when_to_apply": "Al diseñar o revisar: kerning y tracking en la web",
+   "how_to_apply": [
+    "Kerning: ajuste local entre dos caracteres concretos para evitar huecos o choques.",
+    "Tracking: ajuste uniforme del espacio entre todas las letras de un bloque."
+   ],
+   "common_violation": "Se omite esta práctica: kerning: ajuste local entre dos caracteres concretos para evitar huecos o choques.",
+   "application_example": "En tu pantalla, verifica: kerning: ajuste local entre dos caracteres concretos para evitar huecos o choques.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Kerning y tracking en la web?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: kerning: ajuste local entre dos caracteres concretos para evitar huecos o choques.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-kerning-and-tracking-on-the-web"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Kerning y tracking en la web»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: kerning: ajuste local entre dos caracteres concretos para evitar huecos o choques.",
+   "related": [
+    "pr-typeface-pairing-rules",
+    "pr-text-sizing-rem-em-px"
+   ],
+   "tags": [
+    "typography",
+    "kerning",
+    "tracking",
+    "opentype"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Richard Rutter, Web Typography",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-legibility-and-intelligibility",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Legibilidad e inteligibilidad de textos y rótulos",
+    "en": "Legibilidad e inteligibilidad"
+   },
+   "summary": "(Hassan Montero 2015, Principios: «Legibilidad e inteligibilidad».)",
+   "explanation": "La mayoría de las brechas de interacción nacen en el lenguaje: el sistema no comunica opciones, efectos, problemas o soluciones. Un texto debe ser legible y comprensible.",
+   "when_to_apply": "Al diseñar o revisar: legibilidad e inteligibilidad de textos y rótulos",
+   "how_to_apply": [
+    "Evitar tipografías ornamentales; no hay evidencia de que serif o sans-serif sean más legibles en pantalla.",
+    "Tamaño suficiente para la mayoría (la agudeza baja con la edad).",
+    "Contraste suficiente (contrast).",
+    "Interlineado generoso.",
+    "Longitud de línea acotada."
+   ],
+   "common_violation": "Se omite esta práctica: evitar tipografías ornamentales; no hay evidencia de que serif o sans-serif sean más legibles en pantalla.",
+   "application_example": "En tu pantalla, verifica: evitar tipografías ornamentales; no hay evidencia de que serif o sans-serif sean más legibles en pantalla.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Legibilidad e inteligibilidad de textos y rótulos?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: evitar tipografías ornamentales; no hay evidencia de que serif o sans-serif sean más…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-legibility-and-intelligibility"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Legibilidad e inteligibilidad de textos y rótulos»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: evitar tipografías ornamentales; no hay evidencia de que serif o sans-serif sean más legibles en pantalla.",
+   "related": [
+    "pa-ui-microcopy-rules",
+    "ax-wcag-summary"
+   ],
+   "tags": [
+    "legibility",
+    "readability",
+    "labels",
+    "typography"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Hassan Montero, Experiencia de usuario",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-norman-design-principles",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Principios de diseño de Norman",
+    "en": "Norman Design Principles"
+   },
+   "summary": "Hacer sencillas las tareas difíciles centrando el diseño en las necesidades del usuario: que pueda saber qué hacer y qué está pasando.",
+   "explanation": "Pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.; Revisa si la imagen del sistema transmite un conceptual model coherente.; Si una explicación hace pensar «¿cómo voy a recordar esto?», el diseño es malo.",
+   "when_to_apply": "Al diseñar o revisar: principios de diseño de norman",
+   "how_to_apply": [
+    "Pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.",
+    "Revisa si la imagen del sistema transmite un conceptual model coherente.",
+    "Si una explicación hace pensar «¿cómo voy a recordar esto?», el diseño es malo."
+   ],
+   "common_violation": "Se omite esta práctica: pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.",
+   "application_example": "En tu pantalla, verifica: pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Principios de diseño de Norman?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-norman-design-principles"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Principios de diseño de Norman»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: pregúntate si el usuario puede imaginar qué hacer y saber qué pasó.",
+   "related": [],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-objections-and-perceived-risk-address-dont-hide",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Objeciones y riesgo percibido: abordarlos, no esconderlos",
+    "en": "Objeciones y riesgo percibido: abordarlos, no esconderlos"
+   },
+   "summary": "Ante cualquier decisión, la mente primitiva (aversión a la pérdida) y la mente cínica generan objeciones «¿y si…?». Se resuelven reduciendo el riesgo y construyendo confianza.",
+   "explanation": "No evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría; y los comentarios negativos son visibles de todos modos. Ejemplo citado: una empresa de comida rápida responde de frente a rumores sobre su producto sin repetir el rumor.; No obligar a buscar respuestas",
+   "when_to_apply": "Al diseñar o revisar: objeciones y riesgo percibido: abordarlos, no esconderlos",
+   "how_to_apply": [
+    "No evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría; y los comentarios negativos son visibles de todos modos.",
+    "No obligar a buscar respuestas: la privacidad es tema de conversión, no solo de cumplimiento legal.",
+    "Hacer que valga la pena el riesgo: beneficios antes que funciones, y un nuevo punto de referencia.",
+    "Dar control sobre el riesgo: hechos claros y posibilidad de deshacer errores. Ver forgiveness.",
+    "Los banners de cookies, dice el autor, no tranquilizan a nadie; es opinión suya."
+   ],
+   "common_violation": "Se omite esta práctica: no evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría",
+   "application_example": "En tu pantalla, verifica: no evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Objeciones y riesgo percibido: abordarlos, no esconderlos?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: no evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría». ¿Qué principio se está incumpliendo?",
+     "a": "pr-objections-and-perceived-risk-address-dont-hide"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Objeciones y riesgo percibido: abordarlos, no esconderlos»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: no evitar mencionarlos. Si algunos usuarios lo piensan, probablemente la mayoría",
+   "related": [
+    "pa-dark-patterns",
+    "pr-trust-halo-effect-and-social-proof",
+    "pa-forms"
+   ],
+   "tags": [
+    "objections",
+    "risk",
+    "loss-aversion",
+    "privacy",
+    "trust"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Paul Boag, Click! How to Encourage Clicks Without Shady Tricks…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-paragraph-spacing-indent-and-justification",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Párrafos: espaciado, sangría y justificación",
+    "en": "Paragraph Spacing Indent And Justification"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado.",
+   "explanation": "Se descartan herramientas y fuentes concretas de 2017 (TypeKit, Sketch plugins, listas de fuentes populares). Cap. «Paragraphs» Confianza: mid.",
+   "when_to_apply": "Al diseñar o revisar: párrafos: espaciado, sangría y justificación",
+   "how_to_apply": [
+    "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado."
+   ],
+   "common_violation": "Se omite esta práctica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo…",
+   "application_example": "En tu pantalla, verifica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Párrafos: espaciado, sangría y justificación?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: síntesis propia en voz del estudio. Fuente». ¿Qué principio se está incumpliendo?",
+     "a": "pr-paragraph-spacing-indent-and-justification"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Párrafos: espaciado, sangría y justificación»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+   "related": [],
+   "tags": [
+    "typography",
+    "paragraphs",
+    "indent",
+    "justify",
+    "hanging-punctuation"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-platt-ten-commandments-making-it-just-work",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Diez mandamientos de Platt: que simplemente funcione",
+    "en": "Diez mandamientos de Platt: que simplemente funcione"
+   },
+   "summary": "Lista de revisión previa al lanzamiento (cap. 7). Platt la presenta con humor como sus «Ten Commandments».",
+   "explanation": "Detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice; confianza low hasta segunda pasada. La interpretación de cada uno es mía.; Ejemplo de razonamiento sobre defaults que conservo",
+   "when_to_apply": "Al diseñar o revisar: diez mandamientos de platt: que simplemente funcione",
+   "how_to_apply": [
+    "Detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice; confianza low hasta segunda pasada.",
+    "Ejemplo de razonamiento sobre defaults que conservo: si un sitio recibe 87 % de tráfico doméstico y 13 % internacional, fijar el default al caso…",
+    "Ejemplos de Word 2003/Office 2010 y 1-Click de Amazon: descartados como obsoletos; el principio se mantiene."
+   ],
+   "common_violation": "Se omite esta práctica: detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice; confianza low hasta segunda pasada.",
+   "application_example": "En tu pantalla, verifica: detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice; confianza low hasta segunda pasada.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Diez mandamientos de Platt: que simplemente funcione?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice». ¿Qué principio se está incumpliendo?",
+     "a": "pr-platt-ten-commandments-making-it-just-work"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Diez mandamientos de Platt: que simplemente funcione»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: detalle sólido: puntos 1–3 (leí el capítulo). Puntos 4–10: solo títulos e índice",
+   "related": [
+    "pr-forgiveness",
+    "pa-error-messages",
+    "pa-onboarding"
+   ],
+   "tags": [
+    "defaults",
+    "undo",
+    "confirmation",
+    "configurability",
+    "simplicity"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: David Platt, The Joy of UX",
+    "year": 2016,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-progressive-disclosure-principle",
+   "confidence": "sin_dato",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Revelación progresiva",
+    "en": "Progressive Disclosure"
+   },
+   "summary": "Mostrar primero lo esencial y revelar complejidad solo cuando aporte valor.",
+   "explanation": "Presenta la base mínima para comenzar.; Oculta lo avanzado hasta que sea relevante.; Usa expandibles, tabs o secciones secundarias.",
+   "when_to_apply": "Al diseñar o revisar: revelación progresiva",
+   "how_to_apply": [
+    "Presenta la base mínima para comenzar.",
+    "Oculta lo avanzado hasta que sea relevante.",
+    "Usa expandibles, tabs o secciones secundarias.",
+    "Mantén accesibles los detalles sin saturar la vista inicial.",
+    "Evita que el inicio del flujo parezca una configuración experta."
+   ],
+   "common_violation": "Exponer todo desde el inicio. / Ocultar lo esencial detrás de demasiados niveles.",
+   "application_example": "Ejemplos: Filtros básicos con acceso a “más opciones”.; Ajustes avanzados colapsados.; Resumen inicial con detalle desplegable.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Revelación progresiva?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Exponer todo desde el inicio. / Ocultar lo esencial detrás de demasiados niveles.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-progressive-disclosure-principle"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Revelación progresiva»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿La complejidad aparece solo cuando hace falta?",
+   "related": [],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-responsiveness-and-perceived-speed",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Capacidad de respuesta y velocidad percibida",
+    "en": "Capacidad de respuesta y velocidad percibida"
+   },
+   "summary": "Décadas de estudios señalan la capacidad de respuesta como el factor más importante de satisfacción, por encima de fiabilidad o precio. Importa la velocidad percibida",
+   "explanation": "Responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y priorice el feedback según la percepción humana.; Bloopers del cap. 7: el cursor no sigue, los botones acusan clic tarde, no se indica que está ocupado, operaciones largas sin progreso ni cancelar, sin feedback si se cuelga…",
+   "when_to_apply": "Al diseñar o revisar: capacidad de respuesta y velocidad percibida",
+   "how_to_apply": [
+    "Responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y priorice el feedback según la percepción humana.",
+    "Bloopers del cap. 7: el cursor no sigue, los botones acusan clic tarde, no se indica que está ocupado, operaciones largas sin progreso ni cancelar…",
+    "Principios de respuesta (cap. 7): no todos los retrasos son iguales, no todo debe hacerse en el orden pedido ni en el momento pedido, el usuario no…",
+    "Con operaciones largas: mostrar progreso, permitir cancelar y no desperdiciar tiempo ocioso."
+   ],
+   "common_violation": "Se omite esta práctica: responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y priorice el feedback según la…",
+   "application_example": "En tu pantalla, verifica: responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y priorice el feedback según la percepción…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Capacidad de respuesta y velocidad percibida?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-responsiveness-and-perceived-speed"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Capacidad de respuesta y velocidad percibida»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: responsividad ≠ rendimiento: es que el software siga al usuario, le diga qué ocurre y priorice el feedback…",
+   "related": [
+    "pr-johnson-nine-ui-principles"
+   ],
+   "tags": [
+    "responsiveness",
+    "latency",
+    "progress",
+    "feedback",
+    "perceived-speed"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+    "year": 2008,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-schemas-and-prior-mental-models-in-adoption",
+   "confidence": "baja",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Esquemas y modelos mentales previos en la adopción",
+    "en": "Schemas And Prior Mental Models In Adoption"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Thinking in Systems and Mental Models: Think Like a Super Thinker (compilación de autoayuda, autoría poco clara, ediciones Prime), partes I–II.",
+   "explanation": "Los modelos mentales son representaciones con las que cada persona lee la realidad; dependen de cultura, experiencia, sesgos e incluso estado de ánimo. Dos personas no ven lo mismo y por eso razonan y priorizan distinto.",
+   "when_to_apply": "Al diseñar o revisar: esquemas y modelos mentales previos en la adopción",
+   "how_to_apply": [
+    "Los modelos mentales son representaciones con las que cada persona lee la realidad",
+    "Ante una situación nueva, la mente recurre al modelo de una situación percibida como similar, aunque no lo sea (el autor lo ilustra con su primer…",
+    "Los esquemas funcionan como filtros, permiten predecir, ayudan a retener, rellenan huecos cuando falta información y sirven de atajos de comunicación…",
+    "Son difíciles de cambiar, incluso ante evidencia contraria, y los formados temprano pesan más."
+   ],
+   "common_violation": "Se omite esta práctica: los modelos mentales son representaciones con las que cada persona lee la realidad",
+   "application_example": "En tu pantalla, verifica: los modelos mentales son representaciones con las que cada persona lee la realidad",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Esquemas y modelos mentales previos en la adopción?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: los modelos mentales son representaciones con las que cada persona lee la realidad». ¿Qué principio se está incumpliendo?",
+     "a": "pr-schemas-and-prior-mental-models-in-adoption"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Esquemas y modelos mentales previos en la adopción»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: los modelos mentales son representaciones con las que cada persona lee la realidad",
+   "related": [],
+   "tags": [
+    "mental-models",
+    "schemas",
+    "adoption",
+    "onboarding",
+    "change-resistance"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Thinking in Systems and Mental Models",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-simplicity",
+   "confidence": "sin_dato",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Simplicidad",
+    "en": "Simplicity"
+   },
+   "summary": "Reduce la fricción para que la tarea principal sea fácil de entender, iniciar y completar.",
+   "explanation": "Define una sola acción principal por pantalla.; Elimina campos, mensajes y controles que no aporten valor.; Agrupa lo relacionado y deja lo secundario fuera de la vista principal.",
+   "when_to_apply": "Al diseñar o revisar: simplicidad",
+   "how_to_apply": [
+    "Define una sola acción principal por pantalla.",
+    "Elimina campos, mensajes y controles que no aporten valor.",
+    "Agrupa lo relacionado y deja lo secundario fuera de la vista principal.",
+    "Prefiere lenguaje directo y conocido por el usuario.",
+    "Revisa si cada elemento responde a una necesidad real."
+   ],
+   "common_violation": "Demasiadas opciones visibles al mismo tiempo. / Flujos largos sin necesidad real.",
+   "application_example": "Ejemplos: Checkout breve con solo los campos esenciales.; Formulario corto con validación mínima y clara.; Pantalla de inicio con una sola llamada a la acción.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Simplicidad?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Demasiadas opciones visibles al mismo tiempo. / Flujos largos sin necesidad real.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-simplicity"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Simplicidad»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Qué puedo quitar sin perder valor?",
+   "related": [],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-text-sizing-rem-em-px",
+   "confidence": "alta",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Tamaño de texto en CSS: rem, em y px",
+    "en": "Text Sizing Rem Em Px"
+   },
+   "summary": "El tamaño del texto debe poder escalar con las preferencias de la persona lectora. Rutter recomienda rem como unidad por defecto.",
+   "explanation": "em es relativo al elemento padre: se compone al anidar. Una lista anidada con font-size: 0.9em va encogiendo en cada nivel.; rem es relativo a la raíz: no hereda, así que las listas anidadas mantienen el mismo tamaño.; px da la comodidad de no heredar, pero es una unidad anclada a una medida física (1/96 de pulgada en CSS).",
+   "when_to_apply": "Al diseñar o revisar: tamaño de texto en css: rem, em y px",
+   "how_to_apply": [
+    "em es relativo al elemento padre: se compone al anidar. Una lista anidada con font-size: 0.9em va encogiendo en cada nivel.",
+    "rem es relativo a la raíz: no hereda, así que las listas anidadas mantienen el mismo tamaño.",
+    "px da la comodidad de no heredar, pero es una unidad anclada a una medida física (1/96 de pulgada en CSS)."
+   ],
+   "common_violation": "Se omite esta práctica: em es relativo al elemento padre: se compone al anidar. Una lista anidada con font-size",
+   "application_example": "En tu pantalla, verifica: em es relativo al elemento padre: se compone al anidar. Una lista anidada con font-size: 0.9em va encogiendo en cada nivel.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tamaño de texto en CSS: rem, em y px?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: em es relativo al elemento padre: se compone al anidar.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-text-sizing-rem-em-px"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tamaño de texto en CSS: rem, em y px»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: em es relativo al elemento padre: se compone al anidar. Una lista anidada con font-size",
+   "related": [
+    "pr-accessible-web-typography-practices",
+    "ax-wcag-summary",
+    "pr-vertical-rhythm-and-modular-scale"
+   ],
+   "tags": [
+    "typography",
+    "css",
+    "rem",
+    "accessibility",
+    "text-size"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Richard Rutter, Web Typography",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-trust-halo-effect-and-social-proof",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Confianza: efecto halo y prueba social",
+    "en": "Confianza: efecto halo y prueba social"
+   },
+   "summary": "Se juzga por factores no relacionados: un sitio con diseño más cuidado se prefiere aun con precios y productos similares (en un estudio de Nielsen Norman Group citado por el autor).",
+   "explanation": "La cifra «solo 3 % confía en vendedores y marketers» proviene de un estudio de HubSpot citado por el autor: no verificada aquí. Los ejemplos de marcas (Tesla, Apple, Unbounce) son de 2020. objections and perceived risk address dont hide, social proof, halo effect, ux culture persuasion tactics, dark patterns",
+   "when_to_apply": "Al diseñar o revisar: confianza: efecto halo y prueba social",
+   "how_to_apply": [
+    "Ser abierto, honesto y transparente, sin tono de abogados ni giro de marketing. Ejemplo",
+    "Mostrar humanidad y empatía.",
+    "Prueba social: calificaciones y reseñas, testimonios, expertos, certificaciones, cifras y redes sociales.",
+    "Contar historias y conectar a los consumidores entre sí.",
+    "Diseñar para la confiabilidad: aseguramiento de calidad (sin errores ni enlaces rotos), diseño visual cuidado, CTA moderadas y organización clara."
+   ],
+   "common_violation": "Se omite esta práctica: ser abierto, honesto y transparente, sin tono de abogados ni giro de marketing. Ejemplo",
+   "application_example": "En tu pantalla, verifica: ser abierto, honesto y transparente, sin tono de abogados ni giro de marketing. Ejemplo",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Confianza: efecto halo y prueba social?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: ser abierto, honesto y transparente, sin tono de abogados ni giro de marketing.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-trust-halo-effect-and-social-proof"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Confianza: efecto halo y prueba social»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: ser abierto, honesto y transparente, sin tono de abogados ni giro de marketing. Ejemplo",
+   "related": [
+    "pr-objections-and-perceived-risk-address-dont-hide",
+    "pa-dark-patterns"
+   ],
+   "tags": [
+    "trust",
+    "halo-effect",
+    "social-proof",
+    "reviews",
+    "skepticism"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Paul Boag, Click! How to Encourage Clicks Without Shady Tricks…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-typeface-pairing-rules",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Reglas para combinar tipografías",
+    "en": "Typeface Pairing Rules"
+   },
+   "summary": "Proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3) evaluar la combinación, 4) descartar o elegir.",
+   "explanation": "Criterios: - x-height: o muy similar (peso visual parecido) o muy distinto; evitar lo intermedio. - Fundición o autor común: comparten estructura subyacente y suelen funcionar juntas (uniformidad, no contraste). - Superfamilias (serif y sans de la misma familia): combinación segura para empezar.",
+   "when_to_apply": "Al diseñar o revisar: reglas para combinar tipografías",
+   "how_to_apply": [
+    "Proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3) evaluar la combinación, 4) descartar o elegir."
+   ],
+   "common_violation": "Se omite esta práctica: proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3) evaluar la combinación, 4) descartar…",
+   "application_example": "En tu pantalla, verifica: proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3) evaluar la combinación, 4) descartar o elegir.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Reglas para combinar tipografías?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3)…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-typeface-pairing-rules"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Reglas para combinar tipografías»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: proceso: 1) elegir una tipografía ancla para el cuerpo, 2) buscar secundarias, 3) evaluar la combinación, 4)…",
+   "related": [],
+   "tags": [
+    "typography",
+    "pairing",
+    "x-height",
+    "contrast",
+    "superfamily"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-typeface-selection-and-serif-sans-myths",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Elegir tipografía y mitos de serif vs sans",
+    "en": "Typeface Selection And Serif Sans Myths"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado.",
+   "explanation": "\"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90; hoy no hay diferencia mayor.; \"Las serif se leen más fácil\": origen en un estudio de Cyril Burt (1955) desacreditado; no hay evidencia de que una sea más legible que la otra.",
+   "when_to_apply": "Al diseñar o revisar: elegir tipografía y mitos de serif vs sans",
+   "how_to_apply": [
+    "\"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90; hoy no hay diferencia mayor.",
+    "\"Las serif se leen más fácil\": origen en un estudio de Cyril Burt (1955) desacreditado; no hay evidencia de que una sea más legible que la otra."
+   ],
+   "common_violation": "Se omite esta práctica: \"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90; hoy no hay diferencia mayor.",
+   "application_example": "En tu pantalla, verifica: \"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90; hoy no hay diferencia mayor.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Elegir tipografía y mitos de serif vs sans?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: \"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90». ¿Qué principio se está incumpliendo?",
+     "a": "pr-typeface-selection-and-serif-sans-myths"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Elegir tipografía y mitos de serif vs sans»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: \"Sans-serif es mejor para la web\": era cierto en pantallas de 60 ppi de los 90; hoy no hay diferencia mayor.",
+   "related": [],
+   "tags": [
+    "typography",
+    "typeface",
+    "serif",
+    "sans-serif",
+    "x-height"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-typographic-spaces-and-non-breaking-details",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Espacios tipográficos y espacios duros",
+    "en": "Typographic Spaces And Non Breaking Details"
+   },
+   "summary": "El espacio es un glifo con ancho propio (Unicode U+0020, aprox. 0.25 em, sin estándar). Cuidar los espacios es parte de los detalles que, sumados, dan la impresión de calidad.",
+   "explanation": "Espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de línea: «Página&nbsp;2», iniciales junto al apellido, día y mes («14&nbsp;marzo»).; Espacio fino (&thinsp;), aprox. 1/6 em, cuando el espacio normal resulta excesivo pero hace falta separar.; Entre iniciales casi no se pone espacio.",
+   "when_to_apply": "Al diseñar o revisar: espacios tipográficos y espacios duros",
+   "how_to_apply": [
+    "Espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de línea",
+    "Espacio fino (&thinsp;), aprox. 1/6 em, cuando el espacio normal resulta excesivo pero hace falta separar.",
+    "Entre iniciales casi no se pone espacio.",
+    "Probar con texto que no conozcas: no puedes juzgar legibilidad con un pasaje que sabes de memoria. Cambia el texto en cada iteración."
+   ],
+   "common_violation": "Se omite esta práctica: espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de línea",
+   "application_example": "En tu pantalla, verifica: espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de línea",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Espacios tipográficos y espacios duros?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de…». ¿Qué principio se está incumpliendo?",
+     "a": "pr-typographic-spaces-and-non-breaking-details"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Espacios tipográficos y espacios duros»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: espacio duro (&nbsp;) para mantener unidas piezas que no deben separarse al saltar de línea",
+   "related": [
+    "pr-paragraph-spacing-indent-and-justification"
+   ],
+   "tags": [
+    "typography",
+    "spaces",
+    "nbsp",
+    "micro-typography"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Richard Rutter, Web Typography",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-ui-visual-hierarchy-size-color-position-proximity",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Jerarquía visual en UI: tamaño, color, posición y proximidad",
+    "en": "Ui Visual Hierarchy Size Color Position Proximity"
+   },
+   "summary": "Antes de decorar, comprobar que hay un orden de lectura claro entre tres niveles como máximo. Complementa visual hierarchy (archivo existente, nombre con espacios, sin wikilink) y grid…",
+   "explanation": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles: Learn to create beautiful and usable interfaces from scratch (eBook autoeditado, sin año en el archivo), con capítulo. Libro orientado a UI visual para principiantes; opiniones del autor marcadas como tales",
+   "when_to_apply": "Al diseñar o revisar: jerarquía visual en ui: tamaño, color, posición y proximidad",
+   "how_to_apply": [
+    "Tamaño: lo grande parece más importante, en contraste con lo pequeño.",
+    "Color: colores intensos (azul, rojo, verde) atraen atención; los claros sirven de fondo. «Si todo debe destacar, nada destaca».",
+    "Posición: en culturas de lectura izquierda-derecha y arriba-abajo se lee primero lo alto y a la izquierda; poner lo importante arriba.",
+    "Proximidad: elementos cercanos se perciben como grupo; un elemento fuera de todo grupo rompe el layout y destaca.",
+    "Alineación: elementos alineados parecen relacionados; uno asimétrico destaca."
+   ],
+   "common_violation": "Se omite esta práctica: tamaño: lo grande parece más importante, en contraste con lo pequeño.",
+   "application_example": "En tu pantalla, verifica: tamaño: lo grande parece más importante, en contraste con lo pequeño.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Jerarquía visual en UI: tamaño, color, posición y proximidad?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: tamaño: lo grande parece más importante, en contraste con lo pequeño.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-ui-visual-hierarchy-size-color-position-proximity"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Jerarquía visual en UI: tamaño, color, posición y proximidad»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: tamaño: lo grande parece más importante, en contraste con lo pequeño.",
+   "related": [],
+   "tags": [
+    "visual-hierarchy",
+    "gestalt",
+    "proximity",
+    "alignment"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-vertical-rhythm-and-modular-scale",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Ritmo vertical y escala modular",
+    "en": "Ritmo vertical y escala modular"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado.",
+   "explanation": "Se descartan herramientas y fuentes concretas de 2017 (TypeKit, Sketch plugins, listas de fuentes populares). Cap. «Rhythm in typography» y «Modular scale» Confianza: mid. Detalle de razones concretas (1.25, 1.333…) no extraído.",
+   "when_to_apply": "Al diseñar o revisar: ritmo vertical y escala modular",
+   "how_to_apply": [
+    "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado."
+   ],
+   "common_violation": "Se omite esta práctica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo…",
+   "application_example": "En tu pantalla, verifica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017), capítulo indicado.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Ritmo vertical y escala modular?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: síntesis propia en voz del estudio. Fuente». ¿Qué principio se está incumpliendo?",
+     "a": "pr-vertical-rhythm-and-modular-scale"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Ritmo vertical y escala modular»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+   "related": [],
+   "tags": [
+    "typography",
+    "vertical-rhythm",
+    "baseline-grid",
+    "modular-scale"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Matej Latin, Better Web Typography for a Better Web (2017)…",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-visual-hierarchy-principle",
+   "confidence": "sin_dato",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Jerarquía visual",
+    "en": "Visual Hierarchy"
+   },
+   "summary": "Organizar la pantalla para que la atención siga una prioridad clara.",
+   "explanation": "Define un punto de atención principal.; Controla tamaño, contraste y espaciado con intención.; Agrupa elementos relacionados.",
+   "when_to_apply": "Al diseñar o revisar: jerarquía visual",
+   "how_to_apply": [
+    "Define un punto de atención principal.",
+    "Controla tamaño, contraste y espaciado con intención.",
+    "Agrupa elementos relacionados.",
+    "Reduce ruido visual que compita con la tarea.",
+    "Valida si la lectura sigue la prioridad del usuario y del negocio."
+   ],
+   "common_violation": "Todo con el mismo peso visual. / Ruido, saturación y exceso de estilos.",
+   "application_example": "Ejemplos: CTA principal más visible que el secundario.; Encabezados que estructuran una página larga.; Tarjetas con jerarquía interna clara.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Jerarquía visual?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Todo con el mismo peso visual. / Ruido, saturación y exceso de estilos.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-visual-hierarchy-principle"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Jerarquía visual»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Qué se ve primero y por qué?",
+   "related": [
+    "pr-ui-visual-hierarchy-size-color-position-proximity"
+   ],
+   "tags": [
+    "principios"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-visual-salience-and-attention",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Saliencia visual: cómo destacar sin saturar",
+    "en": "Visual Salience And Attention"
+   },
+   "summary": "(Hassan Montero 2015, Principios: «Jerarquía visual», «Relevancia».)",
+   "explanation": "La atención es selectiva: si todo se destaca, nada destaca. Dar mayor peso visual a lo que en ese momento es más relevante para la tarea.",
+   "when_to_apply": "Al diseñar o revisar: saliencia visual: cómo destacar sin saturar",
+   "how_to_apply": [
+    "Definir por pantalla una acción primaria y una secundaria.",
+    "Revisar con la prueba de entrecerrar los ojos: ¿qué se ve primero?"
+   ],
+   "common_violation": "Se omite esta práctica: definir por pantalla una acción primaria y una secundaria.",
+   "application_example": "En tu pantalla, verifica: definir por pantalla una acción primaria y una secundaria.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Saliencia visual: cómo destacar sin saturar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: definir por pantalla una acción primaria y una secundaria.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-visual-salience-and-attention"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Saliencia visual: cómo destacar sin saturar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: definir por pantalla una acción primaria y una secundaria.",
+   "related": [
+    "pr-gestalt-laws",
+    "pa-microinteractions-and-animation"
+   ],
+   "tags": [
+    "visual-hierarchy",
+    "attention",
+    "salience",
+    "motion"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Hassan Montero, Experiencia de usuario",
+    "year": 2015,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pr-white-space-start-generous-then-reduce",
+   "confidence": "media",
+   "family": "principios-ui",
+   "type": "principle",
+   "name": {
+    "es": "Espacio en blanco: empezar generoso y luego reducir",
+    "en": "Espacio en blanco: empezar generoso y luego reducir"
+   },
+   "summary": "El espacio en blanco crea foco: menos elementos en pantalla significa más atención sobre los que quedan, y deja respirar el contenido (más legible).",
+   "explanation": "Diseñar con demasiado espacio y recortar, no al revés.; En e-commerce, «desempacar» fotos (quitar fondos) ahorra espacio.; Texto casi nunca debe tocar los bordes de pantalla; solo barras superior y pie son excepción posible.",
+   "when_to_apply": "Al diseñar o revisar: espacio en blanco: empezar generoso y luego reducir",
+   "how_to_apply": [
+    "Diseñar con demasiado espacio y recortar, no al revés.",
+    "En e-commerce, «desempacar» fotos (quitar fondos) ahorra espacio.",
+    "Texto casi nunca debe tocar los bordes de pantalla; solo barras superior y pie son excepción posible.",
+    "No hay reglas estrictas; la sensibilidad se desarrolla."
+   ],
+   "common_violation": "Se omite esta práctica: diseñar con demasiado espacio y recortar, no al revés.",
+   "application_example": "En tu pantalla, verifica: diseñar con demasiado espacio y recortar, no al revés.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Espacio en blanco: empezar generoso y luego reducir?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: diseñar con demasiado espacio y recortar, no al revés.». ¿Qué principio se está incumpliendo?",
+     "a": "pr-white-space-start-generous-then-reduce"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Espacio en blanco: empezar generoso y luego reducir»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: diseñar con demasiado espacio y recortar, no al revés.",
+   "related": [
+    "pr-grid-systems-columns-gutters-8pt"
+   ],
+   "tags": [
+    "white-space",
+    "negative-space",
+    "focus"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  }
+ ]
+}

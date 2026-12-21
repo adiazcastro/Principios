@@ -6,8 +6,8 @@
   var INTERVALS = [0, 1, 2, 4, 8, 16];      // días por caja (caja 1..5)
   var NEW_PER_DAY = 5, SESSION_MAX = 15;
   var MODE_LABEL = { recall: 'Recordar', spot_violation: 'Detectar la violación', apply: 'Aplicar' };
-  var TYPE_LABEL = { law: 'Ley', heuristic: 'Heurística', principle: 'Principio', pattern: 'Patrón' };
-  var FAMILY_SHORT = { 'heuristics-nielsen': 'Nielsen', 'laws-ux': 'Leyes UX' };
+  var TYPE_LABEL = { law: 'Ley', heuristic: 'Heurística', principle: 'Principio', pattern: 'Patrón', component: 'Componente', accessibility: 'Accesibilidad', 'ai-pattern': 'IA y agentes' };
+  var FAMILY_SHORT = { 'heuristics-nielsen': 'Nielsen', 'laws-ux': 'Leyes UX', 'principios-ui': 'Principios', 'patrones-ui': 'Patrones', 'componentes-ui': 'Componentes', 'accesibilidad': 'Accesibilidad', 'ia-ux': 'IA y agentes' };
 
   var ICON = {
     arrow: '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
@@ -209,7 +209,8 @@
       '<label>+ Bueno<input type="file" accept="image/*" data-ex="good"></label><label>+ Malo<input type="file" accept="image/*" data-ex="bad"></label></div></div>' +
       (rel ? '<div class="tile sect"><h3>Relacionadas</h3><div class="tagrow">' + rel + '</div></div>' : '') +
       '<div class="tile sect"><h3>Etiquetas</h3><div class="tagrow">' + c.tags.map(function (t) { return '<span class="chip line">' + esc(t) + '</span>'; }).join('') + '</div></div>' +
-      '<div class="tile verify"><span class="srcline">Fuente: ' + esc(c.source.author) + (c.source.year ? ', ' + c.source.year : '') + '<br>' + (v ? 'Verificada por ti' : 'Sin verificar') + '</span>' +
+      (c.verification ? '<div class="tile sect"><h3>Verificación</h3><p style="font-size:15px;line-height:22px">' + (c.verification.status === 'verificada' ? 'Verificada' : 'Verificación parcial') + ' el ' + esc(c.verification.checked) + ' contra ' + esc(c.verification.against) + '.</p><p class="srcline" style="margin-top:6px">' + esc(c.verification.note) + '</p><a class="chip line" style="display:inline-block;margin-top:10px" href="' + esc(c.verification.url) + '" target="_blank" rel="noopener">Abrir fuente oficial</a></div>' : '') +
+      '<div class="tile verify"><span class="srcline">Fuente: ' + esc(c.verification ? c.verification.against : c.source.author) + (!c.verification && c.source.year ? ', ' + c.source.year : '') + '<br>' + (v ? 'Verificada por ti' : (c.verification ? (c.verification.status === 'verificada' ? 'Verificada contra fuente oficial' : 'Verificación parcial') : 'Sin verificar')) + (c.confidence ? ' · Confianza ' + (c.verification ? '' : 'en tu base: ') + ({alta:'alta',media:'media',baja:'baja',sin_dato:'sin dato'}[c.confidence] || c.confidence) : '') + '</span>' +
       '<button class="btn small ghost" style="color:var(--ink)" data-act="verify" data-id="' + c.id + '">' + (v ? 'Quitar verificación' : 'Marcar verificada') + '</button></div>' +
       '</section>';
   }
@@ -236,7 +237,7 @@
       '<div class="tile stat"><b>' + verified + '/' + t + '</b><span>verificadas</span></div></div>' +
       '<div class="row2" style="grid-template-columns:1fr 1fr"><button class="btn small ghost" style="color:var(--ink);width:100%" data-act="export">Exportar</button>' +
       '<button class="btn small ghost" style="color:var(--ink);width:100%" data-act="reset">Reiniciar</button></div>' +
-      '<p class="srcline" style="padding:2px 6px 4px">Mazo ' + esc(DECK.version) + ' · tu progreso vive en este dispositivo.</p></section>';
+      '<p class="srcline" style="padding:2px 6px 4px">App v1.3.0 · Mazo ' + esc(DECK.version) + ' · tu progreso vive en este dispositivo.</p></section>';
   }
 
   /* ---------- examples (IndexedDB) ---------- */

@@ -1,0 +1,2265 @@
+{
+ "schema_version": 1,
+ "family": "patrones-ui",
+ "title": {
+  "es": "Patrones de diseño de interfaces",
+  "en": "Interface Design Patterns"
+ },
+ "cards": [
+  {
+   "id": "pa-ai-chat-ui-best-practices",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "UI de chat con IA",
+    "en": "Ai Chat Ui Best Practices"
+   },
+   "summary": "Reglas concretas para la interfaz de un chat con IA generativa. Las bases conversacionales están en chat ui affordances feedback navigation, el layout en ai chat layout patterns y los…",
+   "explanation": "Placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit; AI UX Playground cita a Lovable).; Enter envía; Shift+Enter hace salto de línea.; Mínimo por defecto.",
+   "when_to_apply": "Al diseñar o revisar: ui de chat con ia",
+   "how_to_apply": [
+    "Placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit; AI UX Playground cita a Lovable).",
+    "Enter envía; Shift+Enter hace salto de línea.",
+    "Mínimo por defecto. Agregar controles (modos, modelo, conectores) solo cuando cambian el resultado o el costo, cuando adjuntar o hablar son…",
+    "Modelo y esfuerzo visibles antes de enviar si cambian costo, latencia o calidad. Nunca un selector escondido que cambie la calidad sin avisar.",
+    "Context chips (archivos, @menciones, conectores) visibles y descartables antes de enviar; los adjuntos, con preview de lo que entra al prompt."
+   ],
+   "common_violation": "Se omite esta práctica: placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit; AI UX Playground cita a Lovable).",
+   "application_example": "En tu pantalla, verifica: placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit; AI UX Playground cita a Lovable).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: UI de chat con IA?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-ai-chat-ui-best-practices"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «UI de chat con IA»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: placeholder específico, no \"Ask anything\": que modele una petición real (Frontkit",
+   "related": [],
+   "tags": [
+    "chat-ui",
+    "composer",
+    "streaming",
+    "citations",
+    "feedback"
+   ],
+   "source": {
+    "author": "— Gaurav Guha, \"AI Chat UI Best Practices\", The Frontkit, 2026-02-15 (secciones streaming, layout, composer…",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-authentication",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Autenticación: login y registro",
+    "en": "Authentication (Login / Signup)"
+   },
+   "summary": "El usuario necesita acceder de forma segura a su cuenta o crear una nueva. Fricción excesiva, falta de alternativas, mensajes de error hostiles o flujos confusos aumentan el abandono en el…",
+   "explanation": "Pedir la mínima información posible en el registro.; Ofrecer métodos alternativos (social, passkeys, magic link) de forma visible.; Separar mentalmente login (rápido) de signup (persuasión + mínimos campos).",
+   "when_to_apply": "Cualquier producto que requiera identidad de usuario.; Login de retorno, registro de nuevos usuarios, recuperación de contraseña, MFA…; Flujos de invitación a workspaces o equipos.",
+   "how_to_apply": [
+    "Pedir la mínima información posible en el registro.",
+    "Ofrecer métodos alternativos (social, passkeys, magic link) de forma visible.",
+    "Separar mentalmente login (rápido) de signup (persuasión + mínimos campos).",
+    "Mostrar requisitos de contraseña de forma preventiva y toggle de visibilidad.",
+    "Mensajes de error claros, no acusatorios y que preserven lo ya escrito."
+   ],
+   "common_violation": "Contenido o funciones que pueden usarse sin cuenta (ofrecer guest o acceso limitado). / Cuando se puede diferir la autenticación hasta que sea realmente necesaria.",
+   "application_example": "Ejemplos: SaaS modernos (Linear, Notion, Vercel): social + email + passkeys.; Auth0, Clerk y guías de Authgear: patrones de login/signup.; Nielsen Norman Group y Smashing Magazine: estudios de formularios de autenticación.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Autenticación: login y registro?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Contenido o funciones que pueden usarse sin cuenta (ofrecer guest o acceso limitado).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-authentication"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Autenticación: login y registro»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: pedir la mínima información posible en el registro.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-button-types-cta-primary-secondary-tertiary",
+   "confidence": "alta",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Tipos de botón: CTA, primario, secundario y terciario",
+    "en": "Button Types Cta Primary Secondary Tertiary"
+   },
+   "summary": "Regla: cuanto más importante la acción, más debe destacar.",
+   "explanation": "Rellenos (sólido o gradiente), rellenos tenues (tinte del color del texto), de línea, de texto tipo enlace, y con icono. Un icono solo vale si es muy conocido; en la duda, acompañarlo de texto. Radio bajo o 0 sugiere elegancia y seriedad; más redondeado, cercanía. Es una elección de tono, no de usabilidad.",
+   "when_to_apply": "Al diseñar o revisar: tipos de botón: cta, primario, secundario y terciario",
+   "how_to_apply": [
+    "CTA: Llama a emprender una acción nueva («Crear cuenta»)",
+    "Primario: Avanza el proceso («Continuar», «Descargar»)",
+    "Secundario: Alternativa menos alentada («Atrás», «Cancelar»)",
+    "Terciario: Acciones situacionales y raras («Compartir», «Guardar»)"
+   ],
+   "common_violation": "Se omite esta práctica: cTA: Llama a emprender una acción nueva («Crear cuenta»)",
+   "application_example": "En tu pantalla, verifica: cTA: Llama a emprender una acción nueva («Crear cuenta»)",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tipos de botón: CTA, primario, secundario y terciario?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: cTA: Llama a emprender una acción nueva («Crear cuenta»)». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-button-types-cta-primary-secondary-tertiary"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tipos de botón: CTA, primario, secundario y terciario»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: cTA: Llama a emprender una acción nueva («Crear cuenta»)",
+   "related": [
+    "co-button",
+    "pa-forms",
+    "pr-ui-visual-hierarchy-size-color-position-proximity"
+   ],
+   "tags": [
+    "button",
+    "cta",
+    "hierarchy",
+    "touch-target"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-chart-anatomy-and-terminology",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Anatomía de una gráfica y gráficas vs. tablas",
+    "en": "Chart Anatomy And Terminology"
+   },
+   "summary": "Instrumento para visualizar información cuantitativa donde los valores se codifican como objetos gráficos dentro de un área delimitada por ejes que dan escalas y etiquetas.",
+   "explanation": "Eje X (abscisas), eje Y (ordenadas), región de datos, barras (horizontal) vs. columnas (vertical), marca, etiqueta. Hablar con estos términos evita confusiones entre diseño y desarrollo. Las tablas sirven para consultar valores exactos; las gráficas para ver patrones y comparar. Elegir según la tarea",
+   "when_to_apply": "Al diseñar o revisar: anatomía de una gráfica y gráficas vs. tablas",
+   "how_to_apply": [
+    "Codificadores de información (tinta-dato): objetos que codifican valores cuantitativos (puntos, líneas, barras, áreas), que a la vez codifican ítems…",
+    "Soporte (tinta-no dato útil): ejes, región de datos, líneas de cuadrícula.",
+    "Secundarios: subtítulo, fuente y autoría (recomendado en toda gráfica bien hecha), borde (casi siempre prescindible), títulos y etiquetas de ejes…"
+   ],
+   "common_violation": "Se omite esta práctica: codificadores de información (tinta-dato): objetos que codifican valores cuantitativos (puntos, líneas, barras, áreas)…",
+   "application_example": "En tu pantalla, verifica: codificadores de información (tinta-dato): objetos que codifican valores cuantitativos (puntos, líneas, barras, áreas), que a la…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Anatomía de una gráfica y gráficas vs. tablas?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: codificadores de información (tinta-dato)». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-chart-anatomy-and-terminology"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Anatomía de una gráfica y gráficas vs. tablas»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: codificadores de información (tinta-dato): objetos que codifican valores cuantitativos (puntos, líneas…",
+   "related": [
+    "pa-chart-selection-by-relationship",
+    "pa-chart-visual-design-rules"
+   ],
+   "tags": [
+    "charts",
+    "axes",
+    "legend",
+    "tables"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Pérez-Montoro, Comunicación visual de la información",
+    "year": 2022,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-chart-dos-and-donts-quick-rules",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Reglas rápidas por tipo de gráfica (do/don't)",
+    "en": "Chart Dos And Donts Quick Rules"
+   },
+   "summary": "(Guía Infocepts, catálogo de visualizaciones estándar. Complementa chart visual design rules.)",
+   "explanation": "Todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).; Los límites numéricos (5 categorías, 4 áreas) son heurísticas de la guía; ver red-flags.",
+   "when_to_apply": "Al diseñar o revisar: reglas rápidas por tipo de gráfica (do/don't)",
+   "how_to_apply": [
+    "Todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).",
+    "Los límites numéricos (5 categorías, 4 áreas) son heurísticas de la guía; ver red-flags."
+   ],
+   "common_violation": "Se omite esta práctica: todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).",
+   "application_example": "En tu pantalla, verifica: todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Reglas rápidas por tipo de gráfica (do/don't)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-chart-dos-and-donts-quick-rules"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Reglas rápidas por tipo de gráfica (do/don't)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: todas coinciden con las reglas de chart visual design rules (eje en 0, tinta mínima).",
+   "related": [
+    "pa-chart-selection-by-relationship",
+    "pa-dashboard-layout-and-color-practices"
+   ],
+   "tags": [
+    "charts",
+    "bar",
+    "line",
+    "pie",
+    "area"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Guide to Become a Data Storyteller (Infocepts",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-chart-selection-by-relationship",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Elegir la gráfica según el tipo de relación que se quiere…",
+    "en": "Chart Selection By Relationship"
+   },
+   "summary": "Primero se define el mensaje: qué relación afirma la gráfica. Después se elige la forma.",
+   "explanation": "Barras horizontales cuando las etiquetas son largas (columnas obligarían a inclinarlas).; Ordenar las barras cuando hay ranking o parte-todo.; En parte-todo la circular obliga a poner números; si hay muchas partes, usar barras.",
+   "when_to_apply": "Al diseñar o revisar: elegir la gráfica según el tipo de relación que se quiere…",
+   "how_to_apply": [
+    "Barras horizontales cuando las etiquetas son largas (columnas obligarían a inclinarlas).",
+    "Ordenar las barras cuando hay ranking o parte-todo.",
+    "En parte-todo la circular obliga a poner números; si hay muchas partes, usar barras.",
+    "Los gráficos de dispersión son difíciles de interpretar para público no entrenado; con datos escasos conviene la alternativa de columnas.",
+    "No llenar la gráfica de distribuciones: más de cinco superpuestas dificultan leer."
+   ],
+   "common_violation": "Se omite esta práctica: barras horizontales cuando las etiquetas son largas (columnas obligarían a inclinarlas).",
+   "application_example": "En tu pantalla, verifica: barras horizontales cuando las etiquetas son largas (columnas obligarían a inclinarlas).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Elegir la gráfica según el tipo de relación que se quiere…?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: barras horizontales cuando las etiquetas son largas (columnas obligarían a…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-chart-selection-by-relationship"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Elegir la gráfica según el tipo de relación que se quiere…»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: barras horizontales cuando las etiquetas son largas (columnas obligarían a inclinarlas).",
+   "related": [
+    "pa-chart-anatomy-and-terminology"
+   ],
+   "tags": [
+    "charts",
+    "chart-selection",
+    "comparison",
+    "distribution",
+    "correlation"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Pérez-Montoro, Comunicación visual de la información",
+    "year": 2022,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-chart-visual-design-rules",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Reglas de diseño visual de gráficas",
+    "en": "Chart Visual Design Rules"
+   },
+   "summary": "La gráfica debe ser veraz: un eje truncado o una proporción forzada es manipulación (ver dark patterns en sentido amplio). Citar fuente y autoría.",
+   "explanation": "chart anatomy and terminology, chart selection by relationship, data ink ratio, color, contrast Síntesis propia en voz del estudio. Fuente: Pérez-Montoro, Comunicación visual de la información: qué y cómo podemos narrar con datos (IBICT, 2022), con capítulo. Ejemplos con datos ficticios (ACME) y de España 2000–2012 descartados",
+   "when_to_apply": "Al diseñar o revisar: reglas de diseño visual de gráficas",
+   "how_to_apply": [
+    "Si se solapan, usar puntos sin relleno y distinguir categorías por forma y color.",
+    "Si se combinan con líneas, que los puntos sean más grandes que el grosor de la línea para no esconderse."
+   ],
+   "common_violation": "Se omite esta práctica: si se solapan, usar puntos sin relleno y distinguir categorías por forma y color.",
+   "application_example": "En tu pantalla, verifica: si se solapan, usar puntos sin relleno y distinguir categorías por forma y color.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Reglas de diseño visual de gráficas?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: si se solapan, usar puntos sin relleno y distinguir categorías por forma y color.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-chart-visual-design-rules"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Reglas de diseño visual de gráficas»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: si se solapan, usar puntos sin relleno y distinguir categorías por forma y color.",
+   "related": [
+    "pa-chart-anatomy-and-terminology",
+    "pa-chart-selection-by-relationship",
+    "ax-color",
+    "ax-contrast"
+   ],
+   "tags": [
+    "charts",
+    "scales",
+    "legend",
+    "axes",
+    "gridlines"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Pérez-Montoro, Comunicación visual de la información",
+    "year": 2022,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-chat-ui-affordances-feedback-navigation",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Diseño de chats",
+    "en": "Chat Ui Affordances Feedback Navigation"
+   },
+   "summary": "Esta página baja esos pilares a decisiones de UI para el diseño de chats. La base conversacional (Grice, turnos, veracidad) está en conversational design principles.",
+   "explanation": "¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?; ¿El placeholder indica si se escribe o se toca?; ¿Hay acknowledgment mientras el sistema procesa?",
+   "when_to_apply": "Al diseñar o revisar: diseño de chats",
+   "how_to_apply": [
+    "¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?",
+    "¿El placeholder indica si se escribe o se toca?",
+    "¿Hay acknowledgment mientras el sistema procesa?",
+    "¿Se confirma lo entendido antes de acciones con consecuencias?",
+    "¿Los errores explican la causa y ofrecen salida?"
+   ],
+   "common_violation": "Se omite esta práctica: ¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?",
+   "application_example": "En tu pantalla, verifica: ¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Diseño de chats?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: ¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-chat-ui-affordances-feedback-navigation"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Diseño de chats»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Se ve qué se puede hacer (quick replies, botones) sin adivinar?",
+   "related": [],
+   "tags": [
+    "chat-ui",
+    "conversational-ui",
+    "affordances",
+    "feedback",
+    "navigation"
+   ],
+   "source": {
+    "author": "— Sudarshan Sahu, \"Conversational Design\", UX Magazine (publicado 2022-05-18, modificado 2022-10-04)",
+    "year": 2022,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-checkout",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Checkout (pago)",
+    "en": "Checkout"
+   },
+   "summary": "El usuario ha decidido comprar pero el proceso de pago y datos de envío genera fricción. Campos innecesarios, sorpresas de coste, registro forzado o falta de confianza provocan abandono del…",
+   "explanation": "Hacer del guest checkout la opción más prominente.; Mostrar el resumen del pedido y el total final (con impuestos y envío) antes de pedir el pago.; Transparencia total de costes; nada de sorpresas al final.",
+   "when_to_apply": "Cualquier flujo de compra o pago en ecommerce, marketplaces o productos de pago.; Cuando se necesita recolectar dirección, método de envío y pago de forma segura.",
+   "how_to_apply": [
+    "Hacer del guest checkout la opción más prominente.",
+    "Mostrar el resumen del pedido y el total final (con impuestos y envío) antes de pedir el pago.",
+    "Transparencia total de costes; nada de sorpresas al final.",
+    "Minimizar campos; usar autofill, address autocomplete y detección de tipo de tarjeta.",
+    "Progress indicator en flujos multi-paso."
+   ],
+   "common_violation": "Cuando el pago puede resolverse con un express wallet de un solo click (Apple Pay, Google Pay) sin flujo multi-paso.",
+   "application_example": "Ejemplos: Baymard Institute Checkout UX research (referencia principal).; Shopify, Stripe Checkout, Amazon: patrones de alto rendimiento.; Apple Pay / Google Pay como express options.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Checkout (pago)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando el pago puede resolverse con un express wallet de un solo click (Apple Pay, Google Pay) sin flujo…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-checkout"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Checkout (pago)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: hacer del guest checkout la opción más prominente.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-confirmation-messages",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Mensajes de confirmación",
+    "en": "Confirmation Messages"
+   },
+   "summary": "Tras completar una acción (registro, compra, descarga, verificación), el usuario espera una respuesta. Los mensajes del tipo «X se completó correctamente» solo dan certeza y de forma fría.",
+   "explanation": "Después de acciones importantes: alta, compra, suscripción, envío de un mensaje, subida de archivos.; Cuanto más importante sea la acción, más completo debe ser el mensaje. Para algo trivial basta un visto que aparece unos segundos.",
+   "when_to_apply": "Después de acciones importantes: alta, compra, suscripción, envío de un…; Cuanto más importante sea la acción, más completo debe ser el mensaje.",
+   "how_to_apply": [
+    "Después de acciones importantes: alta, compra, suscripción, envío de un mensaje, subida de archivos.",
+    "Cuanto más importante sea la acción, más completo debe ser el mensaje. Para algo trivial basta un visto que aparece unos segundos."
+   ],
+   "common_violation": "Cuando el propio resultado ya es visible y no hay duda (un cambio que se ve reflejado al instante).",
+   "application_example": "En tu pantalla, verifica: después de acciones importantes: alta, compra, suscripción, envío de un mensaje, subida de archivos.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Mensajes de confirmación?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando el propio resultado ya es visible y no hay duda (un cambio que se ve reflejado al instante).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-confirmation-messages"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Mensajes de confirmación»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: después de acciones importantes: alta, compra, suscripción, envío de un mensaje, subida de archivos.",
+   "related": [
+    "pa-error-messages",
+    "co-toast"
+   ],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Yifrah, cap. 8 (). Libro con ejemplos de sitios y apps de su época; algunos ya cambiaron. Resúmenes propios",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-dark-patterns",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Dark patterns (patrones engañosos)",
+    "en": "Dark Patterns"
+   },
+   "summary": "Patrones de interfaz diseñados para que el usuario haga lo que le conviene a la empresa y no a él. Grant (cap. 100) los compara con las estafas clásicas llevadas a lo digital.",
+   "explanation": "Diseñar experiencias que uno mismo querría usar.; Hacer la baja o cancelación tan fácil como el alta.; Dar la opción de menor impacto el mismo peso visual que la de mayor impacto.",
+   "when_to_apply": "Al diseñar o revisar: dark patterns (patrones engañosos)",
+   "how_to_apply": [
+    "Diseñar experiencias que uno mismo querría usar.",
+    "Hacer la baja o cancelación tan fácil como el alta.",
+    "Dar la opción de menor impacto el mismo peso visual que la de mayor impacto.",
+    "No usar nudge, framing ni decoy effect contra el interés del usuario."
+   ],
+   "common_violation": "Se omite esta práctica: diseñar experiencias que uno mismo querría usar.",
+   "application_example": "En tu pantalla, verifica: diseñar experiencias que uno mismo querría usar.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Dark patterns (patrones engañosos)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: diseñar experiencias que uno mismo querría usar.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-dark-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Dark patterns (patrones engañosos)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: diseñar experiencias que uno mismo querría usar.",
+   "related": [
+    "pa-settings",
+    "pa-pricing",
+    "pr-forgiveness"
+   ],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Grant, 101 UX Principles, caps. 77 y 100. Síntesis propia",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-dashboard-layout-and-color-practices",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Dashboard: estructura, jerarquía y uso del color",
+    "en": "Dashboard Layout And Color Practices"
+   },
+   "summary": "(Guía Infocepts, «Dashboard design» y «Color palette».)",
+   "explanation": "Resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.; Sin exceso de detalle ni precisión: «$3,8 M» en vez de «$3.848.305,93».; Uso adecuado de visualizaciones; no sobredimensionarlas para llenar espacio vacío.",
+   "when_to_apply": "Al diseñar o revisar: dashboard: estructura, jerarquía y uso del color",
+   "how_to_apply": [
+    "Resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.",
+    "Sin exceso de detalle ni precisión: «$3,8 M» en vez de «$3.848.305,93».",
+    "Uso adecuado de visualizaciones; no sobredimensionarlas para llenar espacio vacío.",
+    "Evitar fondos oscuros para grillas/gráficos, colores fluorescentes, bordes innecesarios y muchos tipos de letra.",
+    "Tablas: encabezados diferenciados, quitar tinta no-dato (fondo, líneas), alinear atributos a la izquierda y métricas a la derecha."
+   ],
+   "common_violation": "Se omite esta práctica: resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.",
+   "application_example": "En tu pantalla, verifica: resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Dashboard: estructura, jerarquía y uso del color?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-dashboard-layout-and-color-practices"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Dashboard: estructura, jerarquía y uso del color»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: resaltar lo importante: no todo merece igual peso; dirigir el ojo a lo clave primero.",
+   "related": [
+    "ax-color",
+    "ax-contrast"
+   ],
+   "tags": [
+    "dashboard",
+    "layout",
+    "color-palette",
+    "hierarchy"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Guide to Become a Data Storyteller (Infocepts",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-dashboards",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Dashboards",
+    "en": "Dashboards"
+   },
+   "summary": "Los usuarios necesitan una visión rápida del estado de un sistema, métricas clave o progreso hacia objetivos.",
+   "explanation": "Definir primero la pregunta que responde el dashboard (“¿está todo bien?”).; Una métrica primaria dominante (jerarquía visual clara).; Estructura de dos niveles: resumen + detalle bajo demanda.",
+   "when_to_apply": "Monitoreo operativo en tiempo real o casi real.; Resumen ejecutivo de KPIs (ventas, salud del sistema, engagement).; Análisis de tendencias y comparaciones.; Punto de entrada principal de una aplicación SaaS o herramienta interna.",
+   "how_to_apply": [
+    "Definir primero la pregunta que responde el dashboard (“¿está todo bien?”).",
+    "Una métrica primaria dominante (jerarquía visual clara).",
+    "Estructura de dos niveles: resumen + detalle bajo demanda.",
+    "Mostrar cambios (deltas) además de valores absolutos.",
+    "Redondear números agresivamente para legibilidad."
+   ],
+   "common_violation": "Cuando la información es demasiado simple (una sola métrica puede bastar con una tarjeta). / Para tareas de edición o configuración detallada (mejor formularios o tablas).",
+   "application_example": "Ejemplos: Stripe Dashboard: jerarquía clara de métricas financieras y tablas bien diseñadas.; Linear / Vercel: minimalismo, densidad controlada y dark-first.; Google Analytics 4: tabs por tema + progressive disclosure.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Dashboards?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando la información es demasiado simple (una sola métrica puede bastar con una tarjeta).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-dashboards"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Dashboards»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: definir primero la pregunta que responde el dashboard (“¿está todo bien?”).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-dialogs-modes-and-cancel-bloopers",
+   "confidence": "alta",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Diálogos, modos y «Cancelar» que no cancela",
+    "en": "Dialogs Modes And Cancel Bloopers"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "explanation": "Se conservan los principios y se descartan los ejemplos de sitios y software de la época. Cap. 3 y 6. Confianza: high (principios), ejemplos descartados.",
+   "when_to_apply": "Al diseñar o revisar: diálogos, modos y «cancelar» que no cancela",
+   "how_to_apply": [
+    "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado."
+   ],
+   "common_violation": "Se omite esta práctica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "application_example": "En tu pantalla, verifica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Diálogos, modos y «Cancelar» que no cancela?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: síntesis propia en voz del estudio. Fuente». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-dialogs-modes-and-cancel-bloopers"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Diálogos, modos y «Cancelar» que no cancela»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+   "related": [],
+   "tags": [
+    "dialogs",
+    "modes",
+    "cancel",
+    "control"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+    "year": 2008,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-empty-states",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Estados vacíos",
+    "en": "Empty States"
+   },
+   "summary": "Cuando una pantalla, sección o componente no tiene contenido (primera visita, búsqueda sin resultados, lista vacía, error de carga o estado “completado”), el usuario se encuentra con un…",
+   "explanation": "Explicar por qué está vacío y qué puede hacer el usuario a continuación.; Un solo CTA principal claro; evitar múltiples opciones que generen parálisis.; Mensaje específico y en lenguaje sencillo (evitar “No data” genérico).",
+   "when_to_apply": "Primera vez que el usuario accede a una función o sección (onboarding /…; Resultados de búsqueda o filtros que no devuelven elementos.; Listas, tablas o dashboards sin datos todavía.; Estados de “cero ítems” tras completar una tarea (inbox zero, cola vacía).",
+   "how_to_apply": [
+    "Explicar por qué está vacío y qué puede hacer el usuario a continuación.",
+    "Un solo CTA principal claro; evitar múltiples opciones que generen parálisis.",
+    "Mensaje específico y en lenguaje sencillo (evitar “No data” genérico).",
+    "Ilustración o icono contextual que refuerce el mensaje, sin distraer.",
+    "Diferenciar tono según el tipo de vacío (educativo, tranquilizador, de error)."
+   ],
+   "common_violation": "Cuando el vacío es temporal y se está cargando (usar skeleton o spinner). / Para comunicar errores críticos que requieren atención inmediata (usar alertas o modales).",
+   "application_example": "Ejemplos: Dropbox / Shopify: empty states de primera vez que explican el valor y ofrecen “Crear” o…; GitHub: empty states educativos en repositorios o issues.; Gmail / apps de productividad: “Inbox Zero” con mensaje de celebración.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Estados vacíos?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando el vacío es temporal y se está cargando (usar skeleton o spinner).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-empty-states"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Estados vacíos»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: explicar por qué está vacío y qué puede hacer el usuario a continuación.",
+   "related": [
+    "pa-photos-illustration-in-ui"
+   ],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-error-404-page",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Página de error 404",
+    "en": "Error 404 Page"
+   },
+   "summary": "El usuario llega a una página que ya no existe o nunca existió. Si el mensaje es técnico y no ofrece salida, vuelve atrás y se pierde la visita.",
+   "explanation": "Explicar qué pasó con palabras simples, sin jerga; no hace falta mencionar «404» ni «error».; Mostrar empatía: una frase que reconozca la decepción, o una disculpa.; Señalar la salida: enlaces a las áreas centrales y categorías muy buscadas; si hay menú principal, llamar la atención hacia él; y a menudo un buscador.",
+   "when_to_apply": "Al diseñar o revisar: página de error 404",
+   "how_to_apply": [
+    "Explicar qué pasó con palabras simples, sin jerga; no hace falta mencionar «404» ni «error».",
+    "Mostrar empatía: una frase que reconozca la decepción, o una disculpa.",
+    "Señalar la salida: enlaces a las áreas centrales y categorías muy buscadas; si hay menú principal, llamar la atención hacia él",
+    "Opcional: humor que convierta la experiencia en positiva (sin reírse del usuario) y una forma de reportar el enlace roto."
+   ],
+   "common_violation": "Se omite esta práctica: explicar qué pasó con palabras simples, sin jerga; no hace falta mencionar «404» ni «error».",
+   "application_example": "En tu pantalla, verifica: explicar qué pasó con palabras simples, sin jerga; no hace falta mencionar «404» ni «error».",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Página de error 404?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: explicar qué pasó con palabras simples, sin jerga». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-error-404-page"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Página de error 404»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: explicar qué pasó con palabras simples, sin jerga; no hace falta mencionar «404» ni «error».",
+   "related": [
+    "pa-error-messages",
+    "pa-navigation",
+    "pa-search"
+   ],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Yifrah, cap. 12 (). Libro con ejemplos de sitios y apps de su época; algunos ya cambiaron. Resúmenes propios",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-error-message-principles-visible-specific-constructive",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Mensajes de error: visibles, específicos y constructivos",
+    "en": "Error Message Principles Visible Specific Constructive"
+   },
+   "summary": "Lo ideal es prevenir errores, pero alguien errará. Un error es un momento definitorio de la experiencia, como el manejo de reclamos en atención al cliente.",
+   "explanation": "Visible: la persona no debe adivinar si hay error ni dónde. Un diálogo con palomita verde y botón «OK» grande que en realidad indica fallo engaña. En formularios, el error va junto al campo; listar todos los fallos arriba obliga a hacer scroll y relacionar.; Preciso y específico",
+   "when_to_apply": "Al diseñar o revisar: mensajes de error: visibles, específicos y constructivos",
+   "how_to_apply": [
+    "Visible: la persona no debe adivinar si hay error ni dónde. Un diálogo con palomita verde y botón «OK» grande que en realidad indica fallo engaña.",
+    "Preciso y específico: dice qué pasó, por qué es un problema y cómo resolverlo. «Ha ocurrido un error» no sirve. Pero tampoco hay que dar un curso",
+    "Constructivo: da ayuda para resolver y seguir. Empezar con un número de error es mala señal (puede ir como dato secundario para usuarios avanzados)."
+   ],
+   "common_violation": "Se omite esta práctica: visible: la persona no debe adivinar si hay error ni dónde. Un diálogo con palomita verde y botón «OK» grande que en…",
+   "application_example": "En tu pantalla, verifica: visible: la persona no debe adivinar si hay error ni dónde. Un diálogo con palomita verde y botón «OK» grande que en realidad…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Mensajes de error: visibles, específicos y constructivos?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: visible: la persona no debe adivinar si hay error ni dónde.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-error-message-principles-visible-specific-constructive"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Mensajes de error: visibles, específicos y constructivos»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: visible: la persona no debe adivinar si hay error ni dónde.",
+   "related": [
+    "pa-error-messages",
+    "pa-error-404-page",
+    "pa-error-tolerance-and-poka-yoke",
+    "pa-specific-button-and-popup-copy"
+   ],
+   "tags": [
+    "error-messages",
+    "forms",
+    "microcopy",
+    "validation"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: David Travis et al., Bright Ideas for User Experience Designers…",
+    "year": 2010,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-error-messages",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Mensajes de error",
+    "en": "Error Messages"
+   },
+   "summary": "Un mensaje de error detiene el proceso del usuario y le exige entender qué falló y cómo seguir. Si es confuso, intimidante o culpabilizador, puede ser la última gota para abandonar.",
+   "explanation": "Explica el motivo: no basta con «no puedes continuar».; Tono humano y de servicio, sin amenazas, órdenes ni lenguaje legal.; Evita las palabras error y fallo, los términos técnicos y los códigos internos.",
+   "when_to_apply": "Siempre que falle una validación, una operación o el sistema.; En formularios, registro, login, pagos y cualquier flujo que pueda…",
+   "how_to_apply": [
+    "Explica el motivo: no basta con «no puedes continuar».",
+    "Tono humano y de servicio, sin amenazas, órdenes ni lenguaje legal.",
+    "Evita las palabras error y fallo, los términos técnicos y los códigos internos.",
+    "No culpes al usuario; describe el problema.",
+    "Humor solo si encaja con la marca y nunca a costa de la claridad."
+   ],
+   "common_violation": "Se omite esta práctica: explica el motivo: no basta con «no puedes continuar».",
+   "application_example": "En tu pantalla, verifica: explica el motivo: no basta con «no puedes continuar».",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Mensajes de error?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: explica el motivo: no basta con «no puedes continuar».». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-error-messages"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Mensajes de error»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: explica el motivo: no basta con «no puedes continuar».",
+   "related": [
+    "pa-forms",
+    "pa-error-tolerance-and-poka-yoke"
+   ],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Yifrah, cap. 7 (). Libro con ejemplos de sitios y apps de su época; algunos ya cambiaron. Resúmenes propios",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-error-tolerance-and-poka-yoke",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Tolerancia al error y poka-yoke",
+    "en": "Tolerancia al error y poka-yoke"
+   },
+   "summary": "Mistake-proofing: impedir el error antes de que ocurra. - Permitir entradas solo dentro de límites (menús en lugar de texto libre).",
+   "explanation": "error messages, confirmation messages, forms, mental model, conversational design principles, poka yoke Síntesis propia en voz del estudio. Fuente: Erika Hall, Conversational Design (A Book Apart, 2018), con capítulo y página. Ejemplos de productos 2015–2017 descartados o reducidos a la idea. Confianza: mid.",
+   "when_to_apply": "Al diseñar o revisar: tolerancia al error y poka-yoke",
+   "how_to_apply": [
+    "Los humanos improvisan y se equivocan; las máquinas siguen reglas. Un buen test de «inteligencia» es cómo responde un sistema al error humano",
+    "Si el fallo es del sistema: una disculpa sincera y un camino rápido para arreglarlo",
+    "Evita dejar al usuario sin salida («secuestro»): decir qué hacer, no solo que hay un bloqueo.",
+    "Regla: gravar a los robots, no a los simios: no pedir que recuerden; preguntar «¿seguro?» antes de acciones peligrosas"
+   ],
+   "common_violation": "Se omite esta práctica: los humanos improvisan y se equivocan; las máquinas siguen reglas.",
+   "application_example": "En tu pantalla, verifica: los humanos improvisan y se equivocan; las máquinas siguen reglas. Un buen test de «inteligencia» es cómo responde un sistema al…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tolerancia al error y poka-yoke?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: los humanos improvisan y se equivocan; las máquinas siguen reglas.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-error-tolerance-and-poka-yoke"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tolerancia al error y poka-yoke»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: los humanos improvisan y se equivocan; las máquinas siguen reglas.",
+   "related": [
+    "pa-error-messages",
+    "pa-confirmation-messages",
+    "pa-forms"
+   ],
+   "tags": [
+    "error",
+    "poka-yoke",
+    "recovery",
+    "trust"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Erika Hall, Conversational Design (A Book Apart, 2018), con…",
+    "year": 2018,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-filters",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Filtros",
+    "en": "Filters"
+   },
+   "summary": "Los usuarios necesitan reducir un conjunto grande de resultados o datos a lo relevante para su tarea.",
+   "explanation": "Mostrar conteos de resultados junto a cada opción de filtro.; Permitir selección múltiple dentro de la misma categoría (lógica OR) y AND entre categorías.; Filtros activos siempre visibles y fáciles de eliminar individualmente o todos.",
+   "when_to_apply": "Listados de productos, tablas de datos, resultados de búsqueda o dashboards.; Cuando existen atributos claros y útiles para segmentar (precio, estado…; Interfaces donde el usuario explora o compara opciones.",
+   "how_to_apply": [
+    "Mostrar conteos de resultados junto a cada opción de filtro.",
+    "Permitir selección múltiple dentro de la misma categoría (lógica OR) y AND entre categorías.",
+    "Filtros activos siempre visibles y fáciles de eliminar individualmente o todos.",
+    "Actualización en tiempo real cuando el coste es bajo; botón “Aplicar” cuando es costoso.",
+    "Progressive disclosure: mostrar primero los filtros más usados."
+   ],
+   "common_violation": "Conjuntos muy pequeños donde el filtrado no aporta valor. / Cuando los criterios son demasiado complejos o técnicos para el usuario medio.",
+   "application_example": "Ejemplos: Amazon, eBay y grandes ecommerce: faceted filters con conteos.; Jira, Linear, Notion: filtros potentes con chips y query builders.; Baymard Institute: investigación exhaustiva de filter UX en ecommerce.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Filtros?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Conjuntos muy pequeños donde el filtrado no aporta valor.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-filters"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Filtros»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mostrar conteos de resultados junto a cada opción de filtro.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-forms",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Formularios",
+    "en": "Forms"
+   },
+   "summary": "Los formularios son el principal mecanismo para recolectar datos del usuario. Campos innecesarios, labels deficientes, validación pobre o layouts confusos aumentan errores, abandono y…",
+   "explanation": "Preguntar solo lo estrictamente necesario.; Labels visibles y persistentes (no solo placeholders).; Una sola columna en la mayoría de los casos (NN/g).",
+   "when_to_apply": "Registro, login, configuración, creación/edición de entidades, checkout…; Cuando se necesita información precisa y validable del usuario.",
+   "how_to_apply": [
+    "Preguntar solo lo estrictamente necesario.",
+    "Labels visibles y persistentes (no solo placeholders).",
+    "Una sola columna en la mayoría de los casos (NN/g).",
+    "Agrupar campos relacionados y usar legibles section headers.",
+    "Indicar campos obligatorios de forma consistente."
+   ],
+   "common_violation": "Cuando la información se puede inferir o obtener de otra fuente (evitar campos redundantes). / Para acciones simples que se pueden resolver con un solo control (toggle, botón).",
+   "application_example": "Ejemplos: Nielsen Norman Group: “Website Forms Usability: Top 10 Recommendations”.; Carbon Design System Forms pattern.; Baymard (checkout forms) y estudios de Smashing Magazine (Form Design Patterns).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Formularios?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando la información se puede inferir o obtener de otra fuente (evitar campos redundantes).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-forms"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Formularios»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: preguntar solo lo estrictamente necesario.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-gui-control-selection-bloopers",
+   "confidence": "alta",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Errores comunes al elegir controles de formulario",
+    "en": "Errores comunes al elegir controles"
+   },
+   "summary": "forms, input tolerance and defaults, gui bloopers catalog by chapter",
+   "explanation": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado. Se conservan los principios y se descartan los ejemplos de sitios y software de la época. Cap. 2. Confianza: high. Reglas confirmadas por la literatura; capturas y sitios del libro descartados.",
+   "when_to_apply": "Al diseñar o revisar: errores comunes al elegir controles de formulario",
+   "how_to_apply": [
+    "forms, input tolerance and defaults, gui bloopers catalog by chapter"
+   ],
+   "common_violation": "Se omite esta práctica: forms, input tolerance and defaults, gui bloopers catalog by chapter",
+   "application_example": "En tu pantalla, verifica: forms, input tolerance and defaults, gui bloopers catalog by chapter",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Errores comunes al elegir controles de formulario?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: forms, input tolerance and defaults, gui bloopers catalog by chapter». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-gui-control-selection-bloopers"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Errores comunes al elegir controles de formulario»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: forms, input tolerance and defaults, gui bloopers catalog by chapter",
+   "related": [
+    "pa-forms",
+    "pa-input-tolerance-and-defaults"
+   ],
+   "tags": [
+    "controls",
+    "checkbox",
+    "radio",
+    "tabs",
+    "text-field"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+    "year": 2008,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-input-tolerance-and-defaults",
+   "confidence": "alta",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Campos tolerantes y valores por defecto",
+    "en": "Tolerancia en campos y valores por defecto"
+   },
+   "summary": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "explanation": "Se conservan los principios y se descartan los ejemplos de sitios y software de la época. Cap. 2 y 6. Confianza: high.",
+   "when_to_apply": "Al diseñar o revisar: campos tolerantes y valores por defecto",
+   "how_to_apply": [
+    "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado."
+   ],
+   "common_violation": "Se omite esta práctica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "application_example": "En tu pantalla, verifica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo indicado.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Campos tolerantes y valores por defecto?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: síntesis propia en voz del estudio. Fuente». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-input-tolerance-and-defaults"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Campos tolerantes y valores por defecto»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+   "related": [],
+   "tags": [
+    "forms",
+    "defaults",
+    "validation",
+    "tolerance"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Jeff Johnson, GUI Bloopers 2.0 (Morgan Kaufmann, 2008), capítulo…",
+    "year": 2008,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-microinteractions-and-animation",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Animación y microinteracciones en la UI",
+    "en": "Microinteractions And Animation"
+   },
+   "summary": "Animación = «cambio de estado en el tiempo» (posición, escala, rotación, forma, degradado, sombra, color, transparencia).",
+   "explanation": "Deben mostrar dónde vive cada pantalla en el espacio: avanzar entra desde la derecha; volver, desde la izquierda (flecha atrás a la izquierda). Invertirlo confunde. Muestran con animación un cambio de estado tras una acción consciente",
+   "when_to_apply": "Al diseñar o revisar: animación y microinteracciones en la ui",
+   "how_to_apply": [
+    "Delay: retrasa el inicio para secuenciar.",
+    "Duración.",
+    "Easing: curva de velocidad. Lineal es seguro; ease-in/ease-out dan naturalidad; usa el mismo tipo en todo el proyecto.",
+    "Bounce (rebote): el objeto excede el destino hacia el ~80 % del tiempo y regresa en el 20 % final. Exceso óptimo 10–20 % del estado final"
+   ],
+   "common_violation": "Se omite esta práctica: delay: retrasa el inicio para secuenciar.",
+   "application_example": "En tu pantalla, verifica: delay: retrasa el inicio para secuenciar.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Animación y microinteracciones en la UI?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: delay: retrasa el inicio para secuenciar.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-microinteractions-and-animation"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Animación y microinteracciones en la UI»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: delay: retrasa el inicio para secuenciar.",
+   "related": [
+    "co-switch",
+    "pa-overlays-and-popups"
+   ],
+   "tags": [
+    "animation",
+    "easing",
+    "microinteraction",
+    "progress"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed.…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-navigation-mobile-and-web",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Navegación visible, oculta y contextual: guía de construcción",
+    "en": "Navigation Mobile And Web"
+   },
+   "summary": "Fallos pequeños de navegación provocan abandonos masivos.",
+   "explanation": "Visible: siempre en pantalla (tabs). Punto de partida por defecto.; Oculta: hamburguesa, menú de acción flotante (FAB).; Contextual: enlaces dentro del contenido o los metadatos (categorías, hashtags, autor, tarjetas).",
+   "when_to_apply": "Al diseñar o revisar: navegación visible, oculta y contextual: guía de construcción",
+   "how_to_apply": [
+    "Visible: siempre en pantalla (tabs). Punto de partida por defecto.",
+    "Oculta: hamburguesa, menú de acción flotante (FAB).",
+    "Contextual: enlaces dentro del contenido o los metadatos (categorías, hashtags, autor, tarjetas)."
+   ],
+   "common_violation": "Se omite esta práctica: visible: siempre en pantalla (tabs). Punto de partida por defecto.",
+   "application_example": "En tu pantalla, verifica: visible: siempre en pantalla (tabs). Punto de partida por defecto.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Navegación visible, oculta y contextual: guía de construcción?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: visible: siempre en pantalla (tabs). Punto de partida por defecto.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-navigation-mobile-and-web"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Navegación visible, oculta y contextual: guía de construcción»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: visible: siempre en pantalla (tabs). Punto de partida por defecto.",
+   "related": [
+    "co-navbar",
+    "co-tabs",
+    "co-drawer",
+    "co-sidebar"
+   ],
+   "tags": [
+    "navigation",
+    "tab-bar",
+    "hamburger",
+    "sidebar",
+    "fab"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed.…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-navigation",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Navegación",
+    "en": "Navigation"
+   },
+   "summary": "Los usuarios necesitan orientarse y moverse entre secciones de un producto o sitio. Una navegación confusa, inconsistente o demasiado profunda genera pérdida de contexto, “pogo-sticking” y…",
+   "explanation": "Empezar por una buena arquitectura de información (card sorting, tree testing).; Labels claros y orientados al usuario (no jerga interna).; Indicar siempre la ubicación actual (estado activo).",
+   "when_to_apply": "Cualquier producto digital con más de una vista o sección.; Cuando existe una arquitectura de información con categorías o jerarquías.; Para proporcionar acceso global a las áreas principales y a utilidades (perfil…",
+   "how_to_apply": [
+    "Empezar por una buena arquitectura de información (card sorting, tree testing).",
+    "Labels claros y orientados al usuario (no jerga interna).",
+    "Indicar siempre la ubicación actual (estado activo).",
+    "Limitar la profundidad (idealmente 1-2 niveles; breadcrumbs si es más).",
+    "Consistencia de posición y comportamiento en todo el producto."
+   ],
+   "common_violation": "Productos de una sola pantalla o flujos lineales muy cortos (puede bastar con botones contextuales). / Cuando se fuerza una jerarquía artificial en contenido plano.",
+   "application_example": "Ejemplos: Material Design Navigation patterns.; Apple HIG y Windows Navigation basics.; Linear, Notion, Stripe: sidebars + utility nav bien resueltas.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Navegación?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Productos de una sola pantalla o flujos lineales muy cortos (puede bastar con botones contextuales).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-navigation"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Navegación»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: empezar por una buena arquitectura de información (card sorting, tree testing).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-notifications",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Notificaciones",
+    "en": "Notifications"
+   },
+   "summary": "Los sistemas necesitan informar al usuario de eventos relevantes sin interrumpir excesivamente. Notificaciones mal diseñadas generan fatiga, se ignoran o se desactivan por completo…",
+   "explanation": "Ser extremadamente selectivo: solo lo que aporta valor real.; Emparejar urgencia con el patrón y canal correctos (alta → modal/push; baja → badge/toast).; Permitir control granular de preferencias por tipo y canal.",
+   "when_to_apply": "Eventos que requieren atención o acción del usuario (menciones, aprobaciones…; Confirmaciones de acciones importantes.; Actualizaciones de estado que el usuario ha pedido recibir.; Comunicación asíncrona entre usuarios o del sistema hacia el usuario.",
+   "how_to_apply": [
+    "Ser extremadamente selectivo: solo lo que aporta valor real.",
+    "Emparejar urgencia con el patrón y canal correctos (alta → modal/push; baja → badge/toast).",
+    "Permitir control granular de preferencias por tipo y canal.",
+    "Agrupar notificaciones similares para evitar inundación.",
+    "Contenido conciso: título claro + cuerpo breve + acción opcional."
+   ],
+   "common_violation": "Información de baja relevancia o que puede vivir en un activity feed pasivo. / Spam de marketing disfrazado de notificación de producto.",
+   "application_example": "Ejemplos: Apple HIG y Android Notifications guidelines.; Windows App notifications UX guidance.; Slack, Linear, GitHub: notification centers + preferencias granulares.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Notificaciones?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Información de baja relevancia o que puede vivir en un activity feed pasivo.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-notifications"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Notificaciones»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: ser extremadamente selectivo: solo lo que aporta valor real.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-onboarding",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Onboarding: guiar sin estorbar",
+    "en": "Onboarding"
+   },
+   "summary": "Es la forma de que un cliente nuevo (o que regresa tras mucho tiempo) se sienta cómodo, en control y productivo; viene de la orientación de nuevos empleados.",
+   "explanation": "El mejor onboarding es el menos intrusivo; no busques una experiencia deliciosa en sí misma, lleva al valor.; Identifica qué acciones entregan más valor (investigar si no se sabe) y qué barreras lo impiden: información en línea o acompañamiento.",
+   "when_to_apply": "Al diseñar o revisar: onboarding: guiar sin estorbar",
+   "how_to_apply": [
+    "El mejor onboarding es el menos intrusivo; no busques una experiencia deliciosa en sí misma, lleva al valor.",
+    "Identifica qué acciones entregan más valor (investigar si no se sabe) y qué barreras lo impiden: información en línea o acompañamiento.",
+    "Permite que el usuario se autoclasifique (por experiencia o ganas de empezar) y haz explícito el tiempo que implica cada camino."
+   ],
+   "common_violation": "Se omite esta práctica: el mejor onboarding es el menos intrusivo; no busques una experiencia deliciosa en sí misma, lleva al valor.",
+   "application_example": "En tu pantalla, verifica: el mejor onboarding es el menos intrusivo; no busques una experiencia deliciosa en sí misma, lleva al valor.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Onboarding: guiar sin estorbar?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: el mejor onboarding es el menos intrusivo». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-onboarding"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Onboarding: guiar sin estorbar»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: el mejor onboarding es el menos intrusivo; no busques una experiencia deliciosa en sí misma, lleva al valor.",
+   "related": [
+    "pa-empty-states",
+    "pa-wizard"
+   ],
+   "tags": [
+    "onboarding",
+    "guidance",
+    "first-run"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Erika Hall, Conversational Design (A Book Apart, 2018), con…",
+    "year": 2018,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-overlays-and-popups",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Popups, overlays, action sheets, lightbox y tooltips",
+    "en": "Popups, overlays, action sheets, lightbox y tooltips"
+   },
+   "summary": "Todo módulo que se superpone a la interfaz es último recurso: frustra con facilidad. Los autores solo exceptúan el action sheet móvil, que el usuario ya entiende. (Cap.",
+   "explanation": "Evitar popups al entrar o al salir: nacen de «estadísticas que se encuentran con mala UX». Mejor un formulario en la propia página. Un aumento de un dígito en altas no compensa el efecto no medible en la marca. Ver dark patterns. modal, drawer, tooltip, confirmation messages, fitts law",
+   "when_to_apply": "Al diseñar o revisar: popups, overlays, action sheets, lightbox y tooltips",
+   "how_to_apply": [
+    "Popup / alert: Sobre todo escritorio",
+    "Overlay (panel pegado al borde, p. ej. cookies): Universal",
+    "Overlay expandible (pestaña lateral: chat, contacto): Páginas ya complejas",
+    "Action sheet: Móvil",
+    "Lightbox: Galerías"
+   ],
+   "common_violation": "Se omite esta práctica: popup / alert: Sobre todo escritorio",
+   "application_example": "En tu pantalla, verifica: popup / alert: Sobre todo escritorio",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Popups, overlays, action sheets, lightbox y tooltips?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: popup / alert: Sobre todo escritorio». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-overlays-and-popups"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Popups, overlays, action sheets, lightbox y tooltips»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: popup / alert: Sobre todo escritorio",
+   "related": [
+    "co-modal",
+    "co-drawer",
+    "co-tooltip",
+    "pa-confirmation-messages"
+   ],
+   "tags": [
+    "popup",
+    "overlay",
+    "action-sheet",
+    "tooltip"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed.…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-pagination",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Paginación",
+    "en": "Pagination"
+   },
+   "summary": "Cuando hay más contenido del que cabe cómodamente en una sola vista, el usuario necesita una forma predecible de navegar entre páginas de resultados o registros sin perder contexto ni…",
+   "explanation": "Siempre mostrar Previous y Next (deshabilitar en extremos).; Destacar la página actual.; Mostrar primera y última página cuando sea posible.",
+   "when_to_apply": "Resultados de búsqueda, listados de productos, tablas de datos y archivos.; Cuando el usuario necesita control, saltar a páginas concretas o conocer el…; Contextos donde se requiere SEO, deep-linking o rendimiento controlado por…; Datos de trabajo donde se compara o se actúa sobre registros específicos.",
+   "how_to_apply": [
+    "Siempre mostrar Previous y Next (deshabilitar en extremos).",
+    "Destacar la página actual.",
+    "Mostrar primera y última página cuando sea posible.",
+    "Usar elipsis para rangos largos.",
+    "Indicar el rango actual y el total (“Mostrando 1-20 de 243”)."
+   ],
+   "common_violation": "Feeds sociales o de descubrimiento donde el scrolling continuo es más natural (preferir infinite scroll o “Load more”). / Conjuntos muy pequeños (menos de una página).",
+   "application_example": "Ejemplos: Google Search, Amazon, tablas admin de Stripe y Linear.; USWDS Pagination component y Carbon Design System.; Mobbin y estudios de patrones: variantes numbered vs load-more vs infinite.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Paginación?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Feeds sociales o de descubrimiento donde el scrolling continuo es más natural (preferir infinite scroll o…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-pagination"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Paginación»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: siempre mostrar Previous y Next (deshabilitar en extremos).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-photos-illustration-in-ui",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Fotos, ilustración, estados vacíos y onboarding visual",
+    "en": "Photos Illustration In Ui"
+   },
+   "summary": "avatar, iconography, color, empty states",
+   "explanation": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed., 2020), capítulos citados. Ejemplos y herramientas de 2019–2020 descartados. Confianza: mid. Se descartó la recomendación de sitios de fotos concretos (vigencia 2020).",
+   "when_to_apply": "Al diseñar o revisar: fotos, ilustración, estados vacíos y onboarding visual",
+   "how_to_apply": [
+    "Capa de color: negro al 50–80 % o primario mezclado con gris oscuro.",
+    "Degradado de transparente a opaco cuando el texto va solo arriba o abajo (comprobar legibilidad real).",
+    "Rectángulo semiopaco bajo el texto, flotante o fijo a un borde.",
+    "Si la foto es fija, recolocar el texto en la zona legible; si es generada por usuarios, no se puede prever: usar capa.",
+    "Iconos sobre foto: como botón."
+   ],
+   "common_violation": "Se omite esta práctica: capa de color: negro al 50–80 % o primario mezclado con gris oscuro.",
+   "application_example": "En tu pantalla, verifica: capa de color: negro al 50–80 % o primario mezclado con gris oscuro.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Fotos, ilustración, estados vacíos y onboarding visual?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: capa de color: negro al 50–80 % o primario mezclado con gris oscuro.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-photos-illustration-in-ui"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Fotos, ilustración, estados vacíos y onboarding visual»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: capa de color: negro al 50–80 % o primario mezclado con gris oscuro.",
+   "related": [
+    "co-avatar",
+    "ax-color",
+    "pa-empty-states"
+   ],
+   "tags": [
+    "photography",
+    "illustration",
+    "overlay",
+    "onboarding"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed.…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-pricing",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Precios",
+    "en": "Pricing"
+   },
+   "summary": "El visitante necesita entender las opciones de precio, qué incluye cada plan y cuál es el adecuado para él.",
+   "explanation": "Limitar a 3 (o 3 + enterprise) planes principales para evitar parálisis.; Destacar visualmente el plan recomendado (“Most popular”).; Toggle mensual/anual con el ahorro claramente indicado; considerar annual como default.",
+   "when_to_apply": "SaaS, productos digitales, suscripciones y cualquier oferta con planes…; Cuando se quiere comunicar valor, anclar precios y guiar hacia el plan…",
+   "how_to_apply": [
+    "Limitar a 3 (o 3 + enterprise) planes principales para evitar parálisis.",
+    "Destacar visualmente el plan recomendado (“Most popular”).",
+    "Toggle mensual/anual con el ahorro claramente indicado; considerar annual como default.",
+    "Precios visibles above the fold.",
+    "Features expresadas como beneficios/outcomes, no solo como lista técnica."
+   ],
+   "common_violation": "Productos de precio único y simple (puede bastar con un CTA + precio). / Cuando el precio es completamente custom y solo se ofrece “Contactar ventas” sin anclaje.",
+   "application_example": "Ejemplos: Linear, Vercel, Notion, Figma, Slack: páginas de pricing de referencia en SaaS.; Estudios de ProfitWell, CXL y conversion research sobre número de tiers y decoy effect.; Patrones de “Most popular” badge + annual toggle + comparison table.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Precios?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Productos de precio único y simple (puede bastar con un CTA + precio).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-pricing"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Precios»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: limitar a 3 (o 3 + enterprise) planes principales para evitar parálisis.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-profile",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Perfil",
+    "en": "Profile"
+   },
+   "summary": "El usuario necesita ver y gestionar su identidad, información personal, actividad y preferencias relacionadas con su cuenta.",
+   "explanation": "Jerarquía visual clara: avatar + nombre primero, luego bio/stats, luego contenido.; Distinguir claramente el perfil propio (acciones de edición) del de otros.; Agrupar información relacionada y usar tabs o secciones para actividad/contenido.",
+   "when_to_apply": "Cuando existe una identidad de usuario que otros pueden ver o que el propio…; Redes sociales, herramientas colaborativas, SaaS con avatares y roles…; Como punto de acceso a settings de cuenta, privacidad y actividad.",
+   "how_to_apply": [
+    "Jerarquía visual clara: avatar + nombre primero, luego bio/stats, luego contenido.",
+    "Distinguir claramente el perfil propio (acciones de edición) del de otros.",
+    "Agrupar información relacionada y usar tabs o secciones para actividad/contenido.",
+    "Empty states útiles para secciones sin datos (“Añade una bio…”).",
+    "Privacidad por defecto: no mostrar email u otros datos sensibles públicamente sin opt-in."
+   ],
+   "common_violation": "Productos sin concepto de identidad pública o semi-pública. / Cuando toda la gestión de cuenta cabe cómodamente en Settings sin necesidad de una página de perfil.",
+   "application_example": "Ejemplos: Twitter/X, LinkedIn, GitHub: perfiles sociales y profesionales de referencia.; Notion, Slack, Linear: perfiles de usuario dentro de workspaces.; Guías de UX Patterns y artículos de profile UI design (UXPin, Eleken).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Perfil?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Productos sin concepto de identidad pública o semi-pública.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-profile"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Perfil»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: jerarquía visual clara: avatar + nombre primero, luego bio/stats, luego contenido.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-responsive-tables-typography",
+   "confidence": "baja",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Tablas legibles y responsivas",
+    "en": "Tablas legibles y responsivas"
+   },
+   "summary": "Las tablas son un aspecto de la lectura frecuentemente descuidado: a veces sobrediseñadas, a veces mal pensadas. La solución responsiva depende de la utilidad de la tabla para quien la usa",
+   "explanation": "Antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar qué comparación necesita hacer la persona.; Mantener alineación y numerales tabulares para que las cifras se comparen.",
+   "when_to_apply": "Al diseñar o revisar: tablas legibles y responsivas",
+   "how_to_apply": [
+    "Antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar qué comparación necesita hacer la persona.",
+    "Mantener alineación y numerales tabulares para que las cifras se comparen."
+   ],
+   "common_violation": "Se omite esta práctica: antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar qué comparación necesita hacer la…",
+   "application_example": "En tu pantalla, verifica: antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar qué comparación necesita hacer la persona.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tablas legibles y responsivas?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-responsive-tables-typography"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tablas legibles y responsivas»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: antes de elegir patrón (scroll horizontal, apilado, columnas prioritarias) preguntar qué comparación necesita…",
+   "related": [
+    "pr-vertical-rhythm-and-modular-scale"
+   ],
+   "tags": [
+    "typography",
+    "tables",
+    "responsive"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Richard Rutter, Web Typography",
+    "year": 2017,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-search",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Búsqueda",
+    "en": "Search"
+   },
+   "summary": "Los usuarios necesitan encontrar contenido o datos específicos dentro de un producto o sitio. Una búsqueda mal diseñada genera resultados irrelevantes, “no results” sin ayuda, o fricción…",
+   "explanation": "Campo de búsqueda visible y suficientemente ancho (mín. ~27 caracteres).; Icono de lupa + placeholder útil que indique qué se puede buscar.; Autocomplete con categorías, historial y corrección de typos.",
+   "when_to_apply": "Catálogos grandes, documentación, contenido o datos internos.; Cuando la navegación por categorías no cubre todas las necesidades de…; Aplicaciones con volúmenes altos de información (ecommerce, SaaS, intranets).; Como complemento a la navegación principal.",
+   "how_to_apply": [
+    "Campo de búsqueda visible y suficientemente ancho (mín. ~27 caracteres).",
+    "Icono de lupa + placeholder útil que indique qué se puede buscar.",
+    "Autocomplete con categorías, historial y corrección de typos.",
+    "Mantener la query en el campo en la página de resultados.",
+    "Mostrar número de resultados (incluso cuando es cero)."
+   ],
+   "common_violation": "En productos muy pequeños con pocas pantallas (navegación directa es suficiente). / Cuando el contenido se descubre mejor por exploración visual o filtros primarios.",
+   "application_example": "Ejemplos: Google, Amazon, Notion, Linear: autocomplete rico y scoped search.; Carbon Design System Search pattern.; Nielsen Norman Group: guidelines de search visible, simple y de no-results.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Búsqueda?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «En productos muy pequeños con pocas pantallas (navegación directa es suficiente).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-search"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Búsqueda»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: campo de búsqueda visible y suficientemente ancho (mín. ~27 caracteres).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-settings",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Configuración",
+    "en": "Settings"
+   },
+   "summary": "Los usuarios necesitan controlar preferencias, cuenta, privacidad, notificaciones y configuraciones del producto.",
+   "explanation": "Agrupar por categoría lógica (Cuenta, Notificaciones, Privacidad, Facturación, Avanzado…).; Priorizar por frecuencia de uso (lo más usado arriba).; Controles adecuados: toggle para on/off, radio para opciones mutuamente excluyentes, dropdown para muchas opciones.",
+   "when_to_apply": "Preferencias de usuario, cuenta, workspace/organización, notificaciones…; Cualquier control que el usuario cambia de forma infrecuente.; Cuando se necesita un lugar predecible y centralizado para “ajustes”.",
+   "how_to_apply": [
+    "Agrupar por categoría lógica (Cuenta, Notificaciones, Privacidad, Facturación, Avanzado…).",
+    "Priorizar por frecuencia de uso (lo más usado arriba).",
+    "Controles adecuados: toggle para on/off, radio para opciones mutuamente excluyentes, dropdown para muchas opciones.",
+    "Cambios inmediatos cuando sea seguro; guardado explícito para acciones de alto impacto.",
+    "Defaults inteligentes y seguros."
+   ],
+   "common_violation": "Acciones frecuentes o contextuales (deben vivir cerca de la función que afectan). / Configuración que el sistema puede detectar automáticamente (idioma del dispositivo, dark mode del OS…",
+   "application_example": "Ejemplos: iOS Settings y Android Settings guidelines.; Windows App settings guidelines.; SaaS típicos (Notion, Slack, Stripe, Linear): sidebar de settings con secciones claras.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Configuración?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Acciones frecuentes o contextuales (deben vivir cerca de la función que afectan).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-settings"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Configuración»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: agrupar por categoría lógica (Cuenta, Notificaciones, Privacidad, Facturación, Avanzado…).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-single-page-vs-multi-page-decision",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Una página o varias: cuándo elegir cada estructura",
+    "en": "Single Page Vs Multi Page Decision"
+   },
+   "summary": "Un mensaje y una acción → single page. Varios públicos, catálogos o contenido que crecerá → multi page. Híbrido: página larga con anclas más páginas internas para lo profundo.",
+   "explanation": "La fuente (un blog de herramienta de prototipado) cita que single page convierte «más de 37,5 %» sin fuente verificable; no la incluyo como dato. Queda en red-flags. navigation, information architecture classification, ab and multivariate testing",
+   "when_to_apply": "Al diseñar o revisar: una página o varias: cuándo elegir cada estructura",
+   "how_to_apply": [
+    "A favor: recorrido lineal y narrativo, limpio, cómodo en móvil, bueno para un solo objetivo (landing, portafolio, evento).",
+    "En contra: SEO débil (una URL, pocas keywords), no escala con mucho contenido, carga inicial pesada, analítica y enlaces profundos más difíciles."
+   ],
+   "common_violation": "Se omite esta práctica: a favor: recorrido lineal y narrativo, limpio, cómodo en móvil, bueno para un solo objetivo (landing, portafolio…",
+   "application_example": "En tu pantalla, verifica: a favor: recorrido lineal y narrativo, limpio, cómodo en móvil, bueno para un solo objetivo (landing, portafolio, evento).",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Una página o varias: cuándo elegir cada estructura?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: a favor: recorrido lineal y narrativo, limpio, cómodo en móvil, bueno para un solo…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-single-page-vs-multi-page-decision"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Una página o varias: cuándo elegir cada estructura»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: a favor: recorrido lineal y narrativo, limpio, cómodo en móvil, bueno para un solo objetivo (landing…",
+   "related": [
+    "pa-navigation"
+   ],
+   "tags": [
+    "spa",
+    "multi-page",
+    "navigation",
+    "seo",
+    "architecture"
+   ],
+   "source": {
+    "author": "Justinmind, single vs multi-page. Síntesis propia en voz del estudio a partir de artículo(s) de la carpeta",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-specific-button-and-popup-copy",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Texto específico en botones y pop-ups",
+    "en": "Specific Button And Popup Copy"
+   },
+   "summary": "Sostiene que el diseñador no necesita dominar copywriting de venta y puede recomendar contratar a alguien, pero sí debe escribir bien el microcopy.",
+   "explanation": "button types cta primary secondary tertiary, error messages Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles: Learn to create beautiful and usable interfaces from scratch (eBook autoeditado, sin año en el archivo), con capítulo. Libro orientado a UI visual para principiantes",
+   "when_to_apply": "Al diseñar o revisar: texto específico en botones y pop-ups",
+   "how_to_apply": [
+    "El texto del botón dice exactamente qué ocurrirá, sin excederse en descripción.",
+    "Evitar dobles negaciones en diálogos: «¿Cancelar suscripción?» con botones «Cancelar / Sí» confunde.",
+    "Con espacio, nombrar el objeto afectado (el nombre del archivo a borrar) para dar certeza.",
+    "Lenguaje simple; en errores, sugerir cómo resolver.",
+    "Contracciones y tono cercano cuando el producto lo permite; en contextos formales, no."
+   ],
+   "common_violation": "Se omite esta práctica: el texto del botón dice exactamente qué ocurrirá, sin excederse en descripción.",
+   "application_example": "En tu pantalla, verifica: el texto del botón dice exactamente qué ocurrirá, sin excederse en descripción.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Texto específico en botones y pop-ups?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: el texto del botón dice exactamente qué ocurrirá, sin excederse en descripción.». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-specific-button-and-popup-copy"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Texto específico en botones y pop-ups»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: el texto del botón dice exactamente qué ocurrirá, sin excederse en descripción.",
+   "related": [
+    "pa-button-types-cta-primary-secondary-tertiary",
+    "pa-error-messages"
+   ],
+   "tags": [
+    "microcopy",
+    "buttons",
+    "dialogs",
+    "plain-language",
+    "lorem-ipsum"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-tables",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Tablas de datos",
+    "en": "Tables (Data Tables)"
+   },
+   "summary": "Los usuarios necesitan comparar, ordenar, filtrar y actuar sobre conjuntos de datos estructurados.",
+   "explanation": "Header sticky siempre.; Alineación: texto a la izquierda, números a la derecha, iconos centrados.; Contraste claro en headers (peso y color).",
+   "when_to_apply": "Cuando se necesita comparar registros a través de atributos compartidos.; Listas densas de datos tabulares (pedidos, usuarios, transacciones, inventario).; Cuando la densidad de información es prioritaria sobre la presentación visual.; Interfaces de administración, CRMs, dashboards analíticos y herramientas…",
+   "how_to_apply": [
+    "Header sticky siempre.",
+    "Alineación: texto a la izquierda, números a la derecha, iconos centrados.",
+    "Contraste claro en headers (peso y color).",
+    "Líneas horizontales o zebra striping para legibilidad.",
+    "Ordenamiento visible (flechas de dirección clara)."
+   ],
+   "common_violation": "Cuando el contenido es principalmente visual o narrativo (mejor cards o listas). / Conjuntos muy pequeños donde una lista simple es suficiente.",
+   "application_example": "Ejemplos: Material Design Data Tables y Carbon Design System.; Stripe, Linear y herramientas admin: tablas densas con bulk actions y sticky headers.; shadcn/ui + TanStack Table: patrones modernos de sorting, filtering y column visibility.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Tablas de datos?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Cuando el contenido es principalmente visual o narrativo (mejor cards o listas).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-tables"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Tablas de datos»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: header sticky siempre.",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-text-field-design-and-form-conversion",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Campos de texto y conversión de formularios",
+    "en": "Text Field Design And Form Conversion"
+   },
+   "summary": "Que la persona lo termine. Se mide con la tasa de conversión (enviados ÷ iniciados; ej. 1000 inician y 100 envían = 10 %). Formularios largos se abandonan.",
+   "explanation": "forms, input tolerance and defaults, button types cta primary secondary tertiary Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles: Learn to create beautiful and usable interfaces from scratch (eBook autoeditado, sin año en el archivo), con capítulo.",
+   "when_to_apply": "Al diseñar o revisar: campos de texto y conversión de formularios",
+   "how_to_apply": [
+    "Mantener la etiqueta aunque haya placeholder: el placeholder desaparece al escribir y se olvida lo que se pedía. Opción habitual",
+    "Un campo no debe parecer «elegante»: si se sobrestiliza (fondo blanco con sombra) se confunde con botón o tarjeta; usar borde claro.",
+    "Estilos visuales intercambiables; lo importante es la consistencia.",
+    "Ancho acorde al dato (fecha de caducidad, código postal).",
+    "Iconos dentro del campo si son comprensibles."
+   ],
+   "common_violation": "Se omite esta práctica: mantener la etiqueta aunque haya placeholder: el placeholder desaparece al escribir y se olvida lo que se pedía.",
+   "application_example": "En tu pantalla, verifica: mantener la etiqueta aunque haya placeholder: el placeholder desaparece al escribir y se olvida lo que se pedía. Opción habitual",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Campos de texto y conversión de formularios?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: mantener la etiqueta aunque haya placeholder». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-text-field-design-and-form-conversion"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Campos de texto y conversión de formularios»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mantener la etiqueta aunque haya placeholder: el placeholder desaparece al escribir y se olvida lo que se…",
+   "related": [
+    "pa-forms",
+    "pa-input-tolerance-and-defaults",
+    "pa-button-types-cta-primary-secondary-tertiary"
+   ],
+   "tags": [
+    "forms",
+    "text-field",
+    "labels",
+    "conversion-rate"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Michael Filipiuk, UI Design Principles",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-ui-microcopy-rules",
+   "confidence": "media",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Reglas de microcopy en la UI (visión de UI designer)",
+    "en": "Microcopy en la UI"
+   },
+   "summary": "Un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala comunicación puede matar un producto con UI perfecta».",
+   "explanation": "Un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala comunicación puede matar un producto con UI perfecta».",
+   "when_to_apply": "Al diseñar o revisar: reglas de microcopy en la ui (visión de ui designer)",
+   "how_to_apply": [
+    "Un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala comunicación puede matar un producto con UI…"
+   ],
+   "common_violation": "Se omite esta práctica: un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala comunicación puede…",
+   "application_example": "En tu pantalla, verifica: un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala comunicación puede matar un…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Reglas de microcopy en la UI (visión de UI designer)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento…». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-ui-microcopy-rules"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Reglas de microcopy en la UI (visión de UI designer)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: un diseñador UI no tiene que ser copywriter, pero hay mucho microcopy sin tratamiento y «una mala…",
+   "related": [
+    "pa-error-messages",
+    "pa-confirmation-messages"
+   ],
+   "tags": [
+    "microcopy",
+    "labels",
+    "dark-patterns"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Malewicz & Malewicz, Designing User Interfaces (HYPE4, 1.ª ed.…",
+    "year": 2020,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "pa-wizard",
+   "confidence": "sin_dato",
+   "family": "patrones-ui",
+   "type": "pattern",
+   "name": {
+    "es": "Wizard: asistente paso a paso",
+    "en": "Wizard (Multi-step / Stepper)"
+   },
+   "summary": "Tareas complejas o con muchos campos abruman al usuario si se presentan de una sola vez. Un wizard divide el proceso en pasos manejables, reduce la carga cognitiva y guía al usuario hacia…",
+   "explanation": "Indicador de progreso claro (paso actual / total o barra).; Validación por paso antes de avanzar.; Permitir volver atrás sin perder datos.",
+   "when_to_apply": "Procesos largos o complejos con un orden lógico claro (onboarding…; Usuarios no expertos que necesitan guía.; Flujos donde los pasos posteriores dependen de respuestas anteriores…; Cuando se quiere maximizar la tasa de finalización de un proceso crítico.",
+   "how_to_apply": [
+    "Indicador de progreso claro (paso actual / total o barra).",
+    "Validación por paso antes de avanzar.",
+    "Permitir volver atrás sin perder datos.",
+    "Preservar el estado entre pasos.",
+    "Labels de pasos cortos y orientados a la tarea."
+   ],
+   "common_violation": "Tareas cortas o frecuentes para usuarios expertos (reduce el control y resulta patronizing). / Cuando el usuario necesita ver o editar todo el contexto a la vez.",
+   "application_example": "Ejemplos: Microsoft Windows wizards guidelines.; PatternFly, Clarity y Carbon: componentes Wizard / Multi-step workflow.; Onboarding de SaaS (Notion, Slack, etc.) y checkouts multi-step.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Wizard: asistente paso a paso?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Tareas cortas o frecuentes para usuarios expertos (reduce el control y resulta patronizing).». ¿Qué patrón se está incumpliendo?",
+     "a": "pa-wizard"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Wizard: asistente paso a paso»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: indicador de progreso claro (paso actual / total o barra).",
+   "related": [],
+   "tags": [
+    "patrones"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  }
+ ]
+}

@@ -1,7 +1,33 @@
 {
-  "version": "V01",
+  "version": "V03",
   "files": [
-    { "file": "heuristics-nielsen.json", "code": "N" },
-    { "file": "laws-ux.json", "code": "L" }
+    {
+      "file": "heuristics-nielsen.json",
+      "code": "N"
+    },
+    {
+      "file": "laws-ux.json",
+      "code": "L"
+    },
+    {
+      "file": "principios-ui.json",
+      "code": "P"
+    },
+    {
+      "file": "patrones-ui.json",
+      "code": "T"
+    },
+    {
+      "file": "componentes-ui.json",
+      "code": "C"
+    },
+    {
+      "file": "accesibilidad.json",
+      "code": "A"
+    },
+    {
+      "file": "ia-ux.json",
+      "code": "I"
+    }
   ]
 }

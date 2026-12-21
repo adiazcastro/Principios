@@ -1,0 +1,1387 @@
+{
+ "schema_version": 1,
+ "family": "ia-ux",
+ "title": {
+  "es": "Interfaces para IA, agentes y chatbots",
+  "en": "AI, Agent and Chatbot Interfaces"
+ },
+ "cards": [
+  {
+   "id": "ia-agent-autonomy-modes",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Modos de autonomía de un agente: Suggest / Confirm / Execute",
+    "en": "Agent Autonomy Modes"
+   },
+   "summary": "Patrón de agentes que convierte la autonomía en una política visible y elegible, en lugar de un piloto automático escondido (AI UX Playground). Son tres modos en un solo control.",
+   "explanation": "Etiquetas en lenguaje simple que correspondan al comportamiento real, con una frase debajo que diga qué hará el modo.; Plan antes de cualquier efecto: pasos, herramientas y destinos, para ver el alcance del daño posible.; Aprobar y omitir son acciones de primer nivel; el paso preparado se puede inspeccionar hasta que se decide.",
+   "when_to_apply": "Agentes de código y automatización de flujos, donde una ejecución puede…; Sesiones que mezclan trabajo local reversible con acciones externas…; Productos que necesitan un lenguaje común sobre cuánto puede actuar solo el…",
+   "how_to_apply": [
+    "Etiquetas en lenguaje simple que correspondan al comportamiento real, con una frase debajo que diga qué hará el modo.",
+    "Plan antes de cualquier efecto: pasos, herramientas y destinos, para ver el alcance del daño posible.",
+    "Aprobar y omitir son acciones de primer nivel; el paso preparado se puede inspeccionar hasta que se decide.",
+    "Progreso durante la ejecución (\"2 de 3 pasos\").",
+    "Default más seguro que el máximo: Confirm para personas nuevas y para acciones irreversibles."
+   ],
+   "common_violation": "Se omite esta práctica: etiquetas en lenguaje simple que correspondan al comportamiento real, con una frase debajo que diga qué hará el modo.",
+   "application_example": "En tu pantalla, verifica: etiquetas en lenguaje simple que correspondan al comportamiento real, con una frase debajo que diga qué hará el modo.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Modos de autonomía de un agente: Suggest / Confirm / Execute?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: etiquetas en lenguaje simple que correspondan al comportamiento real, con una frase…». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-agent-autonomy-modes"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Modos de autonomía de un agente: Suggest / Confirm / Execute»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Se ve en qué modo está el agente y qué hará?",
+   "related": [],
+   "tags": [
+    "agents",
+    "autonomy",
+    "human-in-the-loop",
+    "permissions",
+    "plan"
+   ],
+   "source": {
+    "author": "— patrón \"Suggest / Confirm / Execute\" y catálogo de la categoría Agents y Commerce (AI UX Playground, 2026).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-agent-behaviors",
+   "confidence": "sin_dato",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Comportamientos de un agente",
+    "en": "Agent Behaviors"
+   },
+   "summary": "Observe user input, system state, and connected data sources to build context. Do not act before the relevant context is available.",
+   "explanation": "Recommend the next best action, option, or path when the user needs guidance. Keep recommendations actionable and specific. Generate drafts, summaries, plans, and other new artifacts when the user needs creation support. Mark the output as a draft unless it is verified.",
+   "when_to_apply": "Al diseñar o revisar: comportamientos de un agente",
+   "how_to_apply": [
+    "Observe user input, system state, and connected data sources to build context. Do not act before the relevant context is available."
+   ],
+   "common_violation": "Se omite esta práctica: observe user input, system state, and connected data sources to build context.",
+   "application_example": "En tu pantalla, verifica: observe user input, system state, and connected data sources to build context.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Comportamientos de un agente?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: observe user input, system state, and connected data sources to build context.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-agent-behaviors"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Comportamientos de un agente»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: observe user input, system state, and connected data sources to build context.",
+   "related": [
+    "ia-nng-ai-agents-research",
+    "ia-microsoft-hax-guidelines",
+    "ia-agent-autonomy-modes"
+   ],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "Amershi et al. (2019), Guidelines for Human-AI Interaction, CHI 2019 → microsoft hax guidelines - Microsoft…",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-ai-chat-layout-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Layouts de chat con IA: cinco patrones y cuándo usar cada uno",
+    "en": "Layouts de chat con IA"
+   },
+   "summary": "Antes de diseñar mensajes y composer hay que decidir dónde vive la IA en la pantalla. Walia (2026) propone cinco layouts.",
+   "explanation": "Ejemplos que cita la fuente: Perplexity y Claude Artifacts (workbench), el panel lateral de Canva (embedded) y Joule de SAP (floating, acoplable como panel).",
+   "when_to_apply": "Al diseñar o revisar: layouts de chat con ia: cinco patrones y cuándo usar cada uno",
+   "how_to_apply": [
+    "¿La salida es un entregable que se va a refinar? → Chat + workbench.",
+    "¿La tarea ya tiene una pantalla y la IA solo ayuda? → Embedded (inline o panel).",
+    "¿La persona salta entre herramientas y necesita el mismo contexto? → Floating, o mejor, una IA que aparece donde ocurre el trabajo (SUWWH).",
+    "¿La IA trabaja minutos u horas sola? → Full-screen o vista de agente con plan, estados y controles de autonomía (agent autonomy modes).",
+    "¿Respuestas cortas y exploratorias? → Classic chat."
+   ],
+   "common_violation": "Se omite esta práctica: ¿La salida es un entregable que se va a refinar? → Chat + workbench.",
+   "application_example": "En tu pantalla, verifica: ¿La salida es un entregable que se va a refinar? → Chat + workbench.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Layouts de chat con IA: cinco patrones y cuándo usar cada uno?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: ¿La salida es un entregable que se va a refinar? → Chat + workbench.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-ai-chat-layout-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Layouts de chat con IA: cinco patrones y cuándo usar cada uno»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿El layout corresponde al tipo de salida (respuesta corta frente a entregable)?",
+   "related": [],
+   "tags": [
+    "layout",
+    "chat-ui",
+    "artifacts",
+    "embedded-ai",
+    "agents"
+   ],
+   "source": {
+    "author": "— Anastasia Walia, \"AI Chat Layout Patterns: When to Use Them (Real Examples)\", Medium, 2026-01-19.",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-ai-feature-eight-states",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Los 8 estados que toda función de IA necesita",
+    "en": "Ai Feature Eight States"
+   },
+   "summary": "Lista de verificación para diseñar y auditar chats y agentes: cada función de IA debe resolver estos ocho estados antes de lanzarse (AI UX Playground, 2026).",
+   "explanation": "Ejemplos que cita la fuente: Perplexity colapsa los pasos en \"Completed 2 steps\"; Cursor restaura checkpoints sin perder la conversación; Intercom Fin traspasa la conversación completa al agente humano; Claude dice cuándo se reinicia la sesión al llegar al límite.",
+   "when_to_apply": "Al diseñar o revisar: los 8 estados que toda función de ia necesita",
+   "how_to_apply": [
+    "Pensando: una línea de estado explícita para que no se interprete como fallo.",
+    "Error: mover el foco al mensaje inline para lectores de pantalla.",
+    "Rechazo: conservar el input y sugerir alternativas.",
+    "Límite de contexto: avisar cuando se descartan mensajes viejos."
+   ],
+   "common_violation": "Se omite esta práctica: pensando: una línea de estado explícita para que no se interprete como fallo.",
+   "application_example": "En tu pantalla, verifica: pensando: una línea de estado explícita para que no se interprete como fallo.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Los 8 estados que toda función de IA necesita?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: pensando: una línea de estado explícita para que no se interprete como fallo.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-ai-feature-eight-states"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Los 8 estados que toda función de IA necesita»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: pensando: una línea de estado explícita para que no se interprete como fallo.",
+   "related": [
+    "pa-chat-ui-affordances-feedback-navigation",
+    "ia-humorphism-proactive-patterns",
+    "ia-humorphism-empowering-patterns"
+   ],
+   "tags": [
+    "states",
+    "empty-state",
+    "loading",
+    "error-handling",
+    "refusal"
+   ],
+   "source": {
+    "author": "— \"The Eight States Every AI Feature Needs Before Launch\", AI UX Playground (actualizada 2026-10-02).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-ai-review",
+   "confidence": "sin_dato",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Revisión de UX de IA",
+    "en": "AI UX Review"
+   },
+   "summary": "Review the current design as an AI UX expert.",
+   "explanation": "Is the autonomy level appropriate?",
+   "when_to_apply": "Al diseñar o revisar: revisión de ux de ia",
+   "how_to_apply": [
+    "knowledge/03-heuristics",
+    "knowledge/04-design-principles",
+    "knowledge/05-design-patterns",
+    "knowledge/06-accessibility",
+    "knowledge/07-ui-components"
+   ],
+   "common_violation": "Se omite esta práctica: knowledge/03-heuristics",
+   "application_example": "En tu pantalla, verifica: knowledge/03-heuristics",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Revisión de UX de IA?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: knowledge/03-heuristics». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-ai-review"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Revisión de UX de IA»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: knowledge/03-heuristics",
+   "related": [],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "Base Design Studio (sin fuente citada)",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-aiprinciples",
+   "confidence": "sin_dato",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Principios de IA",
+    "en": "AI Principles"
+   },
+   "summary": "Keep human oversight available for decisions that are sensitive, high-impact, or irreversible. Do not automate escalation paths away from the user.",
+   "explanation": "Reveal only the information needed for the current step, then expand on demand. Do not front-load long explanations or internal detail. Communicate uncertainty explicitly when the system cannot verify an answer. Do not present probabilistic output as fact.",
+   "when_to_apply": "Al diseñar o revisar: principios de ia",
+   "how_to_apply": [
+    "Human in the loop: G17",
+    "Progressive disclosure: G4",
+    "Confidence over certainty: G2",
+    "Explain before acting: G16",
+    "Confirm destructive actions: G16"
+   ],
+   "common_violation": "Se omite esta práctica: human in the loop: G17",
+   "application_example": "En tu pantalla, verifica: human in the loop: G17",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Principios de IA?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: human in the loop: G17». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-aiprinciples"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Principios de IA»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: human in the loop: G17",
+   "related": [
+    "ia-microsoft-hax-guidelines",
+    "ia-pair-mental-models-and-trust",
+    "ia-pair-feedback-control-errors",
+    "ia-humorphism-ai-teammate"
+   ],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "Amershi et al. (2019), Guidelines for Human-AI Interaction, CHI 2019 → microsoft hax guidelines - web.dev…",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-cognitive-biases-in-ai-assistant-use",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Sesgos cognitivos al usar asistentes de IA",
+    "en": "Sesgos cognitivos al usar asistentes de IA"
+   },
+   "summary": "La sección de IA (chatbots, copilots, IA generativa) enumera doce: automation bias, authority bias, anthropomorphism, confirmation bias, anchoring, illusion of explanatory depth…",
+   "explanation": "Una respuesta fluida y bien estructurada activa autoridad y verdad ilusoria; el usuario no verifica (omisión), se siente más capaz (exceso de confianza) y la primera respuesta ancla el resto de la conversación. Es una cadena, no sesgos aislados.",
+   "when_to_apply": "Al diseñar o revisar: sesgos cognitivos al usar asistentes de ia",
+   "how_to_apply": [
+    "Mostrar el origen: citas, fuentes y qué parte es inferencia, para que la verificación cueste un clic.",
+    "Comunicar incertidumbre de forma calibrada, sin exagerar con avisos genéricos que se ignoran.",
+    "Fricción proporcional al riesgo: revisión explícita antes de ejecutar acciones críticas.",
+    "Facilitar alternativas: pedir otra versión, comparar, regenerar, para romper el anclaje a la primera respuesta.",
+    "Cuidar el lenguaje antropomórfico: una persona virtual sube la confianza más allá de la capacidad."
+   ],
+   "common_violation": "Se omite esta práctica: mostrar el origen: citas, fuentes y qué parte es inferencia, para que la verificación cueste un clic.",
+   "application_example": "En tu pantalla, verifica: mostrar el origen: citas, fuentes y qué parte es inferencia, para que la verificación cueste un clic.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Sesgos cognitivos al usar asistentes de IA?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: mostrar el origen: citas, fuentes y qué parte es inferencia, para que la verificación…». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-cognitive-biases-in-ai-assistant-use"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Sesgos cognitivos al usar asistentes de IA»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: mostrar el origen: citas, fuentes y qué parte es inferencia, para que la verificación cueste un clic.",
+   "related": [],
+   "tags": [
+    "ai-ux",
+    "cognitive-bias",
+    "trust",
+    "automation-bias",
+    "calibration"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Sesgos Cognitivos por Sector (documento de resumen generado para…",
+    "year": "",
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-conversational-interface-limits",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Límites de las interfaces conversacionales (chat y voz)",
+    "en": "Conversational Interface Limits"
+   },
+   "summary": "interaction patterns, agent behaviors, aiprinciples",
+   "explanation": "Síntesis propia en voz del estudio. Fuente: Erika Hall, Conversational Design (A Book Apart, 2018), con capítulo y página. Ejemplos de productos 2015–2017 descartados o reducidos a la idea.",
+   "when_to_apply": "Al diseñar o revisar: límites de las interfaces conversacionales (chat y voz)",
+   "how_to_apply": [
+    "Combinar modos: ofrecer opciones (menús, chips) donde aceleran; guardar el campo abierto para cuando el sistema cubra un conjunto amplio de…",
+    "Dar pistas de lo que se puede hacer (orientación) y de qué está «pensando» el sistema (turnos).",
+    "Voces demasiado humanas elevan expectativas; mantener el rol claro (interface personality and values).",
+    "Aplicar los principios de conversational design principles y la tolerancia al error de error tolerance and poka yoke."
+   ],
+   "common_violation": "Se omite esta práctica: combinar modos: ofrecer opciones (menús, chips) donde aceleran",
+   "application_example": "En tu pantalla, verifica: combinar modos: ofrecer opciones (menús, chips) donde aceleran; guardar el campo abierto para cuando el sistema cubra un conjunto…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Límites de las interfaces conversacionales (chat y voz)?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: combinar modos: ofrecer opciones (menús, chips) donde aceleran». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-conversational-interface-limits"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Límites de las interfaces conversacionales (chat y voz)»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: combinar modos: ofrecer opciones (menús, chips) donde aceleran",
+   "related": [
+    "ia-interaction-patterns",
+    "ia-agent-behaviors",
+    "ia-aiprinciples"
+   ],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "Síntesis propia en voz del estudio. Fuente: Erika Hall, Conversational Design (A Book Apart, 2018), con…",
+    "year": 2018,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-adaptive-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Adaptive",
+    "en": "Humorphism Adaptive Patterns"
+   },
+   "summary": "Rasgo de humorphism ai teammate. Toda adaptación es visible y corregible: lo que la IA recuerda o aprende se puede ver, editar y borrar.",
+   "explanation": "Una sesión que retoma abre en el ítem pendiente y su siguiente paso, sin setup.; Lo recordado se muestra como entradas cortas y legibles, que la persona puede editar o borrar con efecto inmediato.; Aplicar preferencias recordadas sin que lo pidan; cuando la memoria influye, decir en una línea qué preferencia y de dónde viene.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — adaptive",
+   "how_to_apply": [
+    "Una sesión que retoma abre en el ítem pendiente y su siguiente paso, sin setup.",
+    "Lo recordado se muestra como entradas cortas y legibles, que la persona puede editar o borrar con efecto inmediato.",
+    "Aplicar preferencias recordadas sin que lo pidan; cuando la memoria influye, decir en una línea qué preferencia y de dónde viene.",
+    "Opción \"solo esta vez\", que no cambia la memoria.",
+    "No volver a preguntar lo que ya se sabe; reconfirmar solo lo que pudo haber cambiado."
+   ],
+   "common_violation": "Se omite esta práctica: una sesión que retoma abre en el ítem pendiente y su siguiente paso, sin setup.",
+   "application_example": "En tu pantalla, verifica: una sesión que retoma abre en el ítem pendiente y su siguiente paso, sin setup.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Adaptive?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: una sesión que retoma abre en el ítem pendiente y su siguiente paso, sin setup.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-adaptive-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Adaptive»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Hay un lugar tipo \"Lo que recuerdo\" editable?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "memory",
+    "personalization",
+    "feedback",
+    "progressive-profiling"
+   ],
+   "source": {
+    "author": "— briefs RS, FPP, CP, LF; recetas Onboarding, Deep dive y Quick question (humorphism.com/llms-full.txt).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-ai-teammate",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism: diseñar la IA como compañero de equipo",
+    "en": "Humorphism Ai Teammate"
+   },
+   "summary": "Humorphism es una filosofía de diseño para productos con IA. Propone cambiar la user interface (pensada para operar herramientas) por una human interface (pensada para colaborar con…",
+   "explanation": "El marco describe a ese compañero con 7 rasgos, 21 patrones y 66 ejemplos. Cada patrón tiene un ID (por ejemplo SYW, de Show your work) y reglas normativas numeradas (SYW-R1…R9). Solo las reglas son vinculantes; el resto del material las ilustra. Cada patrón se explica con un contraste Tool version → AI teammate version",
+   "when_to_apply": "Al diseñar o revisar: humorphism: diseñar la ia como compañero de equipo",
+   "how_to_apply": [
+    "No aplicar todos los patrones a la vez. Se dosifican según la madurez de la relación.",
+    "Primeras sesiones: apoyarse en Ask before acting, Show your work y Preview the impact.",
+    "Iniciativa y pushback crecen con la confianza (ver Earn autonomy).",
+    "Una pantalla, un trabajo. Cada flujo avanza pantalla por pantalla.",
+    "\"Keep the behavior, change the expression\": el comportamiento se construye con el design system y la voz del propio producto."
+   ],
+   "common_violation": "Se omite esta práctica: no aplicar todos los patrones a la vez. Se dosifican según la madurez de la relación.",
+   "application_example": "En tu pantalla, verifica: no aplicar todos los patrones a la vez. Se dosifican según la madurez de la relación.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism: diseñar la IA como compañero de equipo?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: no aplicar todos los patrones a la vez. Se dosifican según la madurez de la relación.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-ai-teammate"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism: diseñar la IA como compañero de equipo»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: no aplicar todos los patrones a la vez. Se dosifican según la madurez de la relación.",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "ai-teammate",
+    "human-interface",
+    "agents",
+    "autonomy"
+   ],
+   "source": {
+    "author": "— humorphism.com: portada, llms.txt (estructura de rasgos, patrones y recetas",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-attentive-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Attentive",
+    "en": "Humorphism Attentive Patterns"
+   },
+   "summary": "Rasgo de humorphism ai teammate. Cada patrón de este rasgo trae una versión sin capacidad: si el producto no tiene la tecnología, no debe aparentar que la tiene.",
+   "explanation": "Clasificar cada mensaje como pista, petición, interrupción o urgente, y entregarlo distinto según su peso.; Esperar una pausa natural para peticiones e interrupciones no urgentes.; Las pistas van junto al trabajo, sin oscurecerlo ni bloquearlo.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — attentive",
+   "how_to_apply": [
+    "Clasificar cada mensaje como pista, petición, interrupción o urgente, y entregarlo distinto según su peso.",
+    "Esperar una pausa natural para peticiones e interrupciones no urgentes.",
+    "Las pistas van junto al trabajo, sin oscurecerlo ni bloquearlo.",
+    "Al pedir atención, decir de qué se trata y cuánto toma; interrumpir con una sola pregunta o acción de un paso.",
+    "La respuesta cambia el trabajo y se dice qué cambió en una línea."
+   ],
+   "common_violation": "Se omite esta práctica: clasificar cada mensaje como pista, petición, interrupción o urgente, y entregarlo distinto según su peso.",
+   "application_example": "En tu pantalla, verifica: clasificar cada mensaje como pista, petición, interrupción o urgente, y entregarlo distinto según su peso.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Attentive?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: clasificar cada mensaje como pista, petición, interrupción o urgente, y entregarlo…». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-attentive-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Attentive»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Las notificaciones tienen pesos distintos o todo es un modal/toast igual?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "interruptions",
+    "notifications",
+    "inline-ai",
+    "multimodal"
+   ],
+   "source": {
+    "author": "— briefs KWS, ARI, SWC, MT y sus tablas de capacidades; recetas Deep dive, Interruption y Quick question…",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-empowering-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Empowering",
+    "en": "Empowering: preservar el juicio humano significativo"
+   },
+   "summary": "Rasgo de humorphism ai teammate. Concreta el principio human in the loop de aiprinciples: la persona no aprueba todo, aprueba lo que requiere su criterio.",
+   "explanation": "La IA hace el trabajo rutinario y trae a la persona solo las decisiones que requieren su criterio (estrategia, temas personales, ética).; Explicar por qué esa decisión le corresponde a la persona.; Ofrecer dos o más opciones distintas, cada una con su costo, en lugar de aprobar o rechazar.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — empowering",
+   "how_to_apply": [
+    "La IA hace el trabajo rutinario y trae a la persona solo las decisiones que requieren su criterio (estrategia, temas personales, ética).",
+    "Explicar por qué esa decisión le corresponde a la persona.",
+    "Ofrecer dos o más opciones distintas, cada una con su costo, en lugar de aprobar o rechazar.",
+    "No preseleccionar ninguna opción ni dejarla por defecto.",
+    "Si la decisión está fuera del juicio de la IA, decirlo y ofrecer enviarla a una persona responsable con nombre."
+   ],
+   "common_violation": "Se omite esta práctica: la IA hace el trabajo rutinario y trae a la persona solo las decisiones que requieren su criterio (estrategia, temas…",
+   "application_example": "En tu pantalla, verifica: la IA hace el trabajo rutinario y trae a la persona solo las decisiones que requieren su criterio (estrategia, temas personales…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Empowering?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: la IA hace el trabajo rutinario y trae a la persona solo las decisiones que requieren…». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-empowering-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Empowering»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Las aprobaciones son de \"aprobar/rechazar\" o de opciones con costos?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "human-in-the-loop",
+    "autonomy",
+    "approvals"
+   ],
+   "source": {
+    "author": "— briefs HOJC y EA; recetas Delegation e Interruption (humorphism.com/llms-full.txt). Consultado 2026-12-10.",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-invested-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Invested",
+    "en": "Invested: alinearse con la meta de la persona"
+   },
+   "summary": "Rasgo de humorphism ai teammate. Un compañero \"invertido\" mide su trabajo por el éxito de la persona, no por su actividad.",
+   "explanation": "Preguntar por el resultado buscado, no por el perfil de la persona. Mejor si se plantea como un trade-off que la persona sienta.; Nunca pedir datos que el producto ya tiene. Partir de lo que ya se sabe.; Mostrar lo encontrado antes de pedir lo que falta (\"confirmo lo que encontré…\").",
+   "when_to_apply": "Al diseñar o revisar: humorphism — invested",
+   "how_to_apply": [
+    "Preguntar por el resultado buscado, no por el perfil de la persona. Mejor si se plantea como un trade-off que la persona sienta.",
+    "Nunca pedir datos que el producto ya tiene. Partir de lo que ya se sabe.",
+    "Mostrar lo encontrado antes de pedir lo que falta (\"confirmo lo que encontré…\").",
+    "Antes de pedir acceso, decir qué se va a leer. Pedir acceso acotado y solo cuando haga falta.",
+    "Sugerir una opción sin preseleccionarla y ofrecer siempre una salida."
+   ],
+   "common_violation": "Se omite esta práctica: preguntar por el resultado buscado, no por el perfil de la persona.",
+   "application_example": "En tu pantalla, verifica: preguntar por el resultado buscado, no por el perfil de la persona. Mejor si se plantea como un trade-off que la persona sienta.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Invested?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: preguntar por el resultado buscado, no por el perfil de la persona.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-invested-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Invested»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿El producto pregunta datos que ya tiene?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "goals",
+    "clarifying-questions",
+    "outcomes"
+   ],
+   "source": {
+    "author": "— briefs UPG, AA, CIO y receta Onboarding (humorphism.com/llms-full.txt). Consultado 2026-12-10. Confianza",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-opinionated-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Opinionated",
+    "en": "Humorphism Opinionated Patterns"
+   },
+   "summary": "Rasgo de humorphism ai teammate. El compañero no presenta un menú neutral de opciones: recomienda, explica y acepta que lo contradigan.",
+   "explanation": "Abrir con una sola recomendación, en voz de la IA y sin rodeos.; Una razón que nombre la meta a la que sirve.; Nombrar la segunda mejor opción y lo que la elegida sacrifica o retrasa.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — opinionated",
+   "how_to_apply": [
+    "Abrir con una sola recomendación, en voz de la IA y sin rodeos.",
+    "Una razón que nombre la meta a la que sirve.",
+    "Nombrar la segunda mejor opción y lo que la elegida sacrifica o retrasa.",
+    "Las demás opciones a un paso, con su cantidad (\"ver 2 más\").",
+    "Solo el ítem elegido tiene peso visual; los demás se atenúan, sin eliminarlos."
+   ],
+   "common_violation": "Se omite esta práctica: abrir con una sola recomendación, en voz de la IA y sin rodeos.",
+   "application_example": "En tu pantalla, verifica: abrir con una sola recomendación, en voz de la IA y sin rodeos.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Opinionated?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: abrir con una sola recomendación, en voz de la IA y sin rodeos.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-opinionated-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Opinionated»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿La IA recomienda o solo lista? ¿Se explica la recomendación con la meta?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "recommendation",
+    "pushback",
+    "decision-support"
+   ],
+   "source": {
+    "author": "— briefs HPV y PBWIM; recetas Status update y Delegation (humorphism.com/llms-full.txt).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-presentation-rules",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism",
+    "en": "Humorphism Presentation Rules"
+   },
+   "summary": "Guía de humorphism ai teammate sobre cómo se ve el comportamiento del compañero en pantalla. No define estética",
+   "explanation": "Un foco por pantalla: un ítem sobre el cual actuar. Las alternativas van detrás de un control (\"Ver 2 opciones más\"), no como tarjetas hermanas.; El detalle se abre al lado del ítem (panel lateral), no debajo, para que ítem y botones sigan visibles.",
+   "when_to_apply": "Al diseñar o revisar: humorphism",
+   "how_to_apply": [
+    "Un foco por pantalla: un ítem sobre el cual actuar. Las alternativas van detrás de un control (\"Ver 2 opciones más\"), no como tarjetas hermanas.",
+    "El detalle se abre al lado del ítem (panel lateral), no debajo, para que ítem y botones sigan visibles.",
+    "El contenido colapsado queda a un clic y se puede consultar en sitio (\"¿Por qué?\" o un campo para preguntar).",
+    "La lista de otros ítems se pliega en un riel lateral mientras se trabaja uno, salvo que recorrer la lista sea la tarea.",
+    "Un solo criterio de agrupación por pantalla. Orden de lectura: qué es → qué sugiere la IA → qué hace la persona."
+   ],
+   "common_violation": "Se omite esta práctica: un foco por pantalla: un ítem sobre el cual actuar. Las alternativas van detrás de un control (\"Ver 2 opciones más\")…",
+   "application_example": "En tu pantalla, verifica: un foco por pantalla: un ítem sobre el cual actuar. Las alternativas van detrás de un control (\"Ver 2 opciones más\"), no como…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: un foco por pantalla: un ítem sobre el cual actuar.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-presentation-rules"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: un foco por pantalla: un ítem sobre el cual actuar. Las alternativas van detrás de un control (\"Ver 2…",
+   "related": [
+    "pr-visual-hierarchy-principle",
+    "pr-progressive-disclosure-principle"
+   ],
+   "tags": [
+    "humorphism",
+    "visual-hierarchy",
+    "focus",
+    "layout",
+    "ai-mark"
+   ],
+   "source": {
+    "author": "— humorphism.com/presentation.md. Consultado 2026-12-10. Confianza",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-proactive-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Proactive",
+    "en": "Proactive: aportar sin esperar una orden"
+   },
+   "summary": "Rasgo de humorphism ai teammate. La proactividad nunca incluye ejecutar acciones con consecuencias sin la persona: prepara, no dispara.",
+   "explanation": "Ayudar dentro de la herramienta que se está usando, junto al ítem en cuestión.; Un solo compañero, con un nombre y memoria compartida entre herramientas.; Llevar el hilo activo y el avance parcial a la siguiente herramienta, sin recapitular.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — proactive",
+   "how_to_apply": [
+    "Ayudar dentro de la herramienta que se está usando, junto al ítem en cuestión.",
+    "Un solo compañero, con un nombre y memoria compartida entre herramientas.",
+    "Llevar el hilo activo y el avance parcial a la siguiente herramienta, sin recapitular.",
+    "Contrastar el trabajo con material relacionado de otras herramientas conectadas, nombrando cada una; la persona ve y puede quitar esas conexiones.",
+    "Cada hallazgo con su fuente, abrible con una acción."
+   ],
+   "common_violation": "Se omite esta práctica: ayudar dentro de la herramienta que se está usando, junto al ítem en cuestión.",
+   "application_example": "En tu pantalla, verifica: ayudar dentro de la herramienta que se está usando, junto al ítem en cuestión.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Proactive?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: ayudar dentro de la herramienta que se está usando, junto al ítem en cuestión.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-proactive-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Proactive»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿La IA vive en un panel aparte o junto al trabajo?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "proactivity",
+    "inline-ai",
+    "background-tasks",
+    "error-recovery"
+   ],
+   "source": {
+    "author": "— briefs SUWWH, CBS, KWM; recetas Status update e Interruption (humorphism.com/llms-full.txt).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-humorphism-trustworthy-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Humorphism — Trustworthy",
+    "en": "Humorphism Trustworthy Patterns"
+   },
+   "summary": "Rasgo de humorphism ai teammate. Es el rasgo que más se apoya en las primeras sesiones, junto con Ask before acting.",
+   "explanation": "Un nombre, una marca visual y una voz (primera persona, mismo tono) en todas las superficies. Ninguna funcionalidad lanza un asistente con nombre propio.; El estatus de IA es visible sin hacer clic.; Nunca hacerse pasar por persona: ni nombre humano, ni cara, ni experiencias inventadas.",
+   "when_to_apply": "Al diseñar o revisar: humorphism — trustworthy",
+   "how_to_apply": [
+    "Un nombre, una marca visual y una voz (primera persona, mismo tono) en todas las superficies.",
+    "El estatus de IA es visible sin hacer clic.",
+    "Nunca hacerse pasar por persona: ni nombre humano, ni cara, ni experiencias inventadas.",
+    "Decir qué puede aprobar; para lo que excede su autoridad, ofrecer traer a una persona y seguir trabajando.",
+    "Llevar el contexto de una superficie a otra en vez de empezar de cero."
+   ],
+   "common_violation": "Se omite esta práctica: un nombre, una marca visual y una voz (primera persona, mismo tono) en todas las superficies.",
+   "application_example": "En tu pantalla, verifica: un nombre, una marca visual y una voz (primera persona, mismo tono) en todas las superficies.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Humorphism — Trustworthy?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: un nombre, una marca visual y una voz (primera persona, mismo tono) en todas las…». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-humorphism-trustworthy-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Humorphism — Trustworthy»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿Hay más de un nombre o avatar de IA en el producto? ¿Alguno parece humano?",
+   "related": [],
+   "tags": [
+    "humorphism",
+    "trust",
+    "transparency",
+    "sources",
+    "preview"
+   ],
+   "source": {
+    "author": "— briefs POCI, SYW, PI; recetas Onboarding, Delegation y Deep dive (humorphism.com/llms-full.txt).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-interaction-patterns",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Patrones de interacción con IA",
+    "en": "Interaction Patterns"
+   },
+   "summary": "Use chat for open-ended, multi-turn exploration. Do not rely on chat alone when the task already has a clear structure or fixed inputs.",
+   "explanation": "Use copilot patterns when AI should assist inside a primary workflow while the user keeps ownership of the task. Keep the assistant supportive, not dominant. Use inline AI for fast, contextual help inside the current surface. Keep the interaction lightweight and avoid forcing the user into a separate workflow.",
+   "when_to_apply": "Al diseñar o revisar: patrones de interacción con ia",
+   "how_to_apply": [
+    "Use chat for open-ended, multi-turn exploration. Do not rely on chat alone when the task already has a clear structure or fixed inputs."
+   ],
+   "common_violation": "Se omite esta práctica: use chat for open-ended, multi-turn exploration. Do not rely on chat alone when the task already has a clear structure…",
+   "application_example": "En tu pantalla, verifica: use chat for open-ended, multi-turn exploration. Do not rely on chat alone when the task already has a clear structure or fixed…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Patrones de interacción con IA?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: use chat for open-ended, multi-turn exploration.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-interaction-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Patrones de interacción con IA»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: use chat for open-ended, multi-turn exploration. Do not rely on chat alone when the task already has a clear…",
+   "related": [
+    "ia-conversational-interface-limits",
+    "ia-ai-chat-layout-patterns"
+   ],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "web.dev, Learn AI: Diseña experiencias del usuario basadas en IA (Google)…",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-microsoft-agent-design-guidelines",
+   "confidence": "media",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Microsoft",
+    "en": "Microsoft Agent Design Guidelines"
+   },
+   "summary": "Mucho de esto está atado al ecosistema Copilot y Fluent UI. Aquí se rescata lo transferible a cualquier producto.",
+   "explanation": "Canvas: La capa visible: chat, prompts y botones; Instrucciones: Reglas, metas y estilo definidos por quien crea el agente; LLM: Interpreta el prompt",
+   "when_to_apply": "Al diseñar o revisar: microsoft",
+   "how_to_apply": [
+    "Canvas: La capa visible: chat, prompts y botones",
+    "Instrucciones: Reglas, metas y estilo definidos por quien crea el agente",
+    "LLM: Interpreta el prompt",
+    "Orquestador: Elige qué conocimiento y qué skills usar",
+    "Conocimiento: Datos que fundamentan la respuesta (correos, documentos, APIs)"
+   ],
+   "common_violation": "Se omite esta práctica: canvas: La capa visible: chat, prompts y botones",
+   "application_example": "En tu pantalla, verifica: canvas: La capa visible: chat, prompts y botones",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Microsoft?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: canvas: La capa visible: chat, prompts y botones». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-microsoft-agent-design-guidelines"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Microsoft»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: canvas: La capa visible: chat, prompts y botones",
+   "related": [],
+   "tags": [
+    "microsoft",
+    "agents",
+    "copilot",
+    "agent-ux",
+    "fluent-ui"
+   ],
+   "source": {
+    "author": "Microsoft Learn, Design for agents: overview, intro-to-agents, design-foundations, human-centered-design…",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-microsoft-hax-guidelines",
+   "confidence": "alta",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Microsoft HAX",
+    "en": "Microsoft Hax Guidelines"
+   },
+   "summary": "Las Guidelines for Human-AI Interaction son el equivalente de las heurísticas de Nielsen (heuristic evaluation) para productos con IA.",
+   "explanation": "Se agrupan en cuatro momentos de la relación con el producto.",
+   "when_to_apply": "Al diseñar o revisar: microsoft hax",
+   "how_to_apply": [
+    "G1: Deja claro qué puede hacer el sistema",
+    "G2: Deja claro qué tan bien lo hace"
+   ],
+   "common_violation": "Se omite esta práctica: g1: Deja claro qué puede hacer el sistema",
+   "application_example": "En tu pantalla, verifica: g1: Deja claro qué puede hacer el sistema",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Microsoft HAX?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: g1: Deja claro qué puede hacer el sistema». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-microsoft-hax-guidelines"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Microsoft HAX»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: g1: Deja claro qué puede hacer el sistema",
+   "related": [],
+   "tags": [
+    "hax",
+    "microsoft",
+    "human-ai-interaction",
+    "guidelines",
+    "heuristics"
+   ],
+   "source": {
+    "author": "— Amershi, S., Weld, D., Vorvoreanu, M., Fourney, A., Nushi, B., Collisson, P., Suh, J., Iqbal, S., Bennett…",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-nng-ai-agents-research",
+   "confidence": "alta",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Nielsen Norman Group",
+    "en": "Nng Ai Agents Research"
+   },
+   "summary": "Un chatbot que solo responde no es un agente. - Implicaciones de UX: - Probar el agente contra la versión no agéntica de la misma tarea",
+   "explanation": "Componentes: meta, iteración, acciones y autodirección.; Dos ejes para ubicar un producto:; capacidad de actuar: solo responde, o ejecuta en otros sistemas;",
+   "when_to_apply": "Al diseñar o revisar: nielsen norman group",
+   "how_to_apply": [
+    "Componentes: meta, iteración, acciones y autodirección.",
+    "Dos ejes para ubicar un producto:",
+    "capacidad de actuar: solo responde, o ejecuta en otros sistemas;",
+    "grado de autodirección: sigue pasos fijos, o decide sus pasos.",
+    "Implicaciones de UX:"
+   ],
+   "common_violation": "Se omite esta práctica: componentes: meta, iteración, acciones y autodirección.",
+   "application_example": "En tu pantalla, verifica: componentes: meta, iteración, acciones y autodirección.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Nielsen Norman Group?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: componentes: meta, iteración, acciones y autodirección.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-nng-ai-agents-research"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Nielsen Norman Group»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: componentes: meta, iteración, acciones y autodirección.",
+   "related": [
+    "ia-agent-autonomy-modes",
+    "ia-microsoft-hax-guidelines",
+    "ia-pair-feedback-control-errors",
+    "ia-humorphism-invested-patterns"
+   ],
+   "tags": [
+    "nngroup",
+    "ai-agent",
+    "agentic-ux",
+    "autonomy",
+    "privacy"
+   ],
+   "source": {
+    "author": "— nngroup.com, consultado el 2026-12-11: - Definition of AI agent (Sponheim, 2026-04-03).",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-nng-ai-chatbot-research",
+   "confidence": "alta",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Nielsen Norman Group",
+    "en": "Nng Ai Chatbot Research"
+   },
+   "summary": "Esta página resume la investigación cualitativa de Nielsen Norman Group sobre chatbots de IA dentro de un sitio o producto (site-specific), no sobre asistentes generales como ChatGPT.",
+   "explanation": "Cuesta encontrarlo.; Las malas experiencias previas con bots generan escepticismo.; No comunica sus capacidades.",
+   "when_to_apply": "Al diseñar o revisar: nielsen norman group",
+   "how_to_apply": [
+    "Cuesta encontrarlo.",
+    "Las malas experiencias previas con bots generan escepticismo.",
+    "No comunica sus capacidades.",
+    "Lo que ofrece no coincide con las metas de la persona.",
+    "El enfoque de venta erosiona la confianza."
+   ],
+   "common_violation": "Se omite esta práctica: cuesta encontrarlo.",
+   "application_example": "En tu pantalla, verifica: cuesta encontrarlo.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Nielsen Norman Group?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: cuesta encontrarlo.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-nng-ai-chatbot-research"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Nielsen Norman Group»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: cuesta encontrarlo.",
+   "related": [
+    "pa-ai-chat-ui-best-practices",
+    "pa-chat-ui-affordances-feedback-navigation",
+    "ia-microsoft-hax-guidelines",
+    "ia-pair-mental-models-and-trust"
+   ],
+   "tags": [
+    "nngroup",
+    "chatbot",
+    "site-specific-ai",
+    "conversational-ui",
+    "usability-research"
+   ],
+   "source": {
+    "author": "— Artículos de nngroup.com consultados el 2026-12-11: - What Is Your Site's AI Chatbot for? Users Can't Tell…",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-pair-feedback-control-errors",
+   "confidence": "alta",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Google PAIR: feedback, control y errores",
+    "en": "Google PAIR: feedback, control y errores"
+   },
+   "summary": "Esta página cubre dos capítulos del People + AI Guidebook (v2): Feedback + Control y Errors + Graceful Failure.",
+   "explanation": "Tipos:; Implícito: se deduce del comportamiento (clics, tiempo de uso, descartes).; Explícito: la persona lo da a propósito (pulgares, calificación, comentario).",
+   "when_to_apply": "Al diseñar o revisar: google pair: feedback, control y errores",
+   "how_to_apply": [
+    "Tipos:",
+    "Implícito: se deduce del comportamiento (clics, tiempo de uso, descartes).",
+    "Explícito: la persona lo da a propósito (pulgares, calificación, comentario).",
+    "Dual: una sola acción sirve para la tarea y como señal.",
+    "Opciones de feedback mutuamente excluyentes y colectivamente exhaustivas (MECE). Ejemplo: \"No es relevante\", \"Ya lo tengo\", \"Ofensivo\" y \"Otro\"."
+   ],
+   "common_violation": "Se omite esta práctica: tipos:",
+   "application_example": "En tu pantalla, verifica: tipos:",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Google PAIR: feedback, control y errores?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: tipos:». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-pair-feedback-control-errors"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Google PAIR: feedback, control y errores»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿El feedback explícito tiene opciones MECE y dice qué cambia y cuándo?",
+   "related": [
+    "ia-microsoft-hax-guidelines",
+    "ia-agent-autonomy-modes",
+    "ia-ai-feature-eight-states",
+    "ia-nng-ai-chatbot-research"
+   ],
+   "tags": [
+    "google-pair",
+    "people-ai-guidebook",
+    "feedback",
+    "user-control",
+    "errors"
+   ],
+   "source": {
+    "author": "— Google PAIR, People + AI Guidebook (v2), capítulos Feedback + Control y Errors + Graceful Failure.",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-pair-mental-models-and-trust",
+   "confidence": "alta",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Google PAIR",
+    "en": "Google PAIR: necesidades, modelos mentales, explicabilidad y confianza"
+   },
+   "summary": "El People + AI Guidebook (v2) es la guía de Google PAIR (People + AI Research) para diseñar productos con IA centrados en las personas. Esta página reúne tres de sus capítulos",
+   "explanation": "Empezar por la necesidad, no por la tecnología. La IA aporta cuando hay personalización, predicción, reconocimiento o lenguaje natural de por medio. Si una regla simple resuelve el problema, la IA sobra.; Automatizar o aumentar:; Automatizar lo tedioso, repetitivo o peligroso, o lo que la persona no sabe hacer.",
+   "when_to_apply": "Al diseñar o revisar: google pair",
+   "how_to_apply": [
+    "Empezar por la necesidad, no por la tecnología. La IA aporta cuando hay personalización, predicción, reconocimiento o lenguaje natural de por medio.",
+    "Automatizar o aumentar:",
+    "Automatizar lo tedioso, repetitivo o peligroso, o lo que la persona no sabe hacer.",
+    "Aumentar (la persona sigue al mando) cuando la tarea se disfruta, cuando la persona es responsable del resultado, cuando hay mucho en juego o cuando…",
+    "Definir el éxito con la función de recompensa: precisión frente a recall, ponderados según el costo de cada tipo de error (falso positivo o falso…"
+   ],
+   "common_violation": "Se omite esta práctica: empezar por la necesidad, no por la tecnología. La IA aporta cuando hay personalización, predicción, reconocimiento o…",
+   "application_example": "En tu pantalla, verifica: empezar por la necesidad, no por la tecnología. La IA aporta cuando hay personalización, predicción, reconocimiento o lenguaje…",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Google PAIR?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: empezar por la necesidad, no por la tecnología.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-pair-mental-models-and-trust"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Google PAIR»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "¿La IA resuelve una necesidad real que una regla no resuelve?",
+   "related": [
+    "ia-microsoft-hax-guidelines",
+    "ia-aiprinciples",
+    "ia-humorphism-trustworthy-patterns",
+    "ia-ai-feature-eight-states"
+   ],
+   "tags": [
+    "google-pair",
+    "people-ai-guidebook",
+    "mental-models",
+    "explainability",
+    "trust"
+   ],
+   "source": {
+    "author": "— Google PAIR, People + AI Guidebook (v2), pair.withgoogle.com/guidebook. Capítulos",
+    "year": 2026,
+    "url": ""
+   },
+   "verified": false
+  },
+  {
+   "id": "ia-prompt-patterns",
+   "confidence": "sin_dato",
+   "family": "ia-ux",
+   "type": "ai-pattern",
+   "name": {
+    "es": "Patrones de prompt",
+    "en": "Prompt Patterns"
+   },
+   "summary": "Use an empty state to show the first useful action and reduce ambiguity. Do not leave users with a blank prompt and no direction.",
+   "explanation": "Use suggested prompts to help users start quickly when intent is unclear or the system is new. Keep the suggestions relevant to the current context. Use prompt chips for short, tappable entry points that support fast selection or refinement. Keep each chip specific and easy to scan.",
+   "when_to_apply": "Al diseñar o revisar: patrones de prompt",
+   "how_to_apply": [
+    "Use an empty state to show the first useful action and reduce ambiguity. Do not leave users with a blank prompt and no direction."
+   ],
+   "common_violation": "Se omite esta práctica: use an empty state to show the first useful action and reduce ambiguity.",
+   "application_example": "En tu pantalla, verifica: use an empty state to show the first useful action and reduce ambiguity. Do not leave users with a blank prompt and no direction.",
+   "examples": [],
+   "review": [
+    {
+     "mode": "recall",
+     "q": "¿Qué plantea o para qué sirve: Patrones de prompt?",
+     "a": "summary"
+    },
+    {
+     "mode": "spot_violation",
+     "q": "En una revisión de diseño ves: «Se omite esta práctica: use an empty state to show the first useful action and reduce ambiguity.». ¿Qué patrón de IA se está incumpliendo?",
+     "a": "ia-prompt-patterns"
+    },
+    {
+     "mode": "apply",
+     "q": "Tienes una pantalla de tu proyecto. ¿Cómo aplicas «Patrones de prompt»?",
+     "a": "how_to_apply"
+    }
+   ],
+   "audit_check": "Verifica: verifica: use an empty state to show the first useful action and reduce ambiguity.",
+   "related": [
+    "pa-ai-chat-ui-best-practices",
+    "ia-ai-feature-eight-states"
+   ],
+   "tags": [
+    "ia y agentes"
+   ],
+   "source": {
+    "author": "web.dev, Learn AI: Diseña experiencias del usuario basadas en IA (Google)…",
+    "year": 2019,
+    "url": ""
+   },
+   "verified": false
+  }
+ ]
+}
