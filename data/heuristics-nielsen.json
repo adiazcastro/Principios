@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "family": "heuristics-nielsen",
+  "title": {
+    "es": "10 heurísticas de usabilidad de Nielsen",
+    "en": "Nielsen's 10 Usability Heuristics"
+  },
+  "cards": [
+    {
+      "id": "visibility-of-system-status",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Visibilidad del estado del sistema",
+        "en": "Visibility of System Status"
+      },
+      "summary": "El sistema siempre debe informar al usuario qué está pasando, con retroalimentación oportuna.",
+      "explanation": "Si el usuario no sabe si su acción funcionó, si algo está cargando o en qué paso va, pierde confianza y repite acciones. El feedback debe ser rápido y proporcional a la acción.",
+      "when_to_apply": "Cargas, envíos de formularios, procesos largos, flujos de varios pasos, respuestas de agentes o chatbots.",
+      "how_to_apply": [
+        "Mostrar indicadores de progreso o skeletons en cargas",
+        "Confirmar cada acción importante (guardado, enviado, error)",
+        "Indicar el paso actual y el total en flujos largos"
+      ],
+      "common_violation": "Un botón que no cambia de estado al tocarlo y no muestra si la acción se ejecutó.",
+      "application_example": "Al subir fotos desde el celular, una barra muestra «Subiendo 2 de 5» y, al terminar, aparece «Subida completa» con una marca de verificación.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué exige la heurística de visibilidad del estado del sistema?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Tocas 'Pagar' y la pantalla no cambia durante 5 segundos, así que tocas otra vez. ¿Qué heurística se violó?",
+          "a": "visibility-of-system-status"
+        },
+        {
+          "mode": "apply",
+          "q": "Define los estados de feedback de un botón de envío (reposo, cargando, éxito, error).",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Cada acción del usuario recibe feedback visible e inmediato, y los procesos largos muestran progreso?",
+      "related": [
+        "help-recover-errors",
+        "doherty-threshold"
+      ],
+      "tags": [
+        "feedback",
+        "loading",
+        "forms",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "match-system-real-world",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Coincidencia entre el sistema y el mundo real",
+        "en": "Match Between System and the Real World"
+      },
+      "summary": "El sistema debe hablar el lenguaje del usuario, con palabras, conceptos y convenciones que le sean familiares.",
+      "explanation": "Evita la jerga técnica y el lenguaje interno de la empresa. La información debe aparecer en un orden natural y lógico para quien la usa.",
+      "when_to_apply": "Etiquetas, mensajes, navegación, iconografía, metáforas visuales y textos de agentes conversacionales.",
+      "how_to_apply": [
+        "Usar el vocabulario de los usuarios, validado con investigación",
+        "Elegir metáforas e iconos reconocibles",
+        "Ordenar la información según el modelo mental del usuario"
+      ],
+      "common_violation": "Mensajes como 'Error 500: excepción no controlada' o menús organizados según la estructura interna de la empresa.",
+      "application_example": "Una app de banca dice «Mi dinero» y «Enviar plata» en lugar de «Instrumentos de captación» y «Transferencia interbancaria», y usa una alcancía como icono de ahorros.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué pide la heurística de coincidencia con el mundo real?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una app bancaria llama 'Instrumentos de captación' a las cuentas de ahorro. ¿Qué heurística se viola?",
+          "a": "match-system-real-world"
+        },
+        {
+          "mode": "apply",
+          "q": "Reescribe tres etiquetas técnicas de un flujo que conozcas en lenguaje del usuario.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Las etiquetas, mensajes y agrupaciones usan el lenguaje del usuario y no el de la organización?",
+      "related": [
+        "consistency-standards",
+        "recognition-over-recall"
+      ],
+      "tags": [
+        "content",
+        "labels",
+        "navigation",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "user-control-freedom",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Control y libertad del usuario",
+        "en": "User Control and Freedom"
+      },
+      "summary": "Los usuarios se equivocan y necesitan una salida de emergencia clara: deshacer, rehacer y cancelar.",
+      "explanation": "Cuando el usuario actúa por error, debe poder salir del estado no deseado sin pasar por un proceso largo. Esto da seguridad para explorar.",
+      "when_to_apply": "Acciones destructivas, flujos de varios pasos, modales, edición, agentes que ejecutan acciones.",
+      "how_to_apply": [
+        "Ofrecer deshacer en lugar de solo confirmar",
+        "Permitir cancelar y volver atrás en cada paso",
+        "Dar al usuario la opción de detener o corregir a un agente en plena tarea"
+      ],
+      "common_violation": "Un modal sin botón de cerrar o un flujo que no permite regresar al paso anterior.",
+      "application_example": "Al archivar un correo aparece «Conversación archivada · Deshacer» durante unos segundos, y un solo toque la devuelve a la bandeja.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué mecanismos exige la heurística de control y libertad?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Borras un archivo sin confirmación y no hay forma de recuperarlo. ¿Qué heurística se viola?",
+          "a": "user-control-freedom"
+        },
+        {
+          "mode": "apply",
+          "q": "Diseña la salida de emergencia de un flujo de registro de 4 pasos.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿El usuario puede deshacer, cancelar o volver atrás en cualquier punto del flujo?",
+      "related": [
+        "error-prevention",
+        "help-recover-errors"
+      ],
+      "tags": [
+        "undo",
+        "cancel",
+        "flows",
+        "ai-agents"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "consistency-standards",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Consistencia y estándares",
+        "en": "Consistency and Standards"
+      },
+      "summary": "Los usuarios no deben preguntarse si palabras, situaciones o acciones distintas significan lo mismo.",
+      "explanation": "Hay consistencia interna (dentro del producto) y externa (con las convenciones de la plataforma y de la industria). Lo familiar reduce el aprendizaje.",
+      "when_to_apply": "Sistemas de diseño, componentes, terminología, patrones de plataforma (iOS, Android, web).",
+      "how_to_apply": [
+        "Mantener un sistema de diseño con componentes reutilizables",
+        "Respetar las convenciones de cada plataforma",
+        "Usar siempre el mismo término para el mismo concepto"
+      ],
+      "common_violation": "Llamar 'Guardar' a una acción en una pantalla y 'Aplicar' a la misma acción en otra.",
+      "application_example": "En todo el producto la acción principal se llama «Guardar», usa el mismo botón y la misma posición, y el icono de compartir sigue el estándar de iOS.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué dos tipos de consistencia cubre esta heurística?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "El mismo botón primario cambia de color y de posición según la pantalla. ¿Qué heurística se viola?",
+          "a": "consistency-standards"
+        },
+        {
+          "mode": "apply",
+          "q": "Lista 5 términos de un producto y define el nombre único de cada uno.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Componentes, términos y comportamientos son consistentes dentro del producto y con las convenciones de la plataforma?",
+      "related": [
+        "jakobs-law",
+        "match-system-real-world"
+      ],
+      "tags": [
+        "design-system",
+        "components",
+        "content"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "error-prevention",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Prevención de errores",
+        "en": "Error Prevention"
+      },
+      "summary": "Es mejor diseñar para que el error no ocurra que mostrar un buen mensaje de error después.",
+      "explanation": "Se previenen los errores eliminando condiciones propensas a fallar o pidiendo confirmación antes de que el usuario cometa una acción costosa.",
+      "when_to_apply": "Formularios, acciones destructivas, entradas con formato, pagos, acciones de agentes con efectos reales.",
+      "how_to_apply": [
+        "Restringir entradas con selectores, máscaras y valores por defecto",
+        "Confirmar acciones destructivas o irreversibles",
+        "Validar en línea mientras el usuario escribe"
+      ],
+      "common_violation": "Un campo de fecha de texto libre que acepta formatos ambiguos.",
+      "application_example": "En un formulario de reserva, el selector de fecha bloquea los días pasados, y para eliminar la cuenta hay que escribir la palabra ELIMINAR.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Cuál es la diferencia entre prevenir un error y mostrar un mensaje de error?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "El botón 'Eliminar cuenta' está junto a 'Guardar' y se ejecuta con un solo toque. ¿Qué heurística se viola?",
+          "a": "error-prevention"
+        },
+        {
+          "mode": "apply",
+          "q": "Propón 3 restricciones o confirmaciones para un formulario de pago.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Las acciones riesgosas piden confirmación y los campos restringen entradas inválidas antes de enviar?",
+      "related": [
+        "help-recover-errors",
+        "user-control-freedom",
+        "postels-law"
+      ],
+      "tags": [
+        "forms",
+        "validation",
+        "destructive-actions",
+        "ai-agents"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "recognition-over-recall",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Reconocimiento antes que recuerdo",
+        "en": "Recognition Rather Than Recall"
+      },
+      "summary": "Reduce la carga de memoria: haz visibles los elementos, acciones y opciones en lugar de obligar a recordarlos.",
+      "explanation": "Reconocer algo que se ve es más fácil que recordarlo de memoria. La información necesaria para usar el sistema debe estar a la vista o ser fácil de recuperar.",
+      "when_to_apply": "Menús, búsquedas, formularios, historiales, comandos, interfaces conversacionales.",
+      "how_to_apply": [
+        "Mostrar opciones recientes y sugerencias",
+        "Dejar visible el contexto necesario en cada paso",
+        "Sugerir ejemplos y comandos en chatbots en lugar de un campo vacío"
+      ],
+      "common_violation": "Pedir un código del paso anterior sin dejarlo visible en la pantalla actual.",
+      "application_example": "Al tocar el buscador se ven las búsquedas recientes y sugerencias, y un chatbot ofrece tres preguntas de ejemplo en lugar de un campo vacío.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Por qué reconocer es más fácil que recordar?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una app exige memorizar comandos de voz sin mostrar nunca la lista. ¿Qué heurística se viola?",
+          "a": "recognition-over-recall"
+        },
+        {
+          "mode": "apply",
+          "q": "Rediseña un chatbot con campo vacío para que ayude a reconocer qué puede preguntar.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿El usuario puede ver o encontrar fácilmente lo que necesita sin tener que recordarlo de otra pantalla?",
+      "related": [
+        "millers-law",
+        "match-system-real-world"
+      ],
+      "tags": [
+        "memory",
+        "menus",
+        "search",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "flexibility-efficiency",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Flexibilidad y eficiencia de uso",
+        "en": "Flexibility and Efficiency of Use"
+      },
+      "summary": "Ofrece atajos para expertos sin estorbar a los novatos, y permite personalizar acciones frecuentes.",
+      "explanation": "Un mismo producto sirve a usuarios nuevos y avanzados si ofrece caminos rápidos opcionales que no son obligatorios.",
+      "when_to_apply": "Productos de uso frecuente, herramientas profesionales, apps móviles con gestos, interfaces con comandos.",
+      "how_to_apply": [
+        "Atajos de teclado y gestos para acciones frecuentes",
+        "Contenido y acciones personalizables o favoritos",
+        "Permitir saltar la introducción y reutilizar configuraciones"
+      ],
+      "common_violation": "Obligar a todos a recorrer el mismo asistente de 6 pasos cada vez que realizan una tarea habitual.",
+      "application_example": "Una app de notas permite deslizar para archivar y tiene atajos de teclado para quien la usa a diario, mientras el usuario nuevo sigue con los botones visibles.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Cómo atiende esta heurística a novatos y expertos al mismo tiempo?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un editor profesional no tiene atajos de teclado ni acciones guardadas. ¿Qué heurística se viola?",
+          "a": "flexibility-efficiency"
+        },
+        {
+          "mode": "apply",
+          "q": "Propón dos atajos para una acción que repites a diario en una app.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Existen atajos o personalización para tareas frecuentes sin complicar el camino básico?",
+      "related": [
+        "fitts-law",
+        "hicks-law"
+      ],
+      "tags": [
+        "shortcuts",
+        "personalization",
+        "power-users"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "aesthetic-minimalist",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Diseño estético y minimalista",
+        "en": "Aesthetic and Minimalist Design"
+      },
+      "summary": "La interfaz no debe contener información irrelevante o poco necesaria; cada elemento extra compite con lo importante.",
+      "explanation": "Minimalista no significa vacío: significa que cada elemento tiene un propósito y que lo más importante destaca por jerarquía visual.",
+      "when_to_apply": "Pantallas con mucha información, dashboards, formularios, respuestas largas de agentes.",
+      "how_to_apply": [
+        "Priorizar el contenido con jerarquía visual clara",
+        "Eliminar o esconder información secundaria",
+        "Usar divulgación progresiva para detalles avanzados"
+      ],
+      "common_violation": "Un dashboard con 20 métricas del mismo peso visual y sin una acción principal.",
+      "application_example": "La pantalla de inicio de una app bancaria muestra el saldo y dos acciones principales; las demás opciones se agrupan en «Más».",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué significa realmente 'minimalista' en esta heurística?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una pantalla muestra banners, avisos y enlaces con igual peso, y la acción principal se pierde. ¿Qué heurística se viola?",
+          "a": "aesthetic-minimalist"
+        },
+        {
+          "mode": "apply",
+          "q": "Toma una pantalla saturada y decide qué se queda, qué se esconde y qué se elimina.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿La información y las acciones principales destacan, y lo secundario no compite visualmente con ellas?",
+      "related": [
+        "hicks-law",
+        "von-restorff-effect",
+        "aesthetic-usability-effect"
+      ],
+      "tags": [
+        "hierarchy",
+        "layout",
+        "progressive-disclosure"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "help-recover-errors",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Ayudar a reconocer, diagnosticar y recuperarse de errores",
+        "en": "Help Users Recognize, Diagnose, and Recover from Errors"
+      },
+      "summary": "Los mensajes de error deben usar lenguaje claro, indicar el problema con precisión y sugerir una solución.",
+      "explanation": "Un buen mensaje de error dice qué falló, por qué y cómo corregirlo, sin códigos crípticos y sin culpar al usuario.",
+      "when_to_apply": "Validación de formularios, fallos de red, permisos, respuestas fallidas de agentes de IA.",
+      "how_to_apply": [
+        "Escribir el mensaje en lenguaje claro, sin códigos internos",
+        "Indicar la causa y el siguiente paso concreto",
+        "Mostrar el error junto al campo o la acción que lo originó"
+      ],
+      "common_violation": "Mostrar 'Algo salió mal' sin explicar el motivo ni cómo continuar.",
+      "application_example": "En lugar de «Error 400», el formulario marca el campo y dice: «La contraseña necesita al menos 8 caracteres. Agrega 2 más».",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué tres elementos debe tener un buen mensaje de error?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un formulario muestra 'Error 400' arriba de la página sin indicar qué campo falló. ¿Qué heurística se viola?",
+          "a": "help-recover-errors"
+        },
+        {
+          "mode": "apply",
+          "q": "Reescribe 'Error: entrada inválida' como un mensaje útil para un campo de contraseña.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Los mensajes de error explican el problema en lenguaje claro y sugieren cómo resolverlo?",
+      "related": [
+        "error-prevention",
+        "visibility-of-system-status",
+        "user-control-freedom"
+      ],
+      "tags": [
+        "errors",
+        "forms",
+        "microcopy",
+        "ai-agents"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "help-documentation",
+      "family": "heuristics-nielsen",
+      "type": "heuristic",
+      "name": {
+        "es": "Ayuda y documentación",
+        "en": "Help and Documentation"
+      },
+      "summary": "Lo ideal es que el sistema se use sin ayuda, pero si hace falta, esta debe ser fácil de encontrar, breve y orientada a tareas.",
+      "explanation": "La ayuda debe aparecer en contexto y responder a lo que el usuario intenta hacer, no ser un manual extenso que nadie lee.",
+      "when_to_apply": "Funciones complejas, onboarding, productos B2B, agentes con capacidades poco evidentes.",
+      "how_to_apply": [
+        "Ayuda contextual junto a la función (tooltips, textos de apoyo)",
+        "Contenido de ayuda con búsqueda y pasos concretos",
+        "Ejemplos de uso en la interfaz de agentes y chatbots"
+      ],
+      "common_violation": "Un PDF de 80 páginas como única ayuda, sin ayuda dentro del producto.",
+      "application_example": "Junto a un campo complejo hay un icono de ayuda con dos líneas de explicación y un enlace «Ver ejemplo», sin salir de la pantalla.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Cómo debe ser la ayuda según esta heurística?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una función nueva solo se explica en un blog externo y la app no da ninguna pista. ¿Qué heurística se viola?",
+          "a": "help-documentation"
+        },
+        {
+          "mode": "apply",
+          "q": "Diseña la ayuda contextual para la función más compleja de un producto.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿La ayuda está disponible en contexto, es breve y orientada a tareas?",
+      "related": [
+        "recognition-over-recall",
+        "match-system-real-world"
+      ],
+      "tags": [
+        "help",
+        "onboarding",
+        "content",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": 1994,
+        "url": ""
+      },
+      "verified": false
+    }
+  ]
+}

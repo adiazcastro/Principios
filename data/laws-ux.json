@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "family": "laws-ux",
+  "title": {
+    "es": "Leyes de UX y psicología aplicada",
+    "en": "Laws of UX and Applied Psychology"
+  },
+  "cards": [
+    {
+      "id": "fitts-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Fitts",
+        "en": "Fitts's Law"
+      },
+      "summary": "El tiempo para alcanzar un objetivo depende de su distancia y de su tamaño.",
+      "explanation": "Los elementos más grandes y más cercanos al punto de interacción se alcanzan más rápido y con menos errores.",
+      "when_to_apply": "Botones primarios, zonas táctiles, menús, acciones frecuentes en móvil.",
+      "how_to_apply": [
+        "Zonas táctiles mínimas de 44×44 pt en iOS",
+        "Acciones frecuentes al alcance del pulgar",
+        "Separar acciones destructivas de las frecuentes"
+      ],
+      "common_violation": "Botones pequeños y pegados entre sí en la parte superior de la pantalla.",
+      "application_example": "En el checkout móvil, «Pagar» ocupa todo el ancho, mide 52 pt de alto y queda abajo, al alcance del pulgar; «Cancelar» va separado y con menos énfasis.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué dice la Ley de Fitts?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Los botones Cancelar y Eliminar están pegados y miden 28 px. ¿Qué principio se viola?",
+          "a": "fitts-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Rediseña la barra de acciones de un checkout móvil aplicando este principio.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Las zonas táctiles principales miden al menos 44×44 pt y están al alcance del pulgar?",
+      "related": [
+        "hicks-law",
+        "flexibility-efficiency"
+      ],
+      "tags": [
+        "mobile",
+        "touch",
+        "navigation"
+      ],
+      "source": {
+        "author": "Paul Fitts",
+        "year": 1954,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "hicks-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Hick",
+        "en": "Hick's Law"
+      },
+      "summary": "El tiempo para decidir aumenta con el número y la complejidad de las opciones.",
+      "explanation": "Más opciones significan más tiempo de decisión. Reducir y agrupar las opciones acelera la elección y baja la parálisis.",
+      "when_to_apply": "Menús, navegación, filtros, planes de precios, pantallas de bienvenida.",
+      "how_to_apply": [
+        "Dividir decisiones complejas en pasos más simples",
+        "Destacar una opción recomendada",
+        "Agrupar y priorizar las opciones por frecuencia"
+      ],
+      "common_violation": "Un menú con 15 opciones del mismo peso visual y sin agrupación.",
+      "application_example": "Una página de precios muestra tres planes y marca uno como «Recomendado», en vez de nueve opciones con el mismo peso visual.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué relación plantea la Ley de Hick entre opciones y tiempo de decisión?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una página de precios ofrece 9 planes sin ninguno destacado y los usuarios abandonan. ¿Qué ley explica el problema?",
+          "a": "hicks-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Simplifica una pantalla de configuración con 12 opciones aplicando esta ley.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿El número de opciones por pantalla está limitado, agrupado y con una opción principal clara?",
+      "related": [
+        "aesthetic-minimalist",
+        "millers-law"
+      ],
+      "tags": [
+        "decision",
+        "navigation",
+        "menus"
+      ],
+      "source": {
+        "author": "William Edmund Hick; Ray Hyman",
+        "year": 1952,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "millers-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Miller",
+        "en": "Miller's Law"
+      },
+      "summary": "La memoria de trabajo es limitada, así que conviene agrupar la información en bloques manejables.",
+      "explanation": "Miller propuso que se retienen unos 7 ± 2 elementos. La investigación posterior sugiere que son menos, cerca de 4 bloques. No es una regla para limitar ítems de un menú, sino para reducir la carga de memoria.",
+      "when_to_apply": "Números largos, formularios, listas, códigos, contenido denso.",
+      "how_to_apply": [
+        "Agrupar la información en bloques (chunking), por ejemplo teléfonos y tarjetas",
+        "Evitar que el usuario deba recordar datos entre pantallas",
+        "Presentar la información en secciones con títulos claros"
+      ],
+      "common_violation": "Pedir recordar un código de 12 dígitos sin separarlo en bloques.",
+      "application_example": "El número de tarjeta se muestra en bloques de cuatro dígitos (1234 5678 9012 3456) en lugar de una cadena continua de 16.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Cuál es la idea central de la Ley de Miller y qué matiz tiene hoy?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un número de cuenta de 16 dígitos se muestra sin separadores. ¿Qué principio ayuda a corregirlo?",
+          "a": "millers-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Reorganiza un formulario largo en bloques que reduzcan la carga de memoria.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿La información densa está agrupada en bloques y no depende de que el usuario recuerde datos entre pantallas?",
+      "related": [
+        "recognition-over-recall",
+        "hicks-law"
+      ],
+      "tags": [
+        "memory",
+        "chunking",
+        "forms"
+      ],
+      "source": {
+        "author": "George A. Miller",
+        "year": 1956,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "jakobs-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Jakob",
+        "en": "Jakob's Law"
+      },
+      "summary": "Los usuarios pasan la mayor parte del tiempo en otros productos y esperan que el tuyo funcione igual.",
+      "explanation": "Los modelos mentales se construyen con lo que el usuario ya conoce. Usar patrones familiares reduce la curva de aprendizaje.",
+      "when_to_apply": "Navegación, formularios, checkouts, patrones de plataforma, interfaces de chat.",
+      "how_to_apply": [
+        "Usar patrones establecidos para acciones comunes",
+        "Innovar solo donde aporta valor claro",
+        "Respetar las convenciones de iOS, Android y web"
+      ],
+      "common_violation": "Poner la navegación principal en un lugar inusual solo por diferenciación visual.",
+      "application_example": "La barra inferior con «Inicio, Buscar, Perfil» sigue el patrón que el usuario ya conoce de otras apps, así que nadie tiene que aprender a navegar.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué esperan los usuarios según la Ley de Jakob?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un rediseño mueve el carrito a un menú oculto y las conversiones bajan. ¿Qué ley se ignoró?",
+          "a": "jakobs-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Elige un flujo donde innovar y otro donde seguir la convención. Justifica.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Los patrones principales siguen las convenciones que el usuario ya conoce de otros productos?",
+      "related": [
+        "consistency-standards",
+        "tesler-law"
+      ],
+      "tags": [
+        "conventions",
+        "mental-models",
+        "navigation",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jakob Nielsen",
+        "year": null,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "doherty-threshold",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Umbral de Doherty",
+        "en": "Doherty Threshold"
+      },
+      "summary": "Cuando el sistema responde en menos de 400 ms, usuario y sistema mantienen un ritmo productivo.",
+      "explanation": "Las respuestas rápidas mantienen la atención y la sensación de fluidez. Si no se puede ser rápido, hay que dar feedback inmediato y hacer visible el progreso.",
+      "when_to_apply": "Interacciones, transiciones, cargas, respuestas de agentes y chatbots.",
+      "how_to_apply": [
+        "Dar feedback inmediato a cada acción",
+        "Usar skeletons, progreso o animaciones durante esperas",
+        "En IA, mostrar el streaming de la respuesta mientras se genera"
+      ],
+      "common_violation": "Una acción que tarda varios segundos sin ningún indicador de que está trabajando.",
+      "application_example": "Al enviar un mensaje a un chatbot, el indicador de escritura aparece en menos de medio segundo y la respuesta se va mostrando mientras se genera.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué umbral propone Doherty y por qué importa?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un chatbot muestra una pantalla en blanco 8 segundos antes de responder. ¿Qué principio se viola?",
+          "a": "doherty-threshold"
+        },
+        {
+          "mode": "apply",
+          "q": "Define el feedback de espera para una operación de 3 a 10 segundos.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Las acciones reciben respuesta o feedback perceptible en menos de 400 ms?",
+      "related": [
+        "visibility-of-system-status"
+      ],
+      "tags": [
+        "performance",
+        "feedback",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Walter J. Doherty; Ahrvind J. Thadani",
+        "year": 1982,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "postels-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Postel",
+        "en": "Postel's Law"
+      },
+      "summary": "Sé conservador en lo que haces y liberal en lo que aceptas de los demás.",
+      "explanation": "En interfaces significa tolerar la variabilidad de las entradas del usuario y asumir la complejidad en el sistema, sin exigir un formato exacto.",
+      "when_to_apply": "Formularios, búsquedas, campos con formato, entradas de voz y texto libre.",
+      "how_to_apply": [
+        "Aceptar varios formatos de teléfono, fecha y dirección",
+        "Normalizar la entrada internamente",
+        "Interpretar consultas ambiguas en lugar de rechazarlas"
+      ],
+      "common_violation": "Rechazar un teléfono porque el usuario escribió espacios o guiones.",
+      "application_example": "El campo de teléfono acepta «300 123 4567», «3001234567» y «+57 300-123-4567», y el sistema los convierte al mismo formato internamente.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Cómo se traduce la Ley de Postel al diseño de formularios?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un campo marca error si escribes la fecha con guiones en vez de barras. ¿Qué ley se ignoró?",
+          "a": "postels-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Lista los formatos que debería aceptar un campo de teléfono.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Los campos aceptan entradas variables y el sistema las normaliza en lugar de rechazarlas?",
+      "related": [
+        "error-prevention",
+        "tesler-law"
+      ],
+      "tags": [
+        "forms",
+        "input",
+        "robustness",
+        "ai-chat"
+      ],
+      "source": {
+        "author": "Jon Postel",
+        "year": 1980,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "tesler-law",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Ley de Tesler",
+        "en": "Tesler's Law"
+      },
+      "summary": "Todo sistema tiene una complejidad irreducible: alguien debe asumirla, el diseñador o el usuario.",
+      "explanation": "Simplificar demasiado la interfaz puede trasladar la complejidad al usuario. La decisión de diseño es dónde se absorbe la complejidad.",
+      "when_to_apply": "Procesos complejos, configuraciones, flujos regulados, agentes que automatizan tareas.",
+      "how_to_apply": [
+        "Absorber la complejidad con valores por defecto y automatización",
+        "Mostrar solo lo necesario en cada momento",
+        "Validar con usuarios qué complejidad pueden asumir"
+      ],
+      "common_violation": "Una interfaz 'simple' que obliga al usuario a configurar todo a mano.",
+      "application_example": "En un trámite en línea, el sistema rellena nombre y documento que ya conoce; hay más lógica detrás, pero el usuario no teclea de nuevo esos datos.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Quién asume la complejidad según la Ley de Tesler?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un producto elimina pasos de la interfaz y el usuario debe rellenar a mano datos que el sistema ya conoce. ¿Qué ley explica el problema?",
+          "a": "tesler-law"
+        },
+        {
+          "mode": "apply",
+          "q": "Identifica una tarea compleja de tu producto y decide qué parte absorbe el sistema.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿La complejidad necesaria la absorbe el sistema (defaults, automatización) en vez de trasladarse al usuario?",
+      "related": [
+        "postels-law",
+        "jakobs-law"
+      ],
+      "tags": [
+        "complexity",
+        "automation",
+        "defaults",
+        "ai-agents"
+      ],
+      "source": {
+        "author": "Larry Tesler",
+        "year": null,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "peak-end-rule",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Regla del pico y el final",
+        "en": "Peak-End Rule"
+      },
+      "summary": "Las personas juzgan una experiencia por su momento más intenso y por cómo termina, no por el promedio.",
+      "explanation": "Los momentos pico (positivos o negativos) y el cierre pesan más en el recuerdo. Diseñar bien esos puntos mejora la percepción global.",
+      "when_to_apply": "Onboarding, checkout, confirmaciones, resolución de errores, cierre de tareas.",
+      "how_to_apply": [
+        "Identificar los momentos pico del recorrido y cuidarlos",
+        "Cerrar los flujos con una confirmación clara y positiva",
+        "Convertir momentos de frustración en recuperación bien resuelta"
+      ],
+      "common_violation": "Un checkout fluido que termina con una pantalla de confirmación confusa.",
+      "application_example": "Una app de domicilios cierra el pedido con «Tu pedido llega a las 7:40», seguimiento en vivo y un mensaje amable, para que el final deje buena impresión.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué momentos pesan más en el recuerdo de una experiencia?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Un servicio es excelente, pero el cierre del trámite es un formulario largo y confuso. ¿Qué regla afecta la percepción?",
+          "a": "peak-end-rule"
+        },
+        {
+          "mode": "apply",
+          "q": "Diseña el momento final de un flujo de compra para dejar una buena impresión.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Los momentos pico y el cierre de cada flujo están diseñados con cuidado?",
+      "related": [
+        "zeigarnik-effect",
+        "serial-position-effect"
+      ],
+      "tags": [
+        "emotion",
+        "journey",
+        "onboarding"
+      ],
+      "source": {
+        "author": "Daniel Kahneman",
+        "year": 1993,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "zeigarnik-effect",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Efecto Zeigarnik",
+        "en": "Zeigarnik Effect"
+      },
+      "summary": "Las personas recuerdan mejor las tareas incompletas que las completadas.",
+      "explanation": "Una tarea inconclusa mantiene tensión cognitiva e impulsa a terminarla. Se usa con barras de progreso y pasos pendientes visibles, con cuidado de no manipular.",
+      "when_to_apply": "Onboarding, perfiles incompletos, checklists, flujos de varios pasos, retomar tareas.",
+      "how_to_apply": [
+        "Mostrar el progreso y lo que falta por completar",
+        "Permitir guardar y retomar donde se quedó el usuario",
+        "Dar un primer avance para motivar a seguir"
+      ],
+      "common_violation": "Un flujo largo sin indicación de cuánto falta ni forma de retomarlo.",
+      "application_example": "Un perfil muestra «Completo al 70%» con los dos pasos pendientes, y al volver a abrir la app retoma justo donde el usuario se quedó.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué recuerdan mejor las personas según el efecto Zeigarnik?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una app muestra 'Perfil 60% completo' con los pasos pendientes y logra que más usuarios lo terminen. ¿Qué efecto se usa?",
+          "a": "zeigarnik-effect"
+        },
+        {
+          "mode": "apply",
+          "q": "Diseña un indicador de progreso para un onboarding de 5 pasos.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿El usuario ve su progreso y puede retomar tareas incompletas sin perder lo avanzado?",
+      "related": [
+        "peak-end-rule",
+        "visibility-of-system-status"
+      ],
+      "tags": [
+        "progress",
+        "onboarding",
+        "motivation"
+      ],
+      "source": {
+        "author": "Bluma Zeigarnik",
+        "year": 1927,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "von-restorff-effect",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Efecto Von Restorff",
+        "en": "Von Restorff Effect"
+      },
+      "summary": "Cuando varios elementos son similares, el que se diferencia es el que más se recuerda.",
+      "explanation": "El contraste dirige la atención. Funciona solo si lo destacado es escaso; si todo destaca, nada destaca.",
+      "when_to_apply": "Botones primarios, ofertas, alertas, planes recomendados, jerarquía visual.",
+      "how_to_apply": [
+        "Reservar el énfasis visual para una acción principal por vista",
+        "Usar contraste de color, tamaño o forma con intención",
+        "Cuidar la accesibilidad: no depender solo del color"
+      ],
+      "common_violation": "Varios botones con color y énfasis de acción principal en la misma pantalla.",
+      "application_example": "En una página de precios solo el plan recomendado tiene fondo de color y la etiqueta «Más popular»; los otros dos son neutros.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué elemento recordamos más según Von Restorff?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Una pantalla tiene cinco botones llamativos y los usuarios no saben dónde tocar. ¿Qué principio se diluyó?",
+          "a": "von-restorff-effect"
+        },
+        {
+          "mode": "apply",
+          "q": "Elige el único elemento a destacar en una página de precios y justifica.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Hay un solo elemento destacado por vista y el contraste dirige hacia la acción principal?",
+      "related": [
+        "aesthetic-minimalist",
+        "hicks-law"
+      ],
+      "tags": [
+        "hierarchy",
+        "contrast",
+        "attention"
+      ],
+      "source": {
+        "author": "Hedwig von Restorff",
+        "year": 1933,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "aesthetic-usability-effect",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Efecto estético-usabilidad",
+        "en": "Aesthetic-Usability Effect"
+      },
+      "summary": "Los usuarios perciben como más usable un diseño que les parece estético.",
+      "explanation": "Una interfaz atractiva genera tolerancia hacia fallos menores, pero también puede ocultar problemas reales de usabilidad en pruebas.",
+      "when_to_apply": "Primeras impresiones, pruebas de usabilidad, presentaciones a clientes.",
+      "how_to_apply": [
+        "Cuidar el acabado visual como parte de la confianza",
+        "Validar usabilidad con tareas, no solo con opiniones",
+        "No usar la estética para compensar problemas de flujo"
+      ],
+      "common_violation": "Dar por buena una interfaz solo porque los usuarios dicen que se ve bien.",
+      "application_example": "Dos prototipos con el mismo flujo: el más pulido recibe mejores comentarios, por eso la prueba mide tiempo y errores al completar la tarea y no solo la opinión.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué riesgo tiene el efecto estético-usabilidad en una prueba de usabilidad?",
+          "a": "explanation"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "Los usuarios califican muy bien un prototipo, pero fallan en completar la tarea principal. ¿Qué efecto pudo sesgar la opinión?",
+          "a": "aesthetic-usability-effect"
+        },
+        {
+          "mode": "apply",
+          "q": "Plantea cómo separar la evaluación visual de la evaluación de tareas en una prueba.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿La usabilidad se ha validado con tareas reales y no solo con la opinión sobre lo visual?",
+      "related": [
+        "aesthetic-minimalist",
+        "von-restorff-effect"
+      ],
+      "tags": [
+        "visual-design",
+        "testing",
+        "trust"
+      ],
+      "source": {
+        "author": "Masaaki Kurosu; Kaori Kashimura",
+        "year": 1995,
+        "url": ""
+      },
+      "verified": false
+    },
+    {
+      "id": "serial-position-effect",
+      "family": "laws-ux",
+      "type": "law",
+      "name": {
+        "es": "Efecto de posición serial",
+        "en": "Serial Position Effect"
+      },
+      "summary": "Las personas recuerdan mejor el primer y el último elemento de una serie.",
+      "explanation": "Primacía y recencia influyen en la memoria. En interfaces conviene poner lo más importante al inicio y al final, y lo secundario en medio.",
+      "when_to_apply": "Navegación, barras de pestañas, listas, menús, secuencias de contenido.",
+      "how_to_apply": [
+        "Ubicar las acciones clave en los extremos de la navegación",
+        "Evitar esconder funciones críticas a mitad de una lista",
+        "Cerrar secuencias con el mensaje más importante"
+      ],
+      "common_violation": "Poner la acción más importante en la mitad de una lista larga de opciones.",
+      "application_example": "En una barra de cinco pestañas, «Inicio» va primero y «Perfil» al final, y las funciones secundarias quedan en el centro.",
+      "examples": [],
+      "review": [
+        {
+          "mode": "recall",
+          "q": "¿Qué elementos de una serie se recuerdan mejor?",
+          "a": "summary"
+        },
+        {
+          "mode": "spot_violation",
+          "q": "En una barra de pestañas, la función más usada está en el centro, entre cinco opciones, y pasa desapercibida. ¿Qué principio ayuda a reubicarla?",
+          "a": "serial-position-effect"
+        },
+        {
+          "mode": "apply",
+          "q": "Ordena una barra de pestañas de 5 ítems aplicando primacía y recencia.",
+          "a": "how_to_apply"
+        }
+      ],
+      "audit_check": "¿Los elementos más importantes están al inicio o al final de listas y navegaciones?",
+      "related": [
+        "peak-end-rule",
+        "hicks-law"
+      ],
+      "tags": [
+        "memory",
+        "navigation",
+        "mobile"
+      ],
+      "source": {
+        "author": "Hermann Ebbinghaus; Bennet Murdock",
+        "year": 1962,
+        "url": ""
+      },
+      "verified": false
+    }
+  ]
+}

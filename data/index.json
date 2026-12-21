@@ -1,0 +1,7 @@
+{
+  "version": "V01",
+  "files": [
+    { "file": "heuristics-nielsen.json", "code": "N" },
+    { "file": "laws-ux.json", "code": "L" }
+  ]
+}
